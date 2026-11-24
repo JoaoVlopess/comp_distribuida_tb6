@@ -1,0 +1,34 @@
+{
+  "rest": {
+    "id": 1,
+    "nome": "Ana",
+    "idade": 22,
+    "email": "seed-1@example.com",
+    "ativo": true,
+    "criado_em": "2026-01-01T00:00:00.000000+00:00"
+  },
+  "soap": {
+    "id": 1,
+    "nome": "Ana",
+    "idade": 22,
+    "email": "seed-1@example.com",
+    "ativo": true,
+    "criado_em": "2026-01-01T00:00:00.000000+00:00"
+  },
+  "graphql": {
+    "id": 1,
+    "nome": "Ana",
+    "idade": 22,
+    "email": "seed-1@example.com",
+    "ativo": true,
+    "criado_em": "2026-01-01T00:00:00.000000+00:00"
+  },
+  "grpc": {
+    "id": 1,
+    "nome": "Ana",
+    "idade": 22,
+    "email": "seed-1@example.com",
+    "ativo": true,
+    "criado_em": "2026-01-01T00:00:00.000000+00:00"
+  }
+}

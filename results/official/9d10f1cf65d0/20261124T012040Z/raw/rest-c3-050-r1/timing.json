@@ -1,0 +1,16 @@
+{
+  "operation": "criar_usuario",
+  "wall_start_utc": "2026-11-24T02:10:02.847033+00:00",
+  "wall_end_utc": "2026-11-24T02:10:47.845574+00:00",
+  "duration_s": 45.0,
+  "warmup_s": 15.00103199700061,
+  "drain_s": 0.04475539600025513,
+  "scheduler_overrun_s": 4.4885999159305356e-05,
+  "users_at_start": 50,
+  "users_at_end": 50,
+  "users_with_samples": 50,
+  "peak_inflight": 50,
+  "warmup": {
+    "successes": 3868
+  }
+}

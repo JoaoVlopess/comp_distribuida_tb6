@@ -1,0 +1,88 @@
+name: music-tb6
+
+x-db-env: &db-env
+  POSTGRES_USER: ${POSTGRES_USER:-music}
+  POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-music_local}
+  POSTGRES_DB: ${POSTGRES_DB:-music_tb6}
+
+x-api-healthcheck: &api-healthcheck
+  start_period: 10s
+  start_interval: 1s
+  interval: 30s
+  timeout: 3s
+  retries: 3
+
+x-service: &service
+  build: { context: ., target: api }
+  image: music-tb6-api
+  environment:
+    <<: *db-env
+    DB_HOST: db
+    DB_PORT: "5432"
+    DB_POOL_SIZE: "16"
+    SERVER_THREADS: "16"
+  depends_on:
+    db: { condition: service_healthy }
+  cpus: 1.0
+  mem_limit: 512m
+
+services:
+  db:
+    image: postgres:17.11-bookworm
+    environment: *db-env
+    command: ["postgres", "-c", "max_connections=100"]
+    ports: ["127.0.0.1:${POSTGRES_PORT:-55432}:5432"]
+    volumes: [music-data:/var/lib/postgresql/data]
+    cpus: 2.0
+    mem_limit: 1024m
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $$POSTGRES_USER -d $$POSTGRES_DB"]
+      interval: 3s
+      timeout: 3s
+      retries: 15
+  rest:
+    <<: *service
+    command: ["python", "-m", "main", "rest"]
+    ports: ["127.0.0.1:${REST_PORT:-8001}:8001"]
+    healthcheck:
+      <<: *api-healthcheck
+      test: ["CMD", "python", "-m", "scripts.health", "rest"]
+  graphql:
+    <<: *service
+    command: ["python", "-m", "main", "graphql"]
+    ports: ["127.0.0.1:${GRAPHQL_PORT:-8002}:8002"]
+    healthcheck:
+      <<: *api-healthcheck
+      test: ["CMD", "python", "-m", "scripts.health", "graphql"]
+  soap:
+    <<: *service
+    command: ["python", "-m", "main", "soap"]
+    ports: ["127.0.0.1:${SOAP_PORT:-8003}:8003"]
+    healthcheck:
+      <<: *api-healthcheck
+      test: ["CMD", "python", "-m", "scripts.health", "soap"]
+  grpc:
+    <<: *service
+    command: ["python", "-m", "main", "grpc"]
+    ports: ["127.0.0.1:${GRPC_PORT:-50051}:50051"]
+    healthcheck:
+      <<: *api-healthcheck
+      test: ["CMD", "python", "-m", "scripts.health", "grpc"]
+  tools:
+    build: { context: ., target: tools }
+    image: music-tb6-tools
+    profiles: [tools]
+    environment:
+      <<: *db-env
+      DB_HOST: db
+      DB_PORT: "5432"
+      REST_URL: http://rest:8001
+      GRAPHQL_URL: http://graphql:8002/graphql
+      SOAP_URL: http://soap:8003/
+      GRPC_TARGET: grpc:50051
+    volumes: ["./results:/srv/music/results"]
+    cpus: 2.0
+    mem_limit: 1024m
+
+volumes:
+  music-data:

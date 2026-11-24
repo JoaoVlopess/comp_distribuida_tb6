@@ -1,0 +1,16 @@
+{
+  "planned": 12,
+  "completed": 12,
+  "missing": [],
+  "extra": [],
+  "problems": {},
+  "manifest_checked": true,
+  "manifest_errors": [],
+  "failures_by_round": {},
+  "requests": 6078,
+  "failures": 0,
+  "semantic_failures": 0,
+  "seed_hashes": [
+    "69ecad156b7f34d09c6b0fd547a8df511e000af646571e45c9b48a1eca3b8ba5"
+  ]
+}

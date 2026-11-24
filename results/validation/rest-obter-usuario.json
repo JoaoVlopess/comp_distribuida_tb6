@@ -1,0 +1,8 @@
+{
+  "url": "http://127.0.0.1:8001/usuarios/1",
+  "method": "GET",
+  "request": null,
+  "status": 200,
+  "response": "{\"id\":1,\"nome\":\"Ana\",\"idade\":22,\"email\":\"seed-1@example.com\",\"ativo\":true,\"criado_em\":\"2026-01-01T00:00:00Z\"}",
+  "body_bytes": 109
+}

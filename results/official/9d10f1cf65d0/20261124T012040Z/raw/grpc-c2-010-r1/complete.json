@@ -1,0 +1,11 @@
+{
+  "finished_utc": "2026-11-24T01:44:53.764225+00:00",
+  "total": 8058,
+  "failures": 0,
+  "elapsed_with_setup_s": 99.7739029000004,
+  "containers": {
+    "api": "da0e3a4016527bf16f4689a8c6d367fbc90f4524da7b577ecdabc30d74f21f89",
+    "db": "2b67cb2de8b388f332b26577f09ad5db132ac01d68f28b2e6139cda8e9078b0c",
+    "load": "music-tb6-load"
+  }
+}

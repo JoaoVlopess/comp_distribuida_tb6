@@ -1,0 +1,8 @@
+{
+  "url": "http://127.0.0.1:8002/graphql",
+  "method": "POST",
+  "request": "{\"query\": \"query Operacao($id: ID!) { usuario(id: $id) {id nome idade email ativo criadoEm} }\", \"variables\": {\"id\": \"1\"}}",
+  "status": 200,
+  "response": "{\"data\": {\"usuario\": {\"id\": \"1\", \"nome\": \"Ana\", \"idade\": 22, \"email\": \"seed-1@example.com\", \"ativo\": true, \"criadoEm\": \"2026-01-01T00:00:00+00:00\"}}}",
+  "body_bytes": 149
+}

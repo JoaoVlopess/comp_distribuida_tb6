@@ -1,0 +1,16 @@
+{
+  "operation": "listar_usuarios",
+  "wall_start_utc": "2026-11-24T01:40:41.860012+00:00",
+  "wall_end_utc": "2026-11-24T01:41:26.859636+00:00",
+  "duration_s": 45.0,
+  "warmup_s": 15.000958697999522,
+  "drain_s": 0.8918842720013345,
+  "scheduler_overrun_s": 0.0004489450002438389,
+  "users_at_start": 100,
+  "users_at_end": 100,
+  "users_with_samples": 100,
+  "peak_inflight": 100,
+  "warmup": {
+    "successes": 818
+  }
+}

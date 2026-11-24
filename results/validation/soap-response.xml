@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<soap11env:Envelope xmlns:soap11env="http://schemas.xmlsoap.org/soap/envelope/" xmlns:tns="urn:music:service:v1">
+  <soap11env:Body>
+    <tns:obterUsuarioResponse>
+      <tns:resultado>
+        <tns:id>1</tns:id>
+        <tns:nome>Ana</tns:nome>
+        <tns:idade>22</tns:idade>
+        <tns:email>seed-1@example.com</tns:email>
+        <tns:ativo>true</tns:ativo>
+        <tns:criado_em>2026-01-01T00:00:00+00:00</tns:criado_em>
+      </tns:resultado>
+    </tns:obterUsuarioResponse>
+  </soap11env:Body>
+</soap11env:Envelope>

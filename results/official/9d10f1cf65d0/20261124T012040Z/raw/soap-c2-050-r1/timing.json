@@ -1,0 +1,16 @@
+{
+  "operation": "listar_musicas_playlist",
+  "wall_start_utc": "2026-11-24T01:54:27.422935+00:00",
+  "wall_end_utc": "2026-11-24T01:55:12.421497+00:00",
+  "duration_s": 45.0,
+  "warmup_s": 15.000265023998509,
+  "drain_s": 0.3682272000005469,
+  "scheduler_overrun_s": 0.0010890540015680017,
+  "users_at_start": 50,
+  "users_at_end": 50,
+  "users_with_samples": 50,
+  "peak_inflight": 50,
+  "warmup": {
+    "successes": 1907
+  }
+}

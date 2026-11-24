@@ -1,0 +1,26 @@
+{
+  "planned": 36,
+  "completed": 36,
+  "missing": [],
+  "extra": [],
+  "problems": {},
+  "manifest_checked": true,
+  "manifest_errors": [],
+  "failures_by_round": {
+    "soap-c1-100-r1": {
+      "ReadTimeout: HTTPConnectionPool(host='soap', port=8003): Read timed out. (read timeout=10)": 391
+    },
+    "soap-c2-100-r1": {
+      "ReadTimeout: HTTPConnectionPool(host='soap', port=8003): Read timed out. (read timeout=10)": 6
+    },
+    "soap-c3-100-r1": {
+      "ReadTimeout: HTTPConnectionPool(host='soap', port=8003): Read timed out. (read timeout=10)": 6
+    }
+  },
+  "requests": 224276,
+  "failures": 403,
+  "semantic_failures": 0,
+  "seed_hashes": [
+    "69ecad156b7f34d09c6b0fd547a8df511e000af646571e45c9b48a1eca3b8ba5"
+  ]
+}

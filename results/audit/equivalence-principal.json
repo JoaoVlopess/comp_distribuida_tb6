@@ -1,0 +1,70 @@
+{
+  "rest": {
+    "C1_entities_all_fields": 1000,
+    "C2_playlist_ids": [
+      1,
+      2,
+      3,
+      5,
+      20,
+      900,
+      1000,
+      1500,
+      1999,
+      2000
+    ],
+    "C2_entities_all_fields": 200,
+    "C3_create_read_delete": true
+  },
+  "soap": {
+    "C1_entities_all_fields": 1000,
+    "C2_playlist_ids": [
+      1,
+      2,
+      3,
+      5,
+      20,
+      900,
+      1000,
+      1500,
+      1999,
+      2000
+    ],
+    "C2_entities_all_fields": 200,
+    "C3_create_read_delete": true
+  },
+  "graphql": {
+    "C1_entities_all_fields": 1000,
+    "C2_playlist_ids": [
+      1,
+      2,
+      3,
+      5,
+      20,
+      900,
+      1000,
+      1500,
+      1999,
+      2000
+    ],
+    "C2_entities_all_fields": 200,
+    "C3_create_read_delete": true
+  },
+  "grpc": {
+    "C1_entities_all_fields": 1000,
+    "C2_playlist_ids": [
+      1,
+      2,
+      3,
+      5,
+      20,
+      900,
+      1000,
+      1500,
+      1999,
+      2000
+    ],
+    "C2_entities_all_fields": 200,
+    "C3_create_read_delete": true
+  }
+}

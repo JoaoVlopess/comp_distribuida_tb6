@@ -1,0 +1,9 @@
+# O código medido usa LF. A evidência usa os bytes registrados nos manifestos.
+*.py text eol=lf
+*.proto text eol=lf
+Dockerfile text eol=lf
+compose.yaml text eol=lf
+requirements*.txt text eol=lf
+*.pdf binary
+*.pptx binary
+results/** -text -whitespace

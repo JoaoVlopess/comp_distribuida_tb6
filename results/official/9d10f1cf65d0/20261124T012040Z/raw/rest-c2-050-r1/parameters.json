@@ -1,0 +1,13 @@
+{
+  "id": "rest-c2-050-r1",
+  "protocol": "rest",
+  "scenario": "C2",
+  "users": 50,
+  "rep": 1,
+  "spawn_rate": 10,
+  "warmup_s": 15,
+  "duration_s": 45,
+  "wait_s": 0.05,
+  "seed_profile": "principal",
+  "recovery_s": 2
+}

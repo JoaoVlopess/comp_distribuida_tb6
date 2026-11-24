@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="2" skipped="0" tests="2" time="0.716" timestamp="2026-11-23T23:38:48.734804-03:00" hostname="Zeus"><testcase classname="tests.integration.test_read_snapshot" name="test_playlist_read_survives_committed_deletion_after_first_select[obter_playlist]" time="0.080"><failure message="assert [] == [1]&#10;  &#10;  Right contains one more item: 1&#10;  Use -v to get more diff">operation = 'obter_playlist'
+
+    @pytest.mark.parametrize("operation", ["obter_playlist", "listar_musicas_playlist"])
+    def test_playlist_read_survives_committed_deletion_after_first_select(operation):
+        owner = invoke(BY_NAME["criar_usuario"], inputs={
+            "nome": "Auditoria", "idade": 22, "email": f"audit-{uuid4().hex}@example.com", "ativo": True,
+        })
+        song = invoke(BY_NAME["criar_musica"], inputs={
+            "nome": "Faixa de auditoria", "artista": "Artista", "genero": "MPB", "duracao_segundos": 210,
+        })
+        playlist = invoke(BY_NAME["criar_playlist"], inputs={
+            "nome": "Instantâneo", "publica": False, "usuario_id": owner.id, "musica_ids": [song.id],
+        })
+        deleted = False
+    
+        def delete_between_reads(conn, cursor, statement, parameters, context, executemany):
+            nonlocal deleted
+            if deleted or not (statement.startswith("SELECT") and "FROM playlists" in statement):
+                return
+            deleted = True
+            with engine.begin() as writer:
+                writer.execute(delete(Playlist).where(Playlist.id == playlist.id))
+    
+        try:
+            event.listen(engine, "after_cursor_execute", delete_between_reads)
+            try:
+                reply = invoke(BY_NAME[operation], playlist.id)
+            finally:
+                event.remove(engine, "after_cursor_execute", delete_between_reads)
+            assert deleted
+            if operation == "obter_playlist":
+&gt;               assert reply.musica_ids == [song.id]
+E               assert [] == [1]
+E                 
+E                 Right contains one more item: 1
+E                 Use -v to get more diff
+
+tests\integration\test_read_snapshot.py:45: AssertionError</failure></testcase><testcase classname="tests.integration.test_read_snapshot" name="test_playlist_read_survives_committed_deletion_after_first_select[listar_musicas_playlist]" time="0.036"><failure message="assert [] == [2]&#10;  &#10;  Right contains one more item: 2&#10;  Use -v to get more diff">operation = 'listar_musicas_playlist'
+
+    @pytest.mark.parametrize("operation", ["obter_playlist", "listar_musicas_playlist"])
+    def test_playlist_read_survives_committed_deletion_after_first_select(operation):
+        owner = invoke(BY_NAME["criar_usuario"], inputs={
+            "nome": "Auditoria", "idade": 22, "email": f"audit-{uuid4().hex}@example.com", "ativo": True,
+        })
+        song = invoke(BY_NAME["criar_musica"], inputs={
+            "nome": "Faixa de auditoria", "artista": "Artista", "genero": "MPB", "duracao_segundos": 210,
+        })
+        playlist = invoke(BY_NAME["criar_playlist"], inputs={
+            "nome": "Instantâneo", "publica": False, "usuario_id": owner.id, "musica_ids": [song.id],
+        })
+        deleted = False
+    
+        def delete_between_reads(conn, cursor, statement, parameters, context, executemany):
+            nonlocal deleted
+            if deleted or not (statement.startswith("SELECT") and "FROM playlists" in statement):
+                return
+            deleted = True
+            with engine.begin() as writer:
+                writer.execute(delete(Playlist).where(Playlist.id == playlist.id))
+    
+        try:
+            event.listen(engine, "after_cursor_execute", delete_between_reads)
+            try:
+                reply = invoke(BY_NAME[operation], playlist.id)
+            finally:
+                event.remove(engine, "after_cursor_execute", delete_between_reads)
+            assert deleted
+            if operation == "obter_playlist":
+                assert reply.musica_ids == [song.id]
+            else:
+&gt;               assert [item.id for item in reply] == [song.id]
+E               assert [] == [2]
+E                 
+E                 Right contains one more item: 2
+E                 Use -v to get more diff
+
+tests\integration\test_read_snapshot.py:47: AssertionError</failure></testcase></testsuite></testsuites>

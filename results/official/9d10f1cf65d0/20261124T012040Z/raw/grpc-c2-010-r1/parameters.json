@@ -1,0 +1,13 @@
+{
+  "id": "grpc-c2-010-r1",
+  "protocol": "grpc",
+  "scenario": "C2",
+  "users": 10,
+  "rep": 1,
+  "spawn_rate": 2,
+  "warmup_s": 15,
+  "duration_s": 45,
+  "wait_s": 0.05,
+  "seed_profile": "principal",
+  "recovery_s": 2
+}

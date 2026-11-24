@@ -1,0 +1,140 @@
+syntax = "proto3";
+package music.v1;
+
+import "google/protobuf/empty.proto";
+import "google/protobuf/struct.proto";
+import "google/protobuf/timestamp.proto";
+
+service MusicService {
+  rpc CriarUsuario(CriarUsuarioRequest) returns (Usuario);
+  rpc ListarUsuarios(google.protobuf.Empty) returns (ListaUsuarios);
+  rpc ObterUsuario(IdRequest) returns (Usuario);
+  rpc AtualizarUsuario(AtualizarUsuarioRequest) returns (Usuario);
+  rpc RemoverUsuario(IdRequest) returns (Confirmacao);
+  rpc CriarMusica(CriarMusicaRequest) returns (Musica);
+  rpc ListarMusicas(google.protobuf.Empty) returns (ListaMusicas);
+  rpc ObterMusica(IdRequest) returns (Musica);
+  rpc AtualizarMusica(AtualizarMusicaRequest) returns (Musica);
+  rpc RemoverMusica(IdRequest) returns (Confirmacao);
+  rpc CriarPlaylist(CriarPlaylistRequest) returns (Playlist);
+  rpc ListarPlaylists(google.protobuf.Empty) returns (ListaPlaylists);
+  rpc ObterPlaylist(IdRequest) returns (Playlist);
+  rpc AtualizarPlaylist(AtualizarPlaylistRequest) returns (Playlist);
+  rpc RemoverPlaylist(IdRequest) returns (Confirmacao);
+  rpc ListarPlaylistsUsuario(IdRequest) returns (ListaPlaylists);
+  rpc ListarMusicasPlaylist(IdRequest) returns (ListaMusicas);
+  rpc ListarPlaylistsMusica(IdRequest) returns (ListaPlaylists);
+}
+
+message IdRequest { optional int64 id = 1; }
+message IdsMusicas { repeated int64 ids = 1; }
+message Confirmacao { bool ok = 1; }
+
+message Usuario {
+  int64 id = 1;
+  string nome = 2;
+  int32 idade = 3;
+  string email = 4;
+  bool ativo = 5;
+  google.protobuf.Timestamp criado_em = 6;
+}
+message ListaUsuarios { repeated Usuario items = 1; }
+
+message UsuarioCriar {
+  optional string nome = 1;
+  optional int32 idade = 2;
+  optional string email = 3;
+  optional bool ativo = 4;
+}
+message CriarUsuarioRequest {
+  UsuarioCriar dados = 1;
+}
+
+message UsuarioAtualizar {
+  optional string nome = 1;
+  optional int32 idade = 2;
+  optional string email = 3;
+  optional bool ativo = 4;
+}
+message AtualizarUsuarioRequest {
+  optional int64 id = 1;
+  UsuarioAtualizar dados = 2;
+}
+
+message Musica {
+  int64 id = 1;
+  string nome = 2;
+  string artista = 3;
+  optional string album = 4;
+  string genero = 5;
+  int32 duracao_segundos = 6;
+  optional int32 ano_lancamento = 7;
+}
+message ListaMusicas { repeated Musica items = 1; }
+
+message MusicaCriar {
+  optional string nome = 1;
+  optional string artista = 2;
+  optional string album = 3;
+  optional string genero = 4;
+  optional int32 duracao_segundos = 5;
+  optional int32 ano_lancamento = 6;
+}
+message CriarMusicaRequest {
+  MusicaCriar dados = 1;
+}
+
+message MusicaAtualizar {
+  optional string nome = 1;
+  optional string artista = 2;
+  oneof album_valor {
+    string album = 3;
+    google.protobuf.NullValue album_nulo = 4;
+  }
+  optional string genero = 5;
+  optional int32 duracao_segundos = 6;
+  oneof ano_lancamento_valor {
+    int32 ano_lancamento = 7;
+    google.protobuf.NullValue ano_lancamento_nulo = 8;
+  }
+}
+message AtualizarMusicaRequest {
+  optional int64 id = 1;
+  MusicaAtualizar dados = 2;
+}
+
+message Playlist {
+  int64 id = 1;
+  string nome = 2;
+  optional string descricao = 3;
+  bool publica = 4;
+  int64 usuario_id = 5;
+  repeated int64 musica_ids = 6;
+  google.protobuf.Timestamp criada_em = 7;
+}
+message ListaPlaylists { repeated Playlist items = 1; }
+
+message PlaylistCriar {
+  optional string nome = 1;
+  optional string descricao = 2;
+  optional bool publica = 3;
+  optional int64 usuario_id = 4;
+  IdsMusicas musica_ids = 5;
+}
+message CriarPlaylistRequest {
+  PlaylistCriar dados = 1;
+}
+
+message PlaylistAtualizar {
+  optional string nome = 1;
+  oneof descricao_valor {
+    string descricao = 2;
+    google.protobuf.NullValue descricao_nulo = 3;
+  }
+  optional bool publica = 4;
+  IdsMusicas musica_ids = 5;
+}
+message AtualizarPlaylistRequest {
+  optional int64 id = 1;
+  PlaylistAtualizar dados = 2;
+}

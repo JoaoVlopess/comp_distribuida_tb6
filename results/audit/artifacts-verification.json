@@ -1,0 +1,22 @@
+{
+  "pptx_slides": 21,
+  "pptx_workbooks_matched": 16,
+  "pdf_pages": 30,
+  "pdf_pngs_exact": [
+    "api_cpu_pct.png",
+    "api_mem_mib.png",
+    "failure_pct.png",
+    "mean_bytes.png",
+    "mean_bytes_log.png",
+    "mean_ms.png",
+    "p50_ms.png",
+    "p50_ms_log.png",
+    "p95_ms.png",
+    "p95_ms_log.png",
+    "p99_ms.png",
+    "rps.png",
+    "success_rps.png"
+  ],
+  "pptx_sha256": "7090af2b82233fd3ce7db94b5315b6c020a64cd99b33b3b8cf073e37552049ff",
+  "pdf_sha256": "2df29e7b713cd3303778d800af71f4c9dcd9711f31f651b65c1a2137b488e844"
+}

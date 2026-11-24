@@ -1,0 +1,8 @@
+id: 1
+nome: "Ana"
+idade: 22
+email: "seed-1@example.com"
+ativo: true
+criado_em {
+  seconds: 1767225600
+}

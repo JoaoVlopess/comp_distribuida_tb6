@@ -1,0 +1,67 @@
+{
+  "staged_files": 678,
+  "workspace_bytes": 12869882,
+  "checkout_bytes": 12870828,
+  "files_by_root": {
+    ".dockerignore": 1,
+    ".env.example": 1,
+    ".gitattributes": 1,
+    ".gitignore": 1,
+    "Dockerfile": 1,
+    "README.md": 1,
+    "app": 15,
+    "benchmark": 6,
+    "compose.yaml": 1,
+    "docs": 9,
+    "main.py": 1,
+    "presentation": 7,
+    "protos": 4,
+    "pytest.ini": 1,
+    "requirements-lock.txt": 1,
+    "requirements-tools.txt": 1,
+    "requirements.txt": 1,
+    "results": 613,
+    "scripts": 8,
+    "tests": 4
+  },
+  "largest_files": [
+    [
+      "docs/TRABALHO6_GUIA_DEFESA_TECNICA.pdf",
+      1462402
+    ],
+    [
+      "results/official/9d10f1cf65d0/20261124T012040Z/raw/soap-c3-100-r1/api.log",
+      780909
+    ],
+    [
+      "results/official/9d10f1cf65d0/20261124T012040Z/raw/soap-c3-050-r1/api.log",
+      726180
+    ],
+    [
+      "results/official/9d10f1cf65d0/20261124T012040Z/raw/soap-c2-050-r1/api.log",
+      390486
+    ],
+    [
+      "results/official/9d10f1cf65d0/20261124T012040Z/raw/soap-c2-100-r1/api.log",
+      377831
+    ],
+    [
+      "results/official/9d10f1cf65d0/20261124T012040Z/raw/rest-c3-100-r1/samples.csv.gz",
+      267897
+    ],
+    [
+      "results/official/9d10f1cf65d0/20261124T012040Z/raw/grpc-c3-050-r1/samples.csv.gz",
+      267069
+    ],
+    [
+      "results/official/9d10f1cf65d0/20261124T012040Z/raw/rest-c3-050-r1/samples.csv.gz",
+      264904
+    ]
+  ],
+  "files_over_github_50_mib": 0,
+  "files_over_github_100_mib": 0,
+  "credential_signatures": [],
+  "primary_and_derived_hashes_passed_after_git_checkout": true,
+  "actual_index_preserved": true,
+  "temporary_index_whitespace_exit_code": 0
+}

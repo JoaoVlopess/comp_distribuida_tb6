@@ -1,0 +1,3 @@
+2026-11-24 02:08:07,268 INFO Ramping to 10 users at a rate of 2.00 per second
+2026-11-24 02:08:11,273 INFO All users spawned: {"MusicUser": 10} (10 total users)
+{"operation": "criar_usuario", "wall_start_utc": "2026-11-24T02:08:22.269768+00:00", "wall_end_utc": "2026-11-24T02:09:07.267465+00:00", "duration_s": 45.0, "warmup_s": 15.001110184000936, "drain_s": 0.0453244589989481, "scheduler_overrun_s": 0.0003092360002483474, "users_at_start": 10, "users_at_end": 10, "users_with_samples": 10, "peak_inflight": 10, "warmup": {"successes": 2250}}

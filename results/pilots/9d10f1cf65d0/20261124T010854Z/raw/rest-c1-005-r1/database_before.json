@@ -1,0 +1,38 @@
+{
+  "profile": "principal",
+  "seed": 602026,
+  "sha256": "69ecad156b7f34d09c6b0fd547a8df511e000af646571e45c9b48a1eca3b8ba5",
+  "links_per_playlist": 20,
+  "counts": {
+    "usuarios": 1000,
+    "musicas": 10000,
+    "playlists": 2000,
+    "playlist_musicas": 40000
+  },
+  "id_ranges": {
+    "usuarios": [
+      1,
+      1000
+    ],
+    "musicas": [
+      1,
+      10000
+    ],
+    "playlists": [
+      1,
+      2000
+    ]
+  },
+  "database_bytes": 14792371,
+  "postgres": "17.11 (Debian 17.11-1.pgdg12+2)",
+  "indexes": {
+    "ix_playlist_musicas_musica_id": "CREATE INDEX ix_playlist_musicas_musica_id ON public.playlist_musicas USING btree (musica_id)",
+    "ix_playlists_usuario_id": "CREATE INDEX ix_playlists_usuario_id ON public.playlists USING btree (usuario_id)",
+    "musicas_pkey": "CREATE UNIQUE INDEX musicas_pkey ON public.musicas USING btree (id)",
+    "playlist_musicas_pkey": "CREATE UNIQUE INDEX playlist_musicas_pkey ON public.playlist_musicas USING btree (playlist_id, musica_id)",
+    "playlists_pkey": "CREATE UNIQUE INDEX playlists_pkey ON public.playlists USING btree (id)",
+    "uq_playlist_posicao": "CREATE UNIQUE INDEX uq_playlist_posicao ON public.playlist_musicas USING btree (playlist_id, posicao)",
+    "uq_usuario_email": "CREATE UNIQUE INDEX uq_usuario_email ON public.usuarios USING btree (email)",
+    "usuarios_pkey": "CREATE UNIQUE INDEX usuarios_pkey ON public.usuarios USING btree (id)"
+  }
+}

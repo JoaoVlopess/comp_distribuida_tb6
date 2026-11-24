@@ -1,0 +1,12 @@
+.git
+.venv*
+.tmp
+.chart-data-*
+.pytest_cache
+results
+docs
+presentation
+node_modules
+**/__pycache__
+.env
+.env.*

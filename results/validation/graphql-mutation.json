@@ -1,0 +1,26 @@
+{
+  "status": 200,
+  "body": {
+    "data": {
+      "criarUsuario": {
+        "id": "3",
+        "nome": "Demonstração",
+        "idade": 24,
+        "email": "demo-rede@example.com",
+        "ativo": false,
+        "criadoEm": "2026-11-24T02:23:35.443153+00:00"
+      }
+    }
+  },
+  "request": {
+    "query": "mutation Operacao($input: UsuarioCriar!) { criarUsuario(input: $input) {id nome idade email ativo criadoEm} }",
+    "variables": {
+      "input": {
+        "nome": "Demonstração",
+        "idade": 24,
+        "email": "demo-rede@example.com",
+        "ativo": false
+      }
+    }
+  }
+}
