@@ -1,0 +1,249 @@
+language,technology,case,operation,expected,observed
+java,graphql,F01,criar_usuario,"Usuário criado, normalizado e persistido",aprovado
+java,graphql,F02,listar_usuarios,Usuários completos em ordem de ID,aprovado
+java,graphql,F03,obter_usuario,Usuário conhecido consultado por ID,aprovado
+java,graphql,F04,atualizar_usuario,Campos alterados e demais campos preservados,aprovado
+java,graphql,F05,remover_usuario,Usuário removido e consulta posterior inexistente,aprovado
+java,graphql,F06,criar_musica,Música criada com os atributos fornecidos,aprovado
+java,graphql,F07,listar_musicas,Músicas completas em ordem de ID,aprovado
+java,graphql,F08,obter_musica,Música conhecida consultada por ID,aprovado
+java,graphql,F09,atualizar_musica,Campos da música atualizados e persistidos,aprovado
+java,graphql,F10,remover_musica,Música removida e consulta posterior inexistente,aprovado
+java,graphql,F11,criar_playlist,Playlist criada com vínculos na ordem recebida,aprovado
+java,graphql,F12,listar_playlists,Playlists e vínculos em ordem,aprovado
+java,graphql,F13,obter_playlist,Playlist consultada com seus vínculos,aprovado
+java,graphql,F14,atualizar_playlist,Troca ordenada e atômica de vínculos,aprovado
+java,graphql,F15,remover_playlist_e_vinculos,Playlist e vínculos removidos em cascata,aprovado
+java,graphql,F16,playlists_usuario,Playlists do proprietário filtradas por ID,aprovado
+java,graphql,F17,musicas_playlist,Músicas da playlist ordenadas por posição,aprovado
+java,graphql,F18,playlists_musica,Playlists da música filtradas por associação,aprovado
+java,graphql,F19,id_bigint_inexistente,ID BIGINT inexistente retorna NOT_FOUND,aprovado
+java,graphql,F20,playlist_sem_musicas,Criar playlist vazia retorna INVALID_ARGUMENT,aprovado
+java,graphql,F21,dono_inexistente,Proprietário inexistente retorna NOT_FOUND,aprovado
+java,graphql,F22,excluir_usuario_vinculado,Remover proprietário vinculado retorna FAILED_PRECONDITION,aprovado
+java,graphql,F23,excluir_musica_vinculada,Remover música vinculada retorna FAILED_PRECONDITION,aprovado
+java,graphql,F24,email_duplicado,E-mail duplicado retorna ALREADY_EXISTS,aprovado
+java,graphql,F25,campos_invalidos,"Tipo, tamanho e campos obrigatórios são validados",aprovado
+java,graphql,F26,ids_invalidos,ID não positivo retorna INVALID_ARGUMENT,aprovado
+java,graphql,F27,musica_duplicada,Vínculo duplicado retorna INVALID_ARGUMENT,aprovado
+java,graphql,F28,atualizar_playlist_vazia,"Atualização para lista vazia rejeitada, estado preservado",aprovado
+java,graphql,F29,campos_nulos_e_ausentes,Null explícito limpa campo e patch vazio é rejeitado,aprovado
+java,graphql,F30,booleanos_timestamps_e_dono,"False e timestamp preservados, proprietário imutável",aprovado
+java,graphql,F31,referencia_inexistente_e_atomicidade,Referência inválida provoca rollback integral,aprovado
+java,grpc,F01,criar_usuario,"Usuário criado, normalizado e persistido",aprovado
+java,grpc,F02,listar_usuarios,Usuários completos em ordem de ID,aprovado
+java,grpc,F03,obter_usuario,Usuário conhecido consultado por ID,aprovado
+java,grpc,F04,atualizar_usuario,Campos alterados e demais campos preservados,aprovado
+java,grpc,F05,remover_usuario,Usuário removido e consulta posterior inexistente,aprovado
+java,grpc,F06,criar_musica,Música criada com os atributos fornecidos,aprovado
+java,grpc,F07,listar_musicas,Músicas completas em ordem de ID,aprovado
+java,grpc,F08,obter_musica,Música conhecida consultada por ID,aprovado
+java,grpc,F09,atualizar_musica,Campos da música atualizados e persistidos,aprovado
+java,grpc,F10,remover_musica,Música removida e consulta posterior inexistente,aprovado
+java,grpc,F11,criar_playlist,Playlist criada com vínculos na ordem recebida,aprovado
+java,grpc,F12,listar_playlists,Playlists e vínculos em ordem,aprovado
+java,grpc,F13,obter_playlist,Playlist consultada com seus vínculos,aprovado
+java,grpc,F14,atualizar_playlist,Troca ordenada e atômica de vínculos,aprovado
+java,grpc,F15,remover_playlist_e_vinculos,Playlist e vínculos removidos em cascata,aprovado
+java,grpc,F16,playlists_usuario,Playlists do proprietário filtradas por ID,aprovado
+java,grpc,F17,musicas_playlist,Músicas da playlist ordenadas por posição,aprovado
+java,grpc,F18,playlists_musica,Playlists da música filtradas por associação,aprovado
+java,grpc,F19,id_bigint_inexistente,ID BIGINT inexistente retorna NOT_FOUND,aprovado
+java,grpc,F20,playlist_sem_musicas,Criar playlist vazia retorna INVALID_ARGUMENT,aprovado
+java,grpc,F21,dono_inexistente,Proprietário inexistente retorna NOT_FOUND,aprovado
+java,grpc,F22,excluir_usuario_vinculado,Remover proprietário vinculado retorna FAILED_PRECONDITION,aprovado
+java,grpc,F23,excluir_musica_vinculada,Remover música vinculada retorna FAILED_PRECONDITION,aprovado
+java,grpc,F24,email_duplicado,E-mail duplicado retorna ALREADY_EXISTS,aprovado
+java,grpc,F25,campos_invalidos,"Tipo, tamanho e campos obrigatórios são validados",aprovado
+java,grpc,F26,ids_invalidos,ID não positivo retorna INVALID_ARGUMENT,aprovado
+java,grpc,F27,musica_duplicada,Vínculo duplicado retorna INVALID_ARGUMENT,aprovado
+java,grpc,F28,atualizar_playlist_vazia,"Atualização para lista vazia rejeitada, estado preservado",aprovado
+java,grpc,F29,campos_nulos_e_ausentes,Null explícito limpa campo e patch vazio é rejeitado,aprovado
+java,grpc,F30,booleanos_timestamps_e_dono,"False e timestamp preservados, proprietário imutável",aprovado
+java,grpc,F31,referencia_inexistente_e_atomicidade,Referência inválida provoca rollback integral,aprovado
+java,rest,F01,criar_usuario,"Usuário criado, normalizado e persistido",aprovado
+java,rest,F02,listar_usuarios,Usuários completos em ordem de ID,aprovado
+java,rest,F03,obter_usuario,Usuário conhecido consultado por ID,aprovado
+java,rest,F04,atualizar_usuario,Campos alterados e demais campos preservados,aprovado
+java,rest,F05,remover_usuario,Usuário removido e consulta posterior inexistente,aprovado
+java,rest,F06,criar_musica,Música criada com os atributos fornecidos,aprovado
+java,rest,F07,listar_musicas,Músicas completas em ordem de ID,aprovado
+java,rest,F08,obter_musica,Música conhecida consultada por ID,aprovado
+java,rest,F09,atualizar_musica,Campos da música atualizados e persistidos,aprovado
+java,rest,F10,remover_musica,Música removida e consulta posterior inexistente,aprovado
+java,rest,F11,criar_playlist,Playlist criada com vínculos na ordem recebida,aprovado
+java,rest,F12,listar_playlists,Playlists e vínculos em ordem,aprovado
+java,rest,F13,obter_playlist,Playlist consultada com seus vínculos,aprovado
+java,rest,F14,atualizar_playlist,Troca ordenada e atômica de vínculos,aprovado
+java,rest,F15,remover_playlist_e_vinculos,Playlist e vínculos removidos em cascata,aprovado
+java,rest,F16,playlists_usuario,Playlists do proprietário filtradas por ID,aprovado
+java,rest,F17,musicas_playlist,Músicas da playlist ordenadas por posição,aprovado
+java,rest,F18,playlists_musica,Playlists da música filtradas por associação,aprovado
+java,rest,F19,id_bigint_inexistente,ID BIGINT inexistente retorna NOT_FOUND,aprovado
+java,rest,F20,playlist_sem_musicas,Criar playlist vazia retorna INVALID_ARGUMENT,aprovado
+java,rest,F21,dono_inexistente,Proprietário inexistente retorna NOT_FOUND,aprovado
+java,rest,F22,excluir_usuario_vinculado,Remover proprietário vinculado retorna FAILED_PRECONDITION,aprovado
+java,rest,F23,excluir_musica_vinculada,Remover música vinculada retorna FAILED_PRECONDITION,aprovado
+java,rest,F24,email_duplicado,E-mail duplicado retorna ALREADY_EXISTS,aprovado
+java,rest,F25,campos_invalidos,"Tipo, tamanho e campos obrigatórios são validados",aprovado
+java,rest,F26,ids_invalidos,ID não positivo retorna INVALID_ARGUMENT,aprovado
+java,rest,F27,musica_duplicada,Vínculo duplicado retorna INVALID_ARGUMENT,aprovado
+java,rest,F28,atualizar_playlist_vazia,"Atualização para lista vazia rejeitada, estado preservado",aprovado
+java,rest,F29,campos_nulos_e_ausentes,Null explícito limpa campo e patch vazio é rejeitado,aprovado
+java,rest,F30,booleanos_timestamps_e_dono,"False e timestamp preservados, proprietário imutável",aprovado
+java,rest,F31,referencia_inexistente_e_atomicidade,Referência inválida provoca rollback integral,aprovado
+java,soap,F01,criar_usuario,"Usuário criado, normalizado e persistido",aprovado
+java,soap,F02,listar_usuarios,Usuários completos em ordem de ID,aprovado
+java,soap,F03,obter_usuario,Usuário conhecido consultado por ID,aprovado
+java,soap,F04,atualizar_usuario,Campos alterados e demais campos preservados,aprovado
+java,soap,F05,remover_usuario,Usuário removido e consulta posterior inexistente,aprovado
+java,soap,F06,criar_musica,Música criada com os atributos fornecidos,aprovado
+java,soap,F07,listar_musicas,Músicas completas em ordem de ID,aprovado
+java,soap,F08,obter_musica,Música conhecida consultada por ID,aprovado
+java,soap,F09,atualizar_musica,Campos da música atualizados e persistidos,aprovado
+java,soap,F10,remover_musica,Música removida e consulta posterior inexistente,aprovado
+java,soap,F11,criar_playlist,Playlist criada com vínculos na ordem recebida,aprovado
+java,soap,F12,listar_playlists,Playlists e vínculos em ordem,aprovado
+java,soap,F13,obter_playlist,Playlist consultada com seus vínculos,aprovado
+java,soap,F14,atualizar_playlist,Troca ordenada e atômica de vínculos,aprovado
+java,soap,F15,remover_playlist_e_vinculos,Playlist e vínculos removidos em cascata,aprovado
+java,soap,F16,playlists_usuario,Playlists do proprietário filtradas por ID,aprovado
+java,soap,F17,musicas_playlist,Músicas da playlist ordenadas por posição,aprovado
+java,soap,F18,playlists_musica,Playlists da música filtradas por associação,aprovado
+java,soap,F19,id_bigint_inexistente,ID BIGINT inexistente retorna NOT_FOUND,aprovado
+java,soap,F20,playlist_sem_musicas,Criar playlist vazia retorna INVALID_ARGUMENT,aprovado
+java,soap,F21,dono_inexistente,Proprietário inexistente retorna NOT_FOUND,aprovado
+java,soap,F22,excluir_usuario_vinculado,Remover proprietário vinculado retorna FAILED_PRECONDITION,aprovado
+java,soap,F23,excluir_musica_vinculada,Remover música vinculada retorna FAILED_PRECONDITION,aprovado
+java,soap,F24,email_duplicado,E-mail duplicado retorna ALREADY_EXISTS,aprovado
+java,soap,F25,campos_invalidos,"Tipo, tamanho e campos obrigatórios são validados",aprovado
+java,soap,F26,ids_invalidos,ID não positivo retorna INVALID_ARGUMENT,aprovado
+java,soap,F27,musica_duplicada,Vínculo duplicado retorna INVALID_ARGUMENT,aprovado
+java,soap,F28,atualizar_playlist_vazia,"Atualização para lista vazia rejeitada, estado preservado",aprovado
+java,soap,F29,campos_nulos_e_ausentes,Null explícito limpa campo e patch vazio é rejeitado,aprovado
+java,soap,F30,booleanos_timestamps_e_dono,"False e timestamp preservados, proprietário imutável",aprovado
+java,soap,F31,referencia_inexistente_e_atomicidade,Referência inválida provoca rollback integral,aprovado
+python,graphql,F01,criar_usuario,"Usuário criado, normalizado e persistido",aprovado
+python,graphql,F02,listar_usuarios,Usuários completos em ordem de ID,aprovado
+python,graphql,F03,obter_usuario,Usuário conhecido consultado por ID,aprovado
+python,graphql,F04,atualizar_usuario,Campos alterados e demais campos preservados,aprovado
+python,graphql,F05,remover_usuario,Usuário removido e consulta posterior inexistente,aprovado
+python,graphql,F06,criar_musica,Música criada com os atributos fornecidos,aprovado
+python,graphql,F07,listar_musicas,Músicas completas em ordem de ID,aprovado
+python,graphql,F08,obter_musica,Música conhecida consultada por ID,aprovado
+python,graphql,F09,atualizar_musica,Campos da música atualizados e persistidos,aprovado
+python,graphql,F10,remover_musica,Música removida e consulta posterior inexistente,aprovado
+python,graphql,F11,criar_playlist,Playlist criada com vínculos na ordem recebida,aprovado
+python,graphql,F12,listar_playlists,Playlists e vínculos em ordem,aprovado
+python,graphql,F13,obter_playlist,Playlist consultada com seus vínculos,aprovado
+python,graphql,F14,atualizar_playlist,Troca ordenada e atômica de vínculos,aprovado
+python,graphql,F15,remover_playlist_e_vinculos,Playlist e vínculos removidos em cascata,aprovado
+python,graphql,F16,playlists_usuario,Playlists do proprietário filtradas por ID,aprovado
+python,graphql,F17,musicas_playlist,Músicas da playlist ordenadas por posição,aprovado
+python,graphql,F18,playlists_musica,Playlists da música filtradas por associação,aprovado
+python,graphql,F19,id_bigint_inexistente,ID BIGINT inexistente retorna NOT_FOUND,aprovado
+python,graphql,F20,playlist_sem_musicas,Criar playlist vazia retorna INVALID_ARGUMENT,aprovado
+python,graphql,F21,dono_inexistente,Proprietário inexistente retorna NOT_FOUND,aprovado
+python,graphql,F22,excluir_usuario_vinculado,Remover proprietário vinculado retorna FAILED_PRECONDITION,aprovado
+python,graphql,F23,excluir_musica_vinculada,Remover música vinculada retorna FAILED_PRECONDITION,aprovado
+python,graphql,F24,email_duplicado,E-mail duplicado retorna ALREADY_EXISTS,aprovado
+python,graphql,F25,campos_invalidos,"Tipo, tamanho e campos obrigatórios são validados",aprovado
+python,graphql,F26,ids_invalidos,ID não positivo retorna INVALID_ARGUMENT,aprovado
+python,graphql,F27,musica_duplicada,Vínculo duplicado retorna INVALID_ARGUMENT,aprovado
+python,graphql,F28,atualizar_playlist_vazia,"Atualização para lista vazia rejeitada, estado preservado",aprovado
+python,graphql,F29,campos_nulos_e_ausentes,Null explícito limpa campo e patch vazio é rejeitado,aprovado
+python,graphql,F30,booleanos_timestamps_e_dono,"False e timestamp preservados, proprietário imutável",aprovado
+python,graphql,F31,referencia_inexistente_e_atomicidade,Referência inválida provoca rollback integral,aprovado
+python,grpc,F01,criar_usuario,"Usuário criado, normalizado e persistido",aprovado
+python,grpc,F02,listar_usuarios,Usuários completos em ordem de ID,aprovado
+python,grpc,F03,obter_usuario,Usuário conhecido consultado por ID,aprovado
+python,grpc,F04,atualizar_usuario,Campos alterados e demais campos preservados,aprovado
+python,grpc,F05,remover_usuario,Usuário removido e consulta posterior inexistente,aprovado
+python,grpc,F06,criar_musica,Música criada com os atributos fornecidos,aprovado
+python,grpc,F07,listar_musicas,Músicas completas em ordem de ID,aprovado
+python,grpc,F08,obter_musica,Música conhecida consultada por ID,aprovado
+python,grpc,F09,atualizar_musica,Campos da música atualizados e persistidos,aprovado
+python,grpc,F10,remover_musica,Música removida e consulta posterior inexistente,aprovado
+python,grpc,F11,criar_playlist,Playlist criada com vínculos na ordem recebida,aprovado
+python,grpc,F12,listar_playlists,Playlists e vínculos em ordem,aprovado
+python,grpc,F13,obter_playlist,Playlist consultada com seus vínculos,aprovado
+python,grpc,F14,atualizar_playlist,Troca ordenada e atômica de vínculos,aprovado
+python,grpc,F15,remover_playlist_e_vinculos,Playlist e vínculos removidos em cascata,aprovado
+python,grpc,F16,playlists_usuario,Playlists do proprietário filtradas por ID,aprovado
+python,grpc,F17,musicas_playlist,Músicas da playlist ordenadas por posição,aprovado
+python,grpc,F18,playlists_musica,Playlists da música filtradas por associação,aprovado
+python,grpc,F19,id_bigint_inexistente,ID BIGINT inexistente retorna NOT_FOUND,aprovado
+python,grpc,F20,playlist_sem_musicas,Criar playlist vazia retorna INVALID_ARGUMENT,aprovado
+python,grpc,F21,dono_inexistente,Proprietário inexistente retorna NOT_FOUND,aprovado
+python,grpc,F22,excluir_usuario_vinculado,Remover proprietário vinculado retorna FAILED_PRECONDITION,aprovado
+python,grpc,F23,excluir_musica_vinculada,Remover música vinculada retorna FAILED_PRECONDITION,aprovado
+python,grpc,F24,email_duplicado,E-mail duplicado retorna ALREADY_EXISTS,aprovado
+python,grpc,F25,campos_invalidos,"Tipo, tamanho e campos obrigatórios são validados",aprovado
+python,grpc,F26,ids_invalidos,ID não positivo retorna INVALID_ARGUMENT,aprovado
+python,grpc,F27,musica_duplicada,Vínculo duplicado retorna INVALID_ARGUMENT,aprovado
+python,grpc,F28,atualizar_playlist_vazia,"Atualização para lista vazia rejeitada, estado preservado",aprovado
+python,grpc,F29,campos_nulos_e_ausentes,Null explícito limpa campo e patch vazio é rejeitado,aprovado
+python,grpc,F30,booleanos_timestamps_e_dono,"False e timestamp preservados, proprietário imutável",aprovado
+python,grpc,F31,referencia_inexistente_e_atomicidade,Referência inválida provoca rollback integral,aprovado
+python,rest,F01,criar_usuario,"Usuário criado, normalizado e persistido",aprovado
+python,rest,F02,listar_usuarios,Usuários completos em ordem de ID,aprovado
+python,rest,F03,obter_usuario,Usuário conhecido consultado por ID,aprovado
+python,rest,F04,atualizar_usuario,Campos alterados e demais campos preservados,aprovado
+python,rest,F05,remover_usuario,Usuário removido e consulta posterior inexistente,aprovado
+python,rest,F06,criar_musica,Música criada com os atributos fornecidos,aprovado
+python,rest,F07,listar_musicas,Músicas completas em ordem de ID,aprovado
+python,rest,F08,obter_musica,Música conhecida consultada por ID,aprovado
+python,rest,F09,atualizar_musica,Campos da música atualizados e persistidos,aprovado
+python,rest,F10,remover_musica,Música removida e consulta posterior inexistente,aprovado
+python,rest,F11,criar_playlist,Playlist criada com vínculos na ordem recebida,aprovado
+python,rest,F12,listar_playlists,Playlists e vínculos em ordem,aprovado
+python,rest,F13,obter_playlist,Playlist consultada com seus vínculos,aprovado
+python,rest,F14,atualizar_playlist,Troca ordenada e atômica de vínculos,aprovado
+python,rest,F15,remover_playlist_e_vinculos,Playlist e vínculos removidos em cascata,aprovado
+python,rest,F16,playlists_usuario,Playlists do proprietário filtradas por ID,aprovado
+python,rest,F17,musicas_playlist,Músicas da playlist ordenadas por posição,aprovado
+python,rest,F18,playlists_musica,Playlists da música filtradas por associação,aprovado
+python,rest,F19,id_bigint_inexistente,ID BIGINT inexistente retorna NOT_FOUND,aprovado
+python,rest,F20,playlist_sem_musicas,Criar playlist vazia retorna INVALID_ARGUMENT,aprovado
+python,rest,F21,dono_inexistente,Proprietário inexistente retorna NOT_FOUND,aprovado
+python,rest,F22,excluir_usuario_vinculado,Remover proprietário vinculado retorna FAILED_PRECONDITION,aprovado
+python,rest,F23,excluir_musica_vinculada,Remover música vinculada retorna FAILED_PRECONDITION,aprovado
+python,rest,F24,email_duplicado,E-mail duplicado retorna ALREADY_EXISTS,aprovado
+python,rest,F25,campos_invalidos,"Tipo, tamanho e campos obrigatórios são validados",aprovado
+python,rest,F26,ids_invalidos,ID não positivo retorna INVALID_ARGUMENT,aprovado
+python,rest,F27,musica_duplicada,Vínculo duplicado retorna INVALID_ARGUMENT,aprovado
+python,rest,F28,atualizar_playlist_vazia,"Atualização para lista vazia rejeitada, estado preservado",aprovado
+python,rest,F29,campos_nulos_e_ausentes,Null explícito limpa campo e patch vazio é rejeitado,aprovado
+python,rest,F30,booleanos_timestamps_e_dono,"False e timestamp preservados, proprietário imutável",aprovado
+python,rest,F31,referencia_inexistente_e_atomicidade,Referência inválida provoca rollback integral,aprovado
+python,soap,F01,criar_usuario,"Usuário criado, normalizado e persistido",aprovado
+python,soap,F02,listar_usuarios,Usuários completos em ordem de ID,aprovado
+python,soap,F03,obter_usuario,Usuário conhecido consultado por ID,aprovado
+python,soap,F04,atualizar_usuario,Campos alterados e demais campos preservados,aprovado
+python,soap,F05,remover_usuario,Usuário removido e consulta posterior inexistente,aprovado
+python,soap,F06,criar_musica,Música criada com os atributos fornecidos,aprovado
+python,soap,F07,listar_musicas,Músicas completas em ordem de ID,aprovado
+python,soap,F08,obter_musica,Música conhecida consultada por ID,aprovado
+python,soap,F09,atualizar_musica,Campos da música atualizados e persistidos,aprovado
+python,soap,F10,remover_musica,Música removida e consulta posterior inexistente,aprovado
+python,soap,F11,criar_playlist,Playlist criada com vínculos na ordem recebida,aprovado
+python,soap,F12,listar_playlists,Playlists e vínculos em ordem,aprovado
+python,soap,F13,obter_playlist,Playlist consultada com seus vínculos,aprovado
+python,soap,F14,atualizar_playlist,Troca ordenada e atômica de vínculos,aprovado
+python,soap,F15,remover_playlist_e_vinculos,Playlist e vínculos removidos em cascata,aprovado
+python,soap,F16,playlists_usuario,Playlists do proprietário filtradas por ID,aprovado
+python,soap,F17,musicas_playlist,Músicas da playlist ordenadas por posição,aprovado
+python,soap,F18,playlists_musica,Playlists da música filtradas por associação,aprovado
+python,soap,F19,id_bigint_inexistente,ID BIGINT inexistente retorna NOT_FOUND,aprovado
+python,soap,F20,playlist_sem_musicas,Criar playlist vazia retorna INVALID_ARGUMENT,aprovado
+python,soap,F21,dono_inexistente,Proprietário inexistente retorna NOT_FOUND,aprovado
+python,soap,F22,excluir_usuario_vinculado,Remover proprietário vinculado retorna FAILED_PRECONDITION,aprovado
+python,soap,F23,excluir_musica_vinculada,Remover música vinculada retorna FAILED_PRECONDITION,aprovado
+python,soap,F24,email_duplicado,E-mail duplicado retorna ALREADY_EXISTS,aprovado
+python,soap,F25,campos_invalidos,"Tipo, tamanho e campos obrigatórios são validados",aprovado
+python,soap,F26,ids_invalidos,ID não positivo retorna INVALID_ARGUMENT,aprovado
+python,soap,F27,musica_duplicada,Vínculo duplicado retorna INVALID_ARGUMENT,aprovado
+python,soap,F28,atualizar_playlist_vazia,"Atualização para lista vazia rejeitada, estado preservado",aprovado
+python,soap,F29,campos_nulos_e_ausentes,Null explícito limpa campo e patch vazio é rejeitado,aprovado
+python,soap,F30,booleanos_timestamps_e_dono,"False e timestamp preservados, proprietário imutável",aprovado
+python,soap,F31,referencia_inexistente_e_atomicidade,Referência inválida provoca rollback integral,aprovado

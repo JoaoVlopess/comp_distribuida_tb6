@@ -2,7 +2,7 @@
 
 Universidade de Fortaleza · Prof. Nabor C. Mendonça
 
-Serviço de gerenciamento de usuários, músicas e playlists em Python. REST, SOAP 1.1, GraphQL e gRPC expõem as mesmas 18 operações em processos separados, com domínio compartilhado e PostgreSQL. O escopo acadêmico está no [levantamento dos requisitos](docs/01-requisitos-e-escopo.md) e no [contrato funcional](docs/contrato-funcional.md).
+Serviço de gerenciamento de usuários, músicas e playlists em Python e Java. REST, SOAP 1.1, GraphQL e gRPC expõem as mesmas 18 operações em cada implementação. Cada linguagem usa um domínio compartilhado entre seus quatro servidores e o mesmo schema PostgreSQL. Consulte o [contrato funcional nas oito interfaces](docs/multilang/contrato-funcional.md) e a [arquitetura](docs/multilang/arquitetura.md).
 
 ```mermaid
 flowchart LR
@@ -10,12 +10,15 @@ flowchart LR
     clientes --> soap["SOAP 1.1 · Spyne"]
     clientes --> gql["GraphQL · Strawberry"]
     clientes --> grpc["gRPC · grpcio"]
+    clientes --> java["Java · REST, SOAP, GraphQL e gRPC"]
     rest --> dominio["Serviço de domínio"]
     soap --> dominio
     gql --> dominio
     grpc --> dominio
     dominio --> repo["Repositório SQLAlchemy"]
     repo --> pg[("PostgreSQL 17")]
+    java --> jdominio["Domínio Java e Spring JDBC"]
+    jdominio --> pg
 ```
 
 ## Início rápido
@@ -28,28 +31,29 @@ flowchart LR
 Na raiz, copie `.env.example` para `.env` se desejar sobrescrever portas ou a senha local. Use `Copy-Item .env.example .env` no PowerShell e `cp .env.example .env` em Linux/macOS.
 
 ```sh
-docker compose config --quiet
-docker compose --profile tools build rest tools
-docker compose up -d --wait db
-docker compose run --rm --no-deps tools python -m scripts.seed funcional --reset-experimental
-docker compose up -d --wait rest soap graphql grpc
-docker compose ps
+docker compose -p music-tb6-multilang --profile java --profile tools config --quiet
+docker compose -p music-tb6-multilang --profile tools build rest tools java-rest
+docker compose -p music-tb6-multilang up -d --wait db
+docker compose -p music-tb6-multilang run --rm --no-deps tools python -m scripts.seed funcional --reset-experimental
+docker compose -p music-tb6-multilang up -d --wait rest soap graphql grpc java-rest java-soap java-graphql java-grpc
+docker compose -p music-tb6-multilang --profile java ps
 ```
 
-O reset explícito substitui apenas as quatro tabelas do Music Service na base experimental `music_tb6` do usuário `music`. Para uma base vazia, use `python -m scripts.init_db` no mesmo contêiner. As APIs são publicadas em loopback e compartilham a rede privada `music-tb6_default`.
+O reset explícito substitui apenas as quatro tabelas do Music Service no banco experimental `music_tb6` do usuário `music`. Para uma base vazia, use `python -m scripts.init_db` no mesmo contêiner. As APIs são publicadas em loopback e compartilham a rede privada do projeto.
 
-| Serviço | Porta | Contrato ou interface |
-|---|---:|---|
-| REST | 8001 | [Swagger](http://localhost:8001/docs) e [OpenAPI](http://localhost:8001/openapi.json) |
-| SOAP 1.1 | 8003 | [WSDL](http://localhost:8003/?wsdl) |
-| GraphQL | 8002 | [GraphiQL](http://localhost:8002/graphql) |
-| gRPC | 50051 | [music_service.proto](protos/music_service.proto) |
-| PostgreSQL | 55432 | Banco experimental `music_tb6` |
+| Tecnologia | Python | Java |
+|---|---|---|
+| REST | 8001 · [Swagger](http://localhost:8001/docs) | 8101 · [OpenAPI](http://localhost:8101/openapi.json) |
+| SOAP 1.1 | 8003 · [WSDL](http://localhost:8003/?wsdl) | 8103 · [WSDL](http://localhost:8103/?wsdl) |
+| GraphQL | 8002 · [GraphiQL](http://localhost:8002/graphql) | 8102 · [GraphiQL](http://localhost:8102/graphiql) |
+| gRPC | 50051 · [serviço Protobuf](protos/music_service.proto) | 50052 · mesmo serviço Protobuf |
+| PostgreSQL | 55432 · banco compartilhado `music_tb6` | 55432 |
 
-Com as quatro interfaces no ar, a mesma consulta `obter_usuario(1)` é demonstrada em Python no [roteiro](presentation/roteiro.md) e nas [capturas de rede](results/validation). Exemplo REST, também válido no PowerShell com `curl.exe`:
+Com a massa funcional, a consulta `obter_usuario(1)` devolve o mesmo usuário nas oito interfaces. O [roteiro](presentation/multilang/roteiro.md) mostra a chamada e a validação. Exemplo REST para PowerShell:
 
 ```sh
-curl http://localhost:8001/usuarios/1
+curl.exe http://localhost:8001/usuarios/1
+curl.exe http://localhost:8101/usuarios/1
 ```
 
 Exemplo GraphQL para o GraphiQL:
@@ -63,26 +67,30 @@ query {
 ## Testes e benchmark
 
 ```sh
-docker compose run --rm --no-deps tools python -m scripts.soap_prototype
-docker compose run --rm --no-deps tools python -m pytest -q -m "not network"
-docker compose run --rm --no-deps tools python -m pytest -q --junitxml=results/validation/pytest.xml
-python -m benchmark.run_benchmarks pilots
-python -m benchmark.run_benchmarks official --pilot-dir results/pilots/<maquina>/<campanha>
+docker compose -p music-tb6-multilang run --rm --no-deps -e TEST_MULTILANG=1 tools python -m pytest -q --junitxml=results/multilang/validation/pytest.xml
+python -m benchmark.multilang_campaign pilots
 ```
 
-Os testes integrados também substituem a base experimental. Execute testes ou campanhas sequencialmente. A campanha exige os 12 pilotos correspondentes aprovados. O [guia de reprodução](docs/reproducao-benchmark.md) detalha auditoria, métricas, retomada e geração dos gráficos. O [registro de execução](docs/STATUS-EXECUCAO.md) identifica a campanha desta entrega e as evidências.
+Os testes integrados também substituem a base experimental. Execute testes ou campanhas sequencialmente. O [guia de reprodução](docs/multilang/reproducao.md) inclui a regressão JDBC com JUnit, os 24 pilotos, a campanha de 72 rodadas, a reapuração dos CSVs e a geração de gráficos. A [auditoria da expansão](docs/multilang/auditoria.md) identifica a evidência disponível.
 
 ## Entrega acadêmica
 
-- [Apresentação PPTX](presentation/TRABALHO6_COMPUTACAO_DISTRIBUIDA.pptx) e [roteiro oral](presentation/roteiro.md).
-- [Análise da campanha](docs/analise-desempenho.md) e [guia técnico de defesa](docs/TRABALHO6_GUIA_DEFESA_TECNICA.pdf).
-- [Campanha oficial auditada](results/official/9d10f1cf65d0/20261124T012040Z/audit.json), com 36 rodadas a 10, 50 e 100 usuários.
-- [Auditoria final independente](docs/AUDITORIA_FINAL_TRABALHO6.md), com rastreabilidade, regressões corrigidas e comandos de preparação para publicação.
+- [Apresentação Python × Java](presentation/multilang/TRABALHO6_PYTHON_JAVA.pptx), com 32 slides, notas e 27 gráficos editáveis.
+- [Overview de 10 páginas](docs/multilang/TRABALHO6_OVERVIEW_PYTHON_JAVA.pdf) · [Defesa técnica com 36 perguntas](docs/multilang/TRABALHO6_DEFESA_PYTHON_JAVA.pdf).
+- [Roteiro oral Python × Java](presentation/multilang/roteiro.md) · [Guia de demonstração](docs/multilang/demonstracao.md) · [Perguntas de defesa](presentation/multilang/defesa.md).
+- [Diagramas editáveis](docs/multilang/diagramas/README.md), em Draw.io e Mermaid.
+- [Campanha oficial Python × Java](results/multilang/official/9d10f1cf65d0/20261124T130751Z/) · [Análise de desempenho](docs/multilang/analise-desempenho.md) · [Auditoria da expansão](docs/multilang/auditoria.md) · [Estado da execução](docs/STATUS-EXECUCAO.md).
+
+A campanha concluiu 72/72 rodadas com 859.387 tentativas, 858.560 sucessos e 827 timeouts (0,09623%). SOAP C1 a 100 usuários teve zero respostas validadas nas duas linguagens. Os dados, gráficos e scripts de reprodução são versionáveis no mesmo repositório.
+
+### Acervo Python
+
+A [campanha Python](results/official/9d10f1cf65d0/20261124T012040Z/audit.json) tem 36 rodadas medidas antes da correção de leitura concorrente. Os [pilotos Python](results/pilots/9d10f1cf65d0/20261124T010854Z/audit.json) têm 12 rodadas. A [análise histórica](docs/analise-desempenho.md), o [guia de defesa Python](docs/TRABALHO6_GUIA_DEFESA_TECNICA.pdf) e a [primeira apresentação](presentation/TRABALHO6_COMPUTACAO_DISTRIBUIDA.pptx) descrevem essa versão. Cada coleta tem seus próprios totais.
 
 ## Encerrar o laboratório
 
 ```sh
-docker compose stop
+docker compose -p music-tb6-multilang --profile java stop
 ```
 
 `docker compose down` remove os contêineres e a rede do projeto, preservando o volume local.

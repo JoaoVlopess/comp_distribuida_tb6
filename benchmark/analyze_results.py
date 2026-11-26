@@ -42,9 +42,9 @@ def mib(text):
     return float(amount) * factor.get(unit, math.nan) / 1024**2
 
 
-def resource_metrics(folder, timing, protocol):
+def resource_metrics(folder, timing, protocol, names=None):
     frame = pd.DataFrame(load(folder / "resources.json"))
-    roles = {"api": f"music-tb6-{protocol}-1", "db": "music-tb6-db-1", "load": "music-tb6-load"}
+    roles = names or {"api": f"music-tb6-{protocol}-1", "db": "music-tb6-db-1", "load": "music-tb6-load"}
     output = {}
     if not frame.empty:
         times = pd.to_datetime(frame.time_utc, utc=True, format="mixed")
@@ -122,7 +122,7 @@ def summarize(folder, plan):
         "seed_sha256": before["sha256"], "database_before_bytes": before["database_bytes"],
         "database_after_bytes": after["database_bytes"],
         "users_before": before["counts"]["usuarios"], "users_after": after["counts"]["usuarios"],
-        **resource_metrics(folder, timing, plan["protocol"]),
+        **resource_metrics(folder, timing, plan["protocol"], complete.get("container_names")),
     }
     for q in (50, 90, 95, 99):
         output[f"p{q}_ms"] = data.latency_ms.quantile(q / 100)

@@ -1,0 +1,16 @@
+{
+  "id": "java-rest-c2-005-r1",
+  "language": "java",
+  "protocol": "rest",
+  "scenario": "C2",
+  "users": 5,
+  "rep": 1,
+  "spawn_rate": 1,
+  "warmup_s": 15,
+  "duration_s": 8,
+  "wait_s": 0.05,
+  "seed_profile": "principal",
+  "recovery_s": 2,
+  "target": "http://java-rest:8101",
+  "implementation_version": "sha256:c373cd56449f4e323eae80882332cf47904a7ccb3488f911e3041f2795bb42a6"
+}

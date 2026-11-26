@@ -1,0 +1,36 @@
+{
+  "operation": "listar_musicas_playlist",
+  "wall_start_utc": "2026-11-24T13:04:23.578925+00:00",
+  "wall_end_utc": "2026-11-24T13:04:31.577168+00:00",
+  "duration_s": 8.0,
+  "warmup_s": 15.000352097999894,
+  "drain_s": 0.0418597640000371,
+  "scheduler_overrun_s": 0.0004270409999662661,
+  "users_at_start": 5,
+  "users_at_end": 5,
+  "users_with_samples": 5,
+  "peak_inflight": 5,
+  "warmup": {
+    "successes": 1026
+  },
+  "warmup_windows": [
+    {
+      "start_s": 0,
+      "successes": 217,
+      "failures": 0,
+      "mean_ms": 18.51716312905435
+    },
+    {
+      "start_s": 5,
+      "successes": 387,
+      "failures": 0,
+      "mean_ms": 13.560116051679827
+    },
+    {
+      "start_s": 10,
+      "successes": 422,
+      "failures": 0,
+      "mean_ms": 8.661909549760969
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "operation": "criar_usuario",
+  "wall_start_utc": "2026-11-24T13:02:54.944664+00:00",
+  "wall_end_utc": "2026-11-24T13:03:02.943267+00:00",
+  "duration_s": 8.0,
+  "warmup_s": 15.000902777000192,
+  "drain_s": 0.038445158999820706,
+  "scheduler_overrun_s": 0.0007831650000298396,
+  "users_at_start": 5,
+  "users_at_end": 5,
+  "users_with_samples": 5,
+  "peak_inflight": 5,
+  "warmup": {
+    "successes": 769
+  },
+  "warmup_windows": [
+    {
+      "start_s": 0,
+      "successes": 185,
+      "failures": 0,
+      "mean_ms": 30.93207385945543
+    },
+    {
+      "start_s": 5,
+      "successes": 288,
+      "failures": 0,
+      "mean_ms": 35.92499656949144
+    },
+    {
+      "start_s": 10,
+      "successes": 296,
+      "failures": 0,
+      "mean_ms": 35.51762895268144
+    }
+  ]
+}

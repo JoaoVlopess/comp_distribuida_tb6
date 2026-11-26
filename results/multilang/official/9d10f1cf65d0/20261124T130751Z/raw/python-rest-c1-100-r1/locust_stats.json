@@ -1,0 +1,37 @@
+{
+  "name": "Aggregated",
+  "method": "",
+  "last_request_timestamp": 1795669271.1720428,
+  "start_time": 1795669271.1652744,
+  "num_requests": 2070,
+  "num_none_requests": 0,
+  "num_failures": 0,
+  "total_response_time": 4471024.564079997,
+  "max_response_time": 3062.7368350000097,
+  "min_response_time": 1391.8250960000478,
+  "total_content_length": 257274090,
+  "response_times": {
+    "1800": 65,
+    "1900": 182,
+    "2000": 363,
+    "2100": 386,
+    "1500": 9,
+    "1700": 29,
+    "1600": 12,
+    "1400": 1,
+    "2200": 437,
+    "2300": 279,
+    "2400": 133,
+    "2500": 46,
+    "2700": 42,
+    "2800": 29,
+    "3000": 7,
+    "2600": 21,
+    "2900": 28,
+    "3100": 1
+  },
+  "num_reqs_per_sec": {
+    "1795669271": 2070
+  },
+  "num_fail_per_sec": {}
+}

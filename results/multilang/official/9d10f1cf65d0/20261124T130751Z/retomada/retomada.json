@@ -1,0 +1,55 @@
+{
+  "campaign": "20261124T130751Z",
+  "resumed_utc": "2026-11-26T04:50:58.8926995Z",
+  "resumed_from": 13,
+  "resumed_rounds": 59,
+  "completed_rounds": 72,
+  "incomplete_archive": "incomplete/python-graphql-c1-010-r1-20261126T015109",
+  "original_manifest": "retomada/manifest-before-resume.json",
+  "preserved_input_hashes": 76,
+  "preserved_result_hashes": 156,
+  "archived_file_hashes": 6,
+  "images": {
+    "music-tb6-api": "sha256:2cf2c7700de535a9274a4f1133aa606542016d94efaa5e371d3881a33a9a6610",
+    "music-tb6-tools": "sha256:d48c39b8b2550916dec69ea6f6f36e535e712460f4189e79d52f767f7e03d01b",
+    "postgres:17.11-bookworm": "sha256:665dc7b37ac52a17e298511414c21d23ffa4e6a6ef6225b3e5d59c7afb35e994",
+    "music-tb6-java": "sha256:642ce19d8d14e47f143aac7c78369d69c1cc432e717b62a6cec70649425a18d2"
+  },
+  "docker": {
+    "server_version": "29.4.3",
+    "kernel": "6.6.114.1-microsoft-standard-WSL2",
+    "logical_cpus": 22,
+    "original_vm_memory_bytes": 7990714368,
+    "resumed_vm_memory_bytes": 7990738944,
+    "compose": "5.1.3"
+  },
+  "host_preflight": {
+    "available_memory_bytes": 1845178368,
+    "free_disk_bytes": 103245209600
+  },
+  "sessions": [
+    {
+      "utc_date": "2026-11-24",
+      "rounds": 13,
+      "requests": 56732,
+      "failures": 821,
+      "first_finished_utc": "2026-11-24T13:09:22.057957+00:00",
+      "last_finished_utc": "2026-11-24T13:26:34.399927+00:00",
+      "first_round": "java-soap-c1-100-r1",
+      "last_round": "java-graphql-c1-010-r1",
+      "rounds_with_external_containers": 0
+    },
+    {
+      "utc_date": "2026-11-26",
+      "rounds": 59,
+      "requests": 802655,
+      "failures": 6,
+      "first_finished_utc": "2026-11-26T04:52:23.605743+00:00",
+      "last_finished_utc": "2026-11-26T06:05:46.384902+00:00",
+      "first_round": "python-graphql-c1-010-r1",
+      "last_round": "java-soap-c3-050-r1",
+      "rounds_with_external_containers": 0
+    }
+  ],
+  "stderr_bytes": 0
+}

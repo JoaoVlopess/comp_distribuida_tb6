@@ -1,0 +1,18 @@
+{
+  "finished_utc": "2026-11-26T05:32:58.843400+00:00",
+  "total": 10202,
+  "failures": 0,
+  "elapsed_with_setup_s": 70.23183509999944,
+  "containers": {
+    "api": "afc7e189c36c55b79f5cf6f3a1b765c802111ddb54b241ba6d7b0bb90428929e",
+    "db": "73a2d62f5b741a1c9e8913f224e0fbff0af4265c5dcf8e8717a03ea8d4ae2013",
+    "load": "music-tb6-multilang-load"
+  },
+  "startup_elapsed_s": 2.5285397000006924,
+  "container_names": {
+    "api": "music-tb6-multilang-grpc-1",
+    "db": "music-tb6-multilang-db-1",
+    "load": "music-tb6-multilang-load"
+  },
+  "external_containers": []
+}

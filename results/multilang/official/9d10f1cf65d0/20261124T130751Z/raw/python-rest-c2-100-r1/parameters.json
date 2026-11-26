@@ -1,0 +1,16 @@
+{
+  "id": "python-rest-c2-100-r1",
+  "language": "python",
+  "protocol": "rest",
+  "scenario": "C2",
+  "users": 100,
+  "rep": 1,
+  "spawn_rate": 20,
+  "warmup_s": 15,
+  "duration_s": 45,
+  "wait_s": 0.05,
+  "seed_profile": "principal",
+  "recovery_s": 2,
+  "target": "http://rest:8001",
+  "implementation_version": "sha256:2cf2c7700de535a9274a4f1133aa606542016d94efaa5e371d3881a33a9a6610"
+}

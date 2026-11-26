@@ -13,6 +13,8 @@ from datetime import datetime, timezone
 from pathlib import Path
 from threading import Event, Thread
 
+from benchmark.targets import ENV_KEYS, LANGUAGES, service_name
+
 PROTOCOLS = ("rest", "soap", "graphql", "grpc")
 SCENARIOS = ("C1", "C2", "C3")
 ORDER_SEED = 602026
@@ -67,6 +69,7 @@ def source_hashes():
     paths += list((ROOT / "protos").glob("*.proto"))
     return file_hashes(p for p in paths if p.name not in {
         "analyze_results.py", "audit_campaign.py", "capture_examples.py",
+        "multilang_analysis.py", "audit_multilang.py",
     })
 
 
@@ -154,18 +157,18 @@ def inspect_state(id):
                               '{"state": {{json .State}}, "restart": {{.RestartCount}}}'))
 
 
-def sample_stats(stop, alarm, logs, ids):
+def sample_stats(stop, alarm, logs, ids, external=()):
     failures = 0
     while not stop.is_set():
         try:
             begin = time.time()
-            raw = command("docker", "stats", "--no-stream", "--format", "{{json .}}", *ids, timeout=15)
+            raw = command("docker", "stats", "--no-stream", "--format", "{{json .}}", *ids, *external, timeout=15)
             midpoint = datetime.fromtimestamp((begin + time.time()) / 2, timezone.utc).isoformat()
             for line in raw.splitlines():
                 stat = json.loads(line)
                 stat["time_utc"] = midpoint
                 logs.append(stat)
-                if float(stat["MemPerc"].rstrip("%")) >= 95:
+                if stat["Name"] not in external and float(stat["MemPerc"].rstrip("%")) >= 95:
                     alarm.append(f"Memória crítica em {stat['Name']}")
                     return
             failures = 0
@@ -177,7 +180,7 @@ def sample_stats(stop, alarm, logs, ids):
         stop.wait(1)
 
 
-def run_round(row, campaign):
+def run_round(row, campaign, *, external=()):
     folder = campaign / "raw" / row["id"]
     if (folder / "complete.json").exists():
         print(f"Preservada {row['id']}", flush=True)
@@ -189,21 +192,27 @@ def run_round(row, campaign):
     folder.mkdir(parents=True)
     dump(folder / "parameters.json", row)
     protocol = row["protocol"]
+    comparison = "language" in row
+    service = service_name(row.get("language", "python"), protocol)
     started = time.perf_counter()
-    compose("stop", *PROTOCOLS)
+    compose("stop", *(service_name(lang, kind) for lang in (LANGUAGES if comparison else ("python",))
+                      for kind in PROTOCOLS))
     initial = inside("python", "-m", "scripts.seed", row["seed_profile"], "--reset-experimental")
     dump(folder / "database_before.json", json.loads(initial))
-    compose("up", "-d", "--wait", "--no-deps", "--no-build", protocol, log=folder / "startup.log")
-    api = compose("ps", "-q", protocol)
+    startup = time.perf_counter()
+    compose("up", "-d", "--wait", "--no-deps", "--no-build", service, log=folder / "startup.log")
+    startup_elapsed = time.perf_counter() - startup
+    api = compose("ps", "-q", service)
     db = compose("ps", "-q", "db")
     before = {id: inspect_state(id) for id in (api, db, LOAD)}
     stop, alarm, telemetry = Event(), [], []
-    watcher = Thread(target=sample_stats, args=(stop, alarm, telemetry, (api, db, LOAD)), daemon=True)
+    watcher = Thread(target=sample_stats, args=(stop, alarm, telemetry, (api, db, LOAD), external), daemon=True)
     watcher.start()
     relative = folder.relative_to(ROOT).as_posix()
     with (folder / "locust.log").open("wb") as log:
+        target = ["-e", f"{ENV_KEYS[protocol]}={row['target']}"] if comparison else []
         process = subprocess.Popen(
-            ["docker", "exec", LOAD, "python", "-m", "benchmark.common", relative],
+            ["docker", "exec", *target, LOAD, "python", "-m", "benchmark.common", relative],
             stdout=log, stderr=subprocess.STDOUT,
         )
         try:
@@ -218,7 +227,7 @@ def run_round(row, campaign):
             watcher.join(timeout=18)
             dump(folder / "resources.json", telemetry)
     compose("logs", "--no-color", "--since", before[api]["state"]["StartedAt"],
-            protocol, log=folder / "api.log", check=False)
+            service, log=folder / "api.log", check=False)
     if process.returncode:
         raise RuntimeError(f"{row['id']}: Locust falhou, consulte {folder / 'locust.log'}")
     if alarm:
@@ -249,10 +258,17 @@ def run_round(row, campaign):
                                      "diferenca": delta - successes})
         if delta != successes and locust["num_failures"] == timing["warmup"].get("failures", 0) == 0:
             raise RuntimeError(f"Escritas sem correspondência na base: {row['id']}")
-    dump(folder / "complete.json", {"finished_utc": utc(), "total": locust["num_requests"],
-                                     "failures": locust["num_failures"],
-                                     "elapsed_with_setup_s": time.perf_counter() - started,
-                                     "containers": {"api": api, "db": db, "load": LOAD}})
+    complete = {"finished_utc": utc(), "total": locust["num_requests"],
+                "failures": locust["num_failures"], "elapsed_with_setup_s": time.perf_counter() - started,
+                "containers": {"api": api, "db": db, "load": LOAD}}
+    if comparison:
+        complete["startup_elapsed_s"] = startup_elapsed
+        complete["container_names"] = {
+            role: command("docker", "inspect", id, "--format", "{{.Name}}").lstrip("/")
+            for role, id in complete["containers"].items()
+        }
+        complete["external_containers"] = list(external)
+    dump(folder / "complete.json", complete)
     print(f"{row['id']} | {locust['num_requests']} chamadas | {locust['num_failures']} falhas", flush=True)
     time.sleep(row["recovery_s"])
 

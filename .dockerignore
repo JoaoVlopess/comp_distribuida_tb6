@@ -4,6 +4,11 @@
 .chart-data-*
 .pytest_cache
 results
+!results/validation
+results/validation/*
+!results/validation/music.wsdl
+!results/validation/openapi.json
+java/target
 docs
 presentation
 node_modules

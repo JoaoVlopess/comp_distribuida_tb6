@@ -1,0 +1,16 @@
+{
+  "id": "java-soap-c1-005-r1",
+  "language": "java",
+  "protocol": "soap",
+  "scenario": "C1",
+  "users": 5,
+  "rep": 1,
+  "spawn_rate": 1,
+  "warmup_s": 15,
+  "duration_s": 8,
+  "wait_s": 0.05,
+  "seed_profile": "principal",
+  "recovery_s": 2,
+  "target": "http://java-soap:8103/",
+  "implementation_version": "sha256:642ce19d8d14e47f143aac7c78369d69c1cc432e717b62a6cec70649425a18d2"
+}

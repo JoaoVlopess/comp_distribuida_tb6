@@ -1,0 +1,62 @@
+[
+  {
+    "container": "/music-tb6-multilang-rest-1",
+    "cpu_nanos": 1000000000,
+    "memory_bytes": 536870912,
+    "image": "sha256:2cf2c7700de535a9274a4f1133aa606542016d94efaa5e371d3881a33a9a6610"
+  },
+  {
+    "container": "/music-tb6-multilang-soap-1",
+    "cpu_nanos": 1000000000,
+    "memory_bytes": 536870912,
+    "image": "sha256:2cf2c7700de535a9274a4f1133aa606542016d94efaa5e371d3881a33a9a6610"
+  },
+  {
+    "container": "/music-tb6-multilang-graphql-1",
+    "cpu_nanos": 1000000000,
+    "memory_bytes": 536870912,
+    "image": "sha256:2cf2c7700de535a9274a4f1133aa606542016d94efaa5e371d3881a33a9a6610"
+  },
+  {
+    "container": "/music-tb6-multilang-grpc-1",
+    "cpu_nanos": 1000000000,
+    "memory_bytes": 536870912,
+    "image": "sha256:2cf2c7700de535a9274a4f1133aa606542016d94efaa5e371d3881a33a9a6610"
+  },
+  {
+    "container": "/music-tb6-multilang-java-rest-1",
+    "cpu_nanos": 1000000000,
+    "memory_bytes": 536870912,
+    "image": "sha256:642ce19d8d14e47f143aac7c78369d69c1cc432e717b62a6cec70649425a18d2"
+  },
+  {
+    "container": "/music-tb6-multilang-java-soap-1",
+    "cpu_nanos": 1000000000,
+    "memory_bytes": 536870912,
+    "image": "sha256:642ce19d8d14e47f143aac7c78369d69c1cc432e717b62a6cec70649425a18d2"
+  },
+  {
+    "container": "/music-tb6-multilang-java-graphql-1",
+    "cpu_nanos": 1000000000,
+    "memory_bytes": 536870912,
+    "image": "sha256:642ce19d8d14e47f143aac7c78369d69c1cc432e717b62a6cec70649425a18d2"
+  },
+  {
+    "container": "/music-tb6-multilang-java-grpc-1",
+    "cpu_nanos": 1000000000,
+    "memory_bytes": 536870912,
+    "image": "sha256:642ce19d8d14e47f143aac7c78369d69c1cc432e717b62a6cec70649425a18d2"
+  },
+  {
+    "container": "/music-tb6-multilang-db-1",
+    "cpu_nanos": 2000000000,
+    "memory_bytes": 1073741824,
+    "image": "sha256:665dc7b37ac52a17e298511414c21d23ffa4e6a6ef6225b3e5d59c7afb35e994"
+  },
+  {
+    "container": "/music-tb6-multilang-load",
+    "cpu_nanos": 2000000000,
+    "memory_bytes": 1073741824,
+    "image": "sha256:d48c39b8b2550916dec69ea6f6f36e535e712460f4189e79d52f767f7e03d01b"
+  }
+]

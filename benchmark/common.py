@@ -9,7 +9,7 @@ import gzip
 import json
 import logging
 import time
-from collections import Counter
+from collections import Counter, defaultdict
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -31,6 +31,7 @@ def run(config, initial, folder):
         soap_definition(os.environ["SOAP_URL"].rstrip("/") + "/")
 
     warm_count = Counter()
+    warm_windows = defaultdict(Counter)
     samples = []
     user_numbers = iter(range(1, config["users"] + 1))
     starts = Counter()
@@ -98,7 +99,12 @@ def run(config, initial, folder):
                                 int(not label), label, self.number, simultaneous))
             else:
                 warm_users.add(self.number)
-                warm_count["failures" if label else "successes"] += 1
+                outcome = "failures" if label else "successes"
+                warm_count[outcome] += 1
+                if "language" in config:
+                    window = warm_windows[int((start - ramp_at) // 5) * 5]
+                    window[outcome] += 1
+                    window["latency_sum_ms"] += event["response_time"]
             self.environment.events.request.fire(**event)
 
     env = Environment(user_classes=[MusicUser], stop_timeout=12)
@@ -155,6 +161,12 @@ def run(config, initial, folder):
         "peak_inflight": max((sample[6] for sample in samples), default=0),
         "warmup": dict(warm_count),
     }
+    if "language" in config:
+        summary["warmup_windows"] = [
+            {"start_s": start, "successes": window["successes"], "failures": window["failures"],
+             "mean_ms": window["latency_sum_ms"] / (window["successes"] + window["failures"])}
+            for start, window in sorted(warm_windows.items())
+        ]
     (folder / "timing.json").write_text(json.dumps(summary, indent=2), encoding="utf-8")
     print(json.dumps(summary, ensure_ascii=False))
 

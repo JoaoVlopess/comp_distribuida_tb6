@@ -5,6 +5,7 @@ import gzip
 import json
 import math
 import re
+import subprocess
 from collections import Counter, defaultdict
 from datetime import datetime
 from hashlib import sha256
@@ -64,12 +65,13 @@ def memory_mib(value):
     return float(number) * scales[unit] / 2**20
 
 
-def telemetry(folder, begin, end, protocol):
-    names = {f"music-tb6-{protocol}-1": "api", "music-tb6-load": "load", "music-tb6-db-1": "db"}
+def telemetry(folder, begin, end, protocol, container_names=None):
+    names = ({name: role for role, name in container_names.items()} if container_names else
+             {f"music-tb6-{protocol}-1": "api", "music-tb6-load": "load", "music-tb6-db-1": "db"})
     records = defaultdict(list)
     for frame in read_json(folder / "resources.json"):
         stamp = datetime.fromisoformat(frame["time_utc"])
-        if begin <= stamp < end:
+        if begin <= stamp < end and frame["Name"] in names:
             records[names[frame["Name"]]].append(frame)
     output = {}
     for role in names.values():
@@ -102,10 +104,9 @@ def validate_files(workspace, campaign):
     check_equal(expected <= observed, True, f"{campaign.name}: cobertura do manifesto primário")
     for name, expected_sha in secondary["files"].items():
         check_equal(digest(campaign / name), expected_sha, name)
-    check_equal(
-        digest(workspace / "benchmark/analyze_results.py"), secondary["analyzer_sha256"],
-        "origem dos CSVs e figuras",
-    )
+    expected_analyzer = secondary["analyzer_sha256"]
+    check_equal(historical_digest(workspace, "benchmark/analyze_results.py", expected_analyzer),
+                expected_analyzer, "origem dos CSVs e figuras")
     return len(primary["results"]), len(secondary["files"])
 
 
@@ -174,7 +175,7 @@ def study_round(campaign, plan, row):
         "failure_pct": 100 * len(errors) / len(samples),
         "mean_bytes": fmean(size) if size else None,
         "size_samples": len(size), "locust_average_content_bytes": checks["total_content_length"] / len(samples),
-        **telemetry(folder, begin, end, plan["protocol"]),
+        **telemetry(folder, begin, end, plan["protocol"], complete.get("container_names")),
     }
     for metric, value in metrics.items():
         column = row[metric]
@@ -260,9 +261,21 @@ def historical_source(workspace, official, pilot):
         current = workspace / name
         if digest(current) == expected:
             continue
-        check_equal(digest(archived / name), expected, f"fonte histórica: {name}")
+        evidence = archived / name
+        preserved = digest(evidence) if evidence.is_file() else historical_digest(workspace, name, expected)
+        check_equal(preserved, expected, f"fonte histórica: {name}")
         revisions.append(name)
     return {"hashes": len(measured), "archived_during_audit": revisions}
+
+
+def historical_digest(workspace, name, expected):
+    current = digest(workspace / name)
+    if current == expected:
+        return current
+    original = subprocess.check_output(
+        ["git", "show", f"a5e9f396841cf5d8a07138d0b26a75da7994fa49:{name}"], cwd=workspace,
+    )
+    return sha256(original).hexdigest()
 
 
 def main():

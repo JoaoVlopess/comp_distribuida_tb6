@@ -1,0 +1,36 @@
+{
+  "operation": "listar_usuarios",
+  "wall_start_utc": "2026-11-26T05:44:48.528011+00:00",
+  "wall_end_utc": "2026-11-26T05:45:33.526115+00:00",
+  "duration_s": 45.0,
+  "warmup_s": 15.000824844000363,
+  "drain_s": 0.12620770700004869,
+  "scheduler_overrun_s": 0.0006769449996681942,
+  "users_at_start": 10,
+  "users_at_end": 10,
+  "users_with_samples": 10,
+  "peak_inflight": 10,
+  "warmup": {
+    "successes": 1011
+  },
+  "warmup_windows": [
+    {
+      "start_s": 0,
+      "successes": 287,
+      "failures": 0,
+      "mean_ms": 56.48750027874561
+    },
+    {
+      "start_s": 5,
+      "successes": 361,
+      "failures": 0,
+      "mean_ms": 87.3081548282362
+    },
+    {
+      "start_s": 10,
+      "successes": 363,
+      "failures": 0,
+      "mean_ms": 86.37059745732142
+    }
+  ]
+}

@@ -1,0 +1,480 @@
+graphql-1  | INFO:     Started server process [1]
+graphql-1  | INFO:     Waiting for application startup.
+graphql-1  | INFO:     Application startup complete.
+graphql-1  | INFO:     Uvicorn running on http://0.0.0.0:8002 (Press CTRL+C to quit)
+graphql-1  | Falha inesperada em /graphql
+graphql-1  | Traceback (most recent call last):
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/middleware/errors.py", line 164, in __call__
+graphql-1  |     await self.app(scope, receive, _send)
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/middleware/exceptions.py", line 63, in __call__
+graphql-1  |     await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+graphql-1  |     raise exc
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+graphql-1  |     await app(scope, receive, sender)
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/fastapi/middleware/asyncexitstack.py", line 18, in __call__
+graphql-1  |     await self.app(scope, receive, send)
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 660, in __call__
+graphql-1  |     await self.middleware_stack(scope, receive, send)
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 680, in app
+graphql-1  |     await route.handle(scope, receive, send)
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 276, in handle
+graphql-1  |     await self.app(scope, receive, send)
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/fastapi/routing.py", line 130, in app
+graphql-1  |     await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+graphql-1  |     raise exc
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+graphql-1  |     await app(scope, receive, sender)
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/fastapi/routing.py", line 116, in app
+graphql-1  |     response = await f(request)
+graphql-1  |                ^^^^^^^^^^^^^^^^
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/fastapi/routing.py", line 670, in app
+graphql-1  |     raw_response = await run_endpoint_function(
+graphql-1  |                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/fastapi/routing.py", line 324, in run_endpoint_function
+graphql-1  |     return await dependant.call(**values)
+graphql-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/strawberry/fastapi/router.py", line 233, in handle_http_post
+graphql-1  |     return await self.run(
+graphql-1  |            ^^^^^^^^^^^^^^^
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/strawberry/http/async_base_view.py", line 358, in run
+graphql-1  |     result = await self.execute_operation(
+graphql-1  |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/strawberry/http/async_base_view.py", line 170, in execute_operation
+graphql-1  |     request_data = await self.parse_http_body(request_adapter)
+graphql-1  |                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/strawberry/http/async_base_view.py", line 631, in parse_http_body
+graphql-1  |     data = self.parse_json(await request.get_body())
+graphql-1  |                            ^^^^^^^^^^^^^^^^^^^^^^^^
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/cross_web/request/_starlette.py", line 46, in get_body
+graphql-1  |     return await self._request.body()
+graphql-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/requests.py", line 256, in body
+graphql-1  |     async for chunk in self.stream():
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/requests.py", line 250, in stream
+graphql-1  |     raise ClientDisconnect()
+graphql-1  | starlette.requests.ClientDisconnect
+graphql-1  | ERROR:    Exception in ASGI application
+graphql-1  | Traceback (most recent call last):
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/uvicorn/protocols/http/h11_impl.py", line 415, in run_asgi
+graphql-1  |     result = await app(  # type: ignore[func-returns-value]
+graphql-1  |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/uvicorn/middleware/proxy_headers.py", line 56, in __call__
+graphql-1  |     return await self.app(scope, receive, send)
+graphql-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/fastapi/applications.py", line 1160, in __call__
+graphql-1  |     await super().__call__(scope, receive, send)
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/applications.py", line 90, in __call__
+graphql-1  |     await self.middleware_stack(scope, receive, send)
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/middleware/errors.py", line 186, in __call__
+graphql-1  |     raise exc
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/middleware/errors.py", line 164, in __call__
+graphql-1  |     await self.app(scope, receive, _send)
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/middleware/exceptions.py", line 63, in __call__
+graphql-1  |     await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+graphql-1  |     raise exc
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+graphql-1  |     await app(scope, receive, sender)
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/fastapi/middleware/asyncexitstack.py", line 18, in __call__
+graphql-1  |     await self.app(scope, receive, send)
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 660, in __call__
+graphql-1  |     await self.middleware_stack(scope, receive, send)
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 680, in app
+graphql-1  |     await route.handle(scope, receive, send)
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 276, in handle
+graphql-1  |     await self.app(scope, receive, send)
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/fastapi/routing.py", line 130, in app
+graphql-1  |     await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+graphql-1  |     raise exc
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+graphql-1  |     await app(scope, receive, sender)
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/fastapi/routing.py", line 116, in app
+graphql-1  |     response = await f(request)
+graphql-1  |                ^^^^^^^^^^^^^^^^
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/fastapi/routing.py", line 670, in app
+graphql-1  |     raw_response = await run_endpoint_function(
+graphql-1  |                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/fastapi/routing.py", line 324, in run_endpoint_function
+graphql-1  |     return await dependant.call(**values)
+graphql-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/strawberry/fastapi/router.py", line 233, in handle_http_post
+graphql-1  |     return await self.run(
+graphql-1  |            ^^^^^^^^^^^^^^^
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/strawberry/http/async_base_view.py", line 358, in run
+graphql-1  |     result = await self.execute_operation(
+graphql-1  |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/strawberry/http/async_base_view.py", line 170, in execute_operation
+graphql-1  |     request_data = await self.parse_http_body(request_adapter)
+graphql-1  |                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/strawberry/http/async_base_view.py", line 631, in parse_http_body
+graphql-1  |     data = self.parse_json(await request.get_body())
+graphql-1  |                            ^^^^^^^^^^^^^^^^^^^^^^^^
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/cross_web/request/_starlette.py", line 46, in get_body
+graphql-1  |     return await self._request.body()
+graphql-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/requests.py", line 256, in body
+graphql-1  |     async for chunk in self.stream():
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/requests.py", line 250, in stream
+graphql-1  |     raise ClientDisconnect()
+graphql-1  | starlette.requests.ClientDisconnect
+graphql-1  | Falha inesperada em /graphql
+graphql-1  | Traceback (most recent call last):
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/middleware/errors.py", line 164, in __call__
+graphql-1  |     await self.app(scope, receive, _send)
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/middleware/exceptions.py", line 63, in __call__
+graphql-1  |     await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+graphql-1  |     raise exc
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+graphql-1  |     await app(scope, receive, sender)
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/fastapi/middleware/asyncexitstack.py", line 18, in __call__
+graphql-1  |     await self.app(scope, receive, send)
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 660, in __call__
+graphql-1  |     await self.middleware_stack(scope, receive, send)
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 680, in app
+graphql-1  |     await route.handle(scope, receive, send)
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 276, in handle
+graphql-1  |     await self.app(scope, receive, send)
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/fastapi/routing.py", line 130, in app
+graphql-1  |     await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+graphql-1  |     raise exc
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+graphql-1  |     await app(scope, receive, sender)
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/fastapi/routing.py", line 116, in app
+graphql-1  |     response = await f(request)
+graphql-1  |                ^^^^^^^^^^^^^^^^
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/fastapi/routing.py", line 670, in app
+graphql-1  |     raw_response = await run_endpoint_function(
+graphql-1  |                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/fastapi/routing.py", line 324, in run_endpoint_function
+graphql-1  |     return await dependant.call(**values)
+graphql-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/strawberry/fastapi/router.py", line 233, in handle_http_post
+graphql-1  |     return await self.run(
+graphql-1  |            ^^^^^^^^^^^^^^^
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/strawberry/http/async_base_view.py", line 358, in run
+graphql-1  |     result = await self.execute_operation(
+graphql-1  |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/strawberry/http/async_base_view.py", line 170, in execute_operation
+graphql-1  |     request_data = await self.parse_http_body(request_adapter)
+graphql-1  |                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/strawberry/http/async_base_view.py", line 631, in parse_http_body
+graphql-1  |     data = self.parse_json(await request.get_body())
+graphql-1  |                            ^^^^^^^^^^^^^^^^^^^^^^^^
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/cross_web/request/_starlette.py", line 46, in get_body
+graphql-1  |     return await self._request.body()
+graphql-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/requests.py", line 256, in body
+graphql-1  |     async for chunk in self.stream():
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/requests.py", line 250, in stream
+graphql-1  |     raise ClientDisconnect()
+graphql-1  | starlette.requests.ClientDisconnect
+graphql-1  | ERROR:    Exception in ASGI application
+graphql-1  | Traceback (most recent call last):
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/uvicorn/protocols/http/h11_impl.py", line 415, in run_asgi
+graphql-1  |     result = await app(  # type: ignore[func-returns-value]
+graphql-1  |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/uvicorn/middleware/proxy_headers.py", line 56, in __call__
+graphql-1  |     return await self.app(scope, receive, send)
+graphql-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/fastapi/applications.py", line 1160, in __call__
+graphql-1  |     await super().__call__(scope, receive, send)
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/applications.py", line 90, in __call__
+graphql-1  |     await self.middleware_stack(scope, receive, send)
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/middleware/errors.py", line 186, in __call__
+graphql-1  |     raise exc
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/middleware/errors.py", line 164, in __call__
+graphql-1  |     await self.app(scope, receive, _send)
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/middleware/exceptions.py", line 63, in __call__
+graphql-1  |     await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+graphql-1  |     raise exc
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+graphql-1  |     await app(scope, receive, sender)
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/fastapi/middleware/asyncexitstack.py", line 18, in __call__
+graphql-1  |     await self.app(scope, receive, send)
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 660, in __call__
+graphql-1  |     await self.middleware_stack(scope, receive, send)
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 680, in app
+graphql-1  |     await route.handle(scope, receive, send)
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 276, in handle
+graphql-1  |     await self.app(scope, receive, send)
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/fastapi/routing.py", line 130, in app
+graphql-1  |     await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+graphql-1  |     raise exc
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+graphql-1  |     await app(scope, receive, sender)
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/fastapi/routing.py", line 116, in app
+graphql-1  |     response = await f(request)
+graphql-1  |                ^^^^^^^^^^^^^^^^
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/fastapi/routing.py", line 670, in app
+graphql-1  |     raw_response = await run_endpoint_function(
+graphql-1  |                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/fastapi/routing.py", line 324, in run_endpoint_function
+graphql-1  |     return await dependant.call(**values)
+graphql-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/strawberry/fastapi/router.py", line 233, in handle_http_post
+graphql-1  |     return await self.run(
+graphql-1  |            ^^^^^^^^^^^^^^^
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/strawberry/http/async_base_view.py", line 358, in run
+graphql-1  |     result = await self.execute_operation(
+graphql-1  |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/strawberry/http/async_base_view.py", line 170, in execute_operation
+graphql-1  |     request_data = await self.parse_http_body(request_adapter)
+graphql-1  |                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/strawberry/http/async_base_view.py", line 631, in parse_http_body
+graphql-1  |     data = self.parse_json(await request.get_body())
+graphql-1  |                            ^^^^^^^^^^^^^^^^^^^^^^^^
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/cross_web/request/_starlette.py", line 46, in get_body
+graphql-1  |     return await self._request.body()
+graphql-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/requests.py", line 256, in body
+graphql-1  |     async for chunk in self.stream():
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/requests.py", line 250, in stream
+graphql-1  |     raise ClientDisconnect()
+graphql-1  | starlette.requests.ClientDisconnect
+graphql-1  | Falha inesperada em /graphql
+graphql-1  | Traceback (most recent call last):
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/middleware/errors.py", line 164, in __call__
+graphql-1  |     await self.app(scope, receive, _send)
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/middleware/exceptions.py", line 63, in __call__
+graphql-1  |     await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+graphql-1  |     raise exc
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+graphql-1  |     await app(scope, receive, sender)
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/fastapi/middleware/asyncexitstack.py", line 18, in __call__
+graphql-1  |     await self.app(scope, receive, send)
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 660, in __call__
+graphql-1  |     await self.middleware_stack(scope, receive, send)
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 680, in app
+graphql-1  |     await route.handle(scope, receive, send)
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 276, in handle
+graphql-1  |     await self.app(scope, receive, send)
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/fastapi/routing.py", line 130, in app
+graphql-1  |     await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+graphql-1  |     raise exc
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+graphql-1  |     await app(scope, receive, sender)
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/fastapi/routing.py", line 116, in app
+graphql-1  |     response = await f(request)
+graphql-1  |                ^^^^^^^^^^^^^^^^
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/fastapi/routing.py", line 670, in app
+graphql-1  |     raw_response = await run_endpoint_function(
+graphql-1  |                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/fastapi/routing.py", line 324, in run_endpoint_function
+graphql-1  |     return await dependant.call(**values)
+graphql-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/strawberry/fastapi/router.py", line 233, in handle_http_post
+graphql-1  |     return await self.run(
+graphql-1  |            ^^^^^^^^^^^^^^^
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/strawberry/http/async_base_view.py", line 358, in run
+graphql-1  |     result = await self.execute_operation(
+graphql-1  |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/strawberry/http/async_base_view.py", line 170, in execute_operation
+graphql-1  |     request_data = await self.parse_http_body(request_adapter)
+graphql-1  |                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/strawberry/http/async_base_view.py", line 631, in parse_http_body
+graphql-1  |     data = self.parse_json(await request.get_body())
+graphql-1  |                            ^^^^^^^^^^^^^^^^^^^^^^^^
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/cross_web/request/_starlette.py", line 46, in get_body
+graphql-1  |     return await self._request.body()
+graphql-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/requests.py", line 256, in body
+graphql-1  |     async for chunk in self.stream():
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/requests.py", line 250, in stream
+graphql-1  |     raise ClientDisconnect()
+graphql-1  | starlette.requests.ClientDisconnect
+graphql-1  | ERROR:    Exception in ASGI application
+graphql-1  | Traceback (most recent call last):
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/uvicorn/protocols/http/h11_impl.py", line 415, in run_asgi
+graphql-1  |     result = await app(  # type: ignore[func-returns-value]
+graphql-1  |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/uvicorn/middleware/proxy_headers.py", line 56, in __call__
+graphql-1  |     return await self.app(scope, receive, send)
+graphql-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/fastapi/applications.py", line 1160, in __call__
+graphql-1  |     await super().__call__(scope, receive, send)
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/applications.py", line 90, in __call__
+graphql-1  |     await self.middleware_stack(scope, receive, send)
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/middleware/errors.py", line 186, in __call__
+graphql-1  |     raise exc
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/middleware/errors.py", line 164, in __call__
+graphql-1  |     await self.app(scope, receive, _send)
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/middleware/exceptions.py", line 63, in __call__
+graphql-1  |     await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+graphql-1  |     raise exc
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+graphql-1  |     await app(scope, receive, sender)
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/fastapi/middleware/asyncexitstack.py", line 18, in __call__
+graphql-1  |     await self.app(scope, receive, send)
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 660, in __call__
+graphql-1  |     await self.middleware_stack(scope, receive, send)
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 680, in app
+graphql-1  |     await route.handle(scope, receive, send)
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 276, in handle
+graphql-1  |     await self.app(scope, receive, send)
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/fastapi/routing.py", line 130, in app
+graphql-1  |     await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+graphql-1  |     raise exc
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+graphql-1  |     await app(scope, receive, sender)
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/fastapi/routing.py", line 116, in app
+graphql-1  |     response = await f(request)
+graphql-1  |                ^^^^^^^^^^^^^^^^
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/fastapi/routing.py", line 670, in app
+graphql-1  |     raw_response = await run_endpoint_function(
+graphql-1  |                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/fastapi/routing.py", line 324, in run_endpoint_function
+graphql-1  |     return await dependant.call(**values)
+graphql-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/strawberry/fastapi/router.py", line 233, in handle_http_post
+graphql-1  |     return await self.run(
+graphql-1  |            ^^^^^^^^^^^^^^^
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/strawberry/http/async_base_view.py", line 358, in run
+graphql-1  |     result = await self.execute_operation(
+graphql-1  |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/strawberry/http/async_base_view.py", line 170, in execute_operation
+graphql-1  |     request_data = await self.parse_http_body(request_adapter)
+graphql-1  |                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/strawberry/http/async_base_view.py", line 631, in parse_http_body
+graphql-1  |     data = self.parse_json(await request.get_body())
+graphql-1  |                            ^^^^^^^^^^^^^^^^^^^^^^^^
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/cross_web/request/_starlette.py", line 46, in get_body
+graphql-1  |     return await self._request.body()
+graphql-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/requests.py", line 256, in body
+graphql-1  |     async for chunk in self.stream():
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/requests.py", line 250, in stream
+graphql-1  |     raise ClientDisconnect()
+graphql-1  | starlette.requests.ClientDisconnect
+graphql-1  | Falha inesperada em /graphql
+graphql-1  | Traceback (most recent call last):
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/middleware/errors.py", line 164, in __call__
+graphql-1  |     await self.app(scope, receive, _send)
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/middleware/exceptions.py", line 63, in __call__
+graphql-1  |     await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+graphql-1  |     raise exc
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+graphql-1  |     await app(scope, receive, sender)
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/fastapi/middleware/asyncexitstack.py", line 18, in __call__
+graphql-1  |     await self.app(scope, receive, send)
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 660, in __call__
+graphql-1  |     await self.middleware_stack(scope, receive, send)
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 680, in app
+graphql-1  |     await route.handle(scope, receive, send)
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 276, in handle
+graphql-1  |     await self.app(scope, receive, send)
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/fastapi/routing.py", line 130, in app
+graphql-1  |     await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+graphql-1  |     raise exc
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+graphql-1  |     await app(scope, receive, sender)
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/fastapi/routing.py", line 116, in app
+graphql-1  |     response = await f(request)
+graphql-1  |                ^^^^^^^^^^^^^^^^
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/fastapi/routing.py", line 670, in app
+graphql-1  |     raw_response = await run_endpoint_function(
+graphql-1  |                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/fastapi/routing.py", line 324, in run_endpoint_function
+graphql-1  |     return await dependant.call(**values)
+graphql-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/strawberry/fastapi/router.py", line 233, in handle_http_post
+graphql-1  |     return await self.run(
+graphql-1  |            ^^^^^^^^^^^^^^^
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/strawberry/http/async_base_view.py", line 358, in run
+graphql-1  |     result = await self.execute_operation(
+graphql-1  |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/strawberry/http/async_base_view.py", line 170, in execute_operation
+graphql-1  |     request_data = await self.parse_http_body(request_adapter)
+graphql-1  |                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/strawberry/http/async_base_view.py", line 631, in parse_http_body
+graphql-1  |     data = self.parse_json(await request.get_body())
+graphql-1  |                            ^^^^^^^^^^^^^^^^^^^^^^^^
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/cross_web/request/_starlette.py", line 46, in get_body
+graphql-1  |     return await self._request.body()
+graphql-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/requests.py", line 256, in body
+graphql-1  |     async for chunk in self.stream():
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/requests.py", line 250, in stream
+graphql-1  |     raise ClientDisconnect()
+graphql-1  | starlette.requests.ClientDisconnect
+graphql-1  | ERROR:    Exception in ASGI application
+graphql-1  | Traceback (most recent call last):
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/uvicorn/protocols/http/h11_impl.py", line 415, in run_asgi
+graphql-1  |     result = await app(  # type: ignore[func-returns-value]
+graphql-1  |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/uvicorn/middleware/proxy_headers.py", line 56, in __call__
+graphql-1  |     return await self.app(scope, receive, send)
+graphql-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/fastapi/applications.py", line 1160, in __call__
+graphql-1  |     await super().__call__(scope, receive, send)
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/applications.py", line 90, in __call__
+graphql-1  |     await self.middleware_stack(scope, receive, send)
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/middleware/errors.py", line 186, in __call__
+graphql-1  |     raise exc
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/middleware/errors.py", line 164, in __call__
+graphql-1  |     await self.app(scope, receive, _send)
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/middleware/exceptions.py", line 63, in __call__
+graphql-1  |     await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+graphql-1  |     raise exc
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+graphql-1  |     await app(scope, receive, sender)
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/fastapi/middleware/asyncexitstack.py", line 18, in __call__
+graphql-1  |     await self.app(scope, receive, send)
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 660, in __call__
+graphql-1  |     await self.middleware_stack(scope, receive, send)
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 680, in app
+graphql-1  |     await route.handle(scope, receive, send)
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 276, in handle
+graphql-1  |     await self.app(scope, receive, send)
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/fastapi/routing.py", line 130, in app
+graphql-1  |     await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+graphql-1  |     raise exc
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+graphql-1  |     await app(scope, receive, sender)
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/fastapi/routing.py", line 116, in app
+graphql-1  |     response = await f(request)
+graphql-1  |                ^^^^^^^^^^^^^^^^
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/fastapi/routing.py", line 670, in app
+graphql-1  |     raw_response = await run_endpoint_function(
+graphql-1  |                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/fastapi/routing.py", line 324, in run_endpoint_function
+graphql-1  |     return await dependant.call(**values)
+graphql-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/strawberry/fastapi/router.py", line 233, in handle_http_post
+graphql-1  |     return await self.run(
+graphql-1  |            ^^^^^^^^^^^^^^^
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/strawberry/http/async_base_view.py", line 358, in run
+graphql-1  |     result = await self.execute_operation(
+graphql-1  |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/strawberry/http/async_base_view.py", line 170, in execute_operation
+graphql-1  |     request_data = await self.parse_http_body(request_adapter)
+graphql-1  |                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/strawberry/http/async_base_view.py", line 631, in parse_http_body
+graphql-1  |     data = self.parse_json(await request.get_body())
+graphql-1  |                            ^^^^^^^^^^^^^^^^^^^^^^^^
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/cross_web/request/_starlette.py", line 46, in get_body
+graphql-1  |     return await self._request.body()
+graphql-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/requests.py", line 256, in body
+graphql-1  |     async for chunk in self.stream():
+graphql-1  |   File "/usr/local/lib/python3.11/site-packages/starlette/requests.py", line 250, in stream
+graphql-1  |     raise ClientDisconnect()
+graphql-1  | starlette.requests.ClientDisconnect
+graphql-1  | INFO:     Shutting down
+graphql-1  | INFO:     Waiting for application shutdown.
+graphql-1  | INFO:     Application shutdown complete.
+graphql-1  | INFO:     Finished server process [1]

@@ -26,6 +26,21 @@ x-service: &service
   cpus: 1.0
   mem_limit: 512m
 
+x-java-service: &java-service
+  <<: *service
+  build: { context: ., dockerfile: java/Dockerfile }
+  image: music-tb6-java
+  profiles: [java]
+  environment:
+    <<: *db-env
+    DB_HOST: db
+    DB_PORT: "5432"
+    DB_POOL_SIZE: "16"
+    SERVER_THREADS: "16"
+    JAVA_TOOL_OPTIONS: >-
+      -XX:ActiveProcessorCount=1 -XX:InitialRAMPercentage=10 -XX:MaxRAMPercentage=50
+      -XX:+UseSerialGC -Duser.timezone=UTC -Xlog:gc*:stdout:time,uptime,level,tags
+
 services:
   db:
     image: postgres:17.11-bookworm
@@ -68,6 +83,38 @@ services:
     healthcheck:
       <<: *api-healthcheck
       test: ["CMD", "python", "-m", "scripts.health", "grpc"]
+  java-rest:
+    <<: *java-service
+    command: ["--spring.profiles.active=rest"]
+    ports: ["127.0.0.1:${JAVA_REST_PORT:-8101}:8101"]
+    healthcheck:
+      <<: *api-healthcheck
+      start_period: 25s
+      test: ["CMD", "wget", "-q", "-O", "/dev/null", "http://127.0.0.1:8101/health"]
+  java-graphql:
+    <<: *java-service
+    command: ["--spring.profiles.active=graphql"]
+    ports: ["127.0.0.1:${JAVA_GRAPHQL_PORT:-8102}:8102"]
+    healthcheck:
+      <<: *api-healthcheck
+      start_period: 25s
+      test: ["CMD", "wget", "-q", "-O", "/dev/null", "http://127.0.0.1:8102/health"]
+  java-soap:
+    <<: *java-service
+    command: ["--spring.profiles.active=soap"]
+    ports: ["127.0.0.1:${JAVA_SOAP_PORT:-8103}:8103"]
+    healthcheck:
+      <<: *api-healthcheck
+      start_period: 25s
+      test: ["CMD", "wget", "-q", "-O", "/dev/null", "http://127.0.0.1:8103/health"]
+  java-grpc:
+    <<: *java-service
+    command: ["--spring.profiles.active=grpc"]
+    ports: ["127.0.0.1:${JAVA_GRPC_PORT:-50052}:50052"]
+    healthcheck:
+      <<: *api-healthcheck
+      start_period: 25s
+      test: ["CMD", "bash", "-c", "true </dev/tcp/127.0.0.1/50052"]
   tools:
     build: { context: ., target: tools }
     image: music-tb6-tools
@@ -80,6 +127,10 @@ services:
       GRAPHQL_URL: http://graphql:8002/graphql
       SOAP_URL: http://soap:8003/
       GRPC_TARGET: grpc:50051
+      JAVA_REST_URL: http://java-rest:8101
+      JAVA_GRAPHQL_URL: http://java-graphql:8102/graphql
+      JAVA_SOAP_URL: http://java-soap:8103/
+      JAVA_GRPC_TARGET: java-grpc:50052
     volumes: ["./results:/srv/music/results"]
     cpus: 2.0
     mem_limit: 1024m

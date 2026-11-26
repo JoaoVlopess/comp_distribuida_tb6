@@ -1,0 +1,74 @@
+Estimativa dos pilotos: 96.9 min para 72 rodadas
+Campanha: results\multilang\official\9d10f1cf65d0\20261124T130751Z
+Preservada java-soap-c1-100-r1
+Preservada python-soap-c1-100-r1
+Preservada python-graphql-c3-100-r1
+Preservada java-graphql-c3-100-r1
+Preservada python-soap-c2-100-r1
+Preservada java-soap-c2-100-r1
+Preservada python-grpc-c2-010-r1
+Preservada java-grpc-c2-010-r1
+Preservada java-rest-c1-050-r1
+Preservada python-rest-c1-050-r1
+Preservada java-graphql-c2-010-r1
+Preservada python-graphql-c2-010-r1
+Preservada java-graphql-c1-010-r1
+python-graphql-c1-010-r1 | 1076 chamadas | 0 falhas
+python-graphql-c1-100-r1 | 1113 chamadas | 0 falhas
+java-graphql-c1-100-r1 | 3511 chamadas | 0 falhas
+java-rest-c3-050-r1 | 35363 chamadas | 0 falhas
+python-rest-c3-050-r1 | 12043 chamadas | 0 falhas
+python-rest-c2-050-r1 | 8632 chamadas | 0 falhas
+java-rest-c2-050-r1 | 38354 chamadas | 0 falhas
+python-rest-c1-100-r1 | 2070 chamadas | 0 falhas
+java-rest-c1-100-r1 | 8419 chamadas | 0 falhas
+python-graphql-c3-050-r1 | 6630 chamadas | 0 falhas
+java-graphql-c3-050-r1 | 29813 chamadas | 0 falhas
+python-grpc-c3-050-r1 | 11921 chamadas | 0 falhas
+java-grpc-c3-050-r1 | 36864 chamadas | 0 falhas
+python-soap-c1-010-r1 | 413 chamadas | 0 falhas
+java-soap-c1-010-r1 | 456 chamadas | 0 falhas
+python-grpc-c1-010-r1 | 1864 chamadas | 0 falhas
+java-grpc-c1-010-r1 | 7908 chamadas | 0 falhas
+python-rest-c3-100-r1 | 13098 chamadas | 0 falhas
+java-rest-c3-100-r1 | 52920 chamadas | 0 falhas
+python-graphql-c3-010-r1 | 5381 chamadas | 0 falhas
+java-graphql-c3-010-r1 | 8004 chamadas | 0 falhas
+java-rest-c3-010-r1 | 7995 chamadas | 0 falhas
+python-rest-c3-010-r1 | 7658 chamadas | 0 falhas
+python-graphql-c2-100-r1 | 5864 chamadas | 0 falhas
+java-graphql-c2-100-r1 | 26441 chamadas | 0 falhas
+java-soap-c1-050-r1 | 623 chamadas | 0 falhas
+python-soap-c1-050-r1 | 444 chamadas | 0 falhas
+java-soap-c2-050-r1 | 13700 chamadas | 0 falhas
+python-soap-c2-050-r1 | 5782 chamadas | 0 falhas
+java-soap-c3-100-r1 | 17250 chamadas | 0 falhas
+python-soap-c3-100-r1 | 9462 chamadas | 6 falhas
+java-grpc-c2-050-r1 | 39427 chamadas | 0 falhas
+python-grpc-c2-050-r1 | 10202 chamadas | 0 falhas
+python-grpc-c1-050-r1 | 2205 chamadas | 0 falhas
+java-grpc-c1-050-r1 | 10089 chamadas | 0 falhas
+java-grpc-c1-100-r1 | 9963 chamadas | 0 falhas
+python-grpc-c1-100-r1 | 2211 chamadas | 0 falhas
+python-graphql-c2-050-r1 | 5926 chamadas | 0 falhas
+java-graphql-c2-050-r1 | 22837 chamadas | 0 falhas
+python-rest-c2-010-r1 | 7191 chamadas | 0 falhas
+java-rest-c2-010-r1 | 8193 chamadas | 0 falhas
+java-rest-c1-010-r1 | 7892 chamadas | 0 falhas
+python-rest-c1-010-r1 | 3045 chamadas | 0 falhas
+python-grpc-c2-100-r1 | 9952 chamadas | 0 falhas
+java-grpc-c2-100-r1 | 64666 chamadas | 0 falhas
+python-graphql-c1-050-r1 | 1016 chamadas | 0 falhas
+java-graphql-c1-050-r1 | 3380 chamadas | 0 falhas
+java-grpc-c3-100-r1 | 70702 chamadas | 0 falhas
+python-grpc-c3-100-r1 | 13181 chamadas | 0 falhas
+python-rest-c2-100-r1 | 9833 chamadas | 0 falhas
+java-rest-c2-100-r1 | 43454 chamadas | 0 falhas
+python-soap-c2-010-r1 | 6897 chamadas | 0 falhas
+java-soap-c2-010-r1 | 7887 chamadas | 0 falhas
+python-soap-c3-010-r1 | 7422 chamadas | 0 falhas
+java-soap-c3-010-r1 | 7731 chamadas | 0 falhas
+python-grpc-c3-010-r1 | 7834 chamadas | 0 falhas
+java-grpc-c3-010-r1 | 8040 chamadas | 0 falhas
+python-soap-c3-050-r1 | 9734 chamadas | 0 falhas
+java-soap-c3-050-r1 | 20673 chamadas | 0 falhas

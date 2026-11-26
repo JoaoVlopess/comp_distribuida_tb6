@@ -1,0 +1,389 @@
+java-graphql-1  | Picked up JAVA_TOOL_OPTIONS: -XX:ActiveProcessorCount=1 -XX:InitialRAMPercentage=10 -XX:MaxRAMPercentage=50 -XX:+UseSerialGC -Duser.timezone=UTC -Xlog:gc*:stdout:time,uptime,level,tags
+java-graphql-1  | [2026-11-24T13:03:52.310+0000][0.004s][info][gc,init] CardTable entry size: 512
+java-graphql-1  | [2026-11-24T13:03:52.310+0000][0.004s][info][gc     ] Using Serial
+java-graphql-1  | [2026-11-24T13:03:52.311+0000][0.004s][info][gc,init] Version: 21.0.9+10-LTS (release)
+java-graphql-1  | [2026-11-24T13:03:52.311+0000][0.004s][info][gc,init] CPUs: 22 total, 1 available
+java-graphql-1  | [2026-11-24T13:03:52.311+0000][0.004s][info][gc,init] Memory: 512M
+java-graphql-1  | [2026-11-24T13:03:52.311+0000][0.004s][info][gc,init] Large Page Support: Disabled
+java-graphql-1  | [2026-11-24T13:03:52.311+0000][0.004s][info][gc,init] NUMA Support: Disabled
+java-graphql-1  | [2026-11-24T13:03:52.311+0000][0.004s][info][gc,init] Compressed Oops: Enabled (32-bit)
+java-graphql-1  | [2026-11-24T13:03:52.311+0000][0.004s][info][gc,init] Heap Min Capacity: 8M
+java-graphql-1  | [2026-11-24T13:03:52.311+0000][0.004s][info][gc,init] Heap Initial Capacity: 52M
+java-graphql-1  | [2026-11-24T13:03:52.311+0000][0.004s][info][gc,init] Heap Max Capacity: 256M
+java-graphql-1  | [2026-11-24T13:03:52.311+0000][0.004s][info][gc,init] Pre-touch: Disabled
+java-graphql-1  | [2026-11-24T13:03:52.323+0000][0.017s][info][gc,metaspace] CDS archive(s) mapped at: [0x00007231c1000000-0x00007231c1bb2000-0x00007231c1bb2000), size 12263424, SharedBaseAddress: 0x00007231c1000000, ArchiveRelocationMode: 1.
+java-graphql-1  | [2026-11-24T13:03:52.323+0000][0.017s][info][gc,metaspace] Compressed class space mapped at: 0x00007231c2000000-0x0000723202000000, reserved size: 1073741824
+java-graphql-1  | [2026-11-24T13:03:52.323+0000][0.017s][info][gc,metaspace] Narrow klass base: 0x00007231c1000000, Narrow klass shift: 0, Narrow klass range: 0x100000000
+java-graphql-1  | [2026-11-24T13:03:53.023+0000][0.717s][info][gc,start    ] GC(0) Pause Young (Allocation Failure)
+java-graphql-1  | [2026-11-24T13:03:53.030+0000][0.723s][info][gc,heap     ] GC(0) DefNew: 14272K(16000K)->1231K(16000K) Eden: 14272K(14272K)->0K(14272K) From: 0K(1728K)->1231K(1728K)
+java-graphql-1  | [2026-11-24T13:03:53.030+0000][0.723s][info][gc,heap     ] GC(0) Tenured: 999K(35520K)->999K(35520K)
+java-graphql-1  | [2026-11-24T13:03:53.030+0000][0.724s][info][gc,metaspace] GC(0) Metaspace: 1756K(1984K)->1756K(1984K) NonClass: 1568K(1664K)->1568K(1664K) Class: 187K(320K)->187K(320K)
+java-graphql-1  | [2026-11-24T13:03:53.030+0000][0.724s][info][gc          ] GC(0) Pause Young (Allocation Failure) 14M->2M(50M) 6.440ms
+java-graphql-1  | [2026-11-24T13:03:53.030+0000][0.724s][info][gc,cpu      ] GC(0) User=0.01s Sys=0.00s Real=0.00s
+java-graphql-1  | [2026-11-24T13:03:53.735+0000][1.429s][info][gc,start    ] GC(1) Pause Young (Allocation Failure)
+java-graphql-1  | [2026-11-24T13:03:53.740+0000][1.433s][info][gc,heap     ] GC(1) DefNew: 15503K(16000K)->779K(16000K) Eden: 14272K(14272K)->0K(14272K) From: 1231K(1728K)->779K(1728K)
+java-graphql-1  | [2026-11-24T13:03:53.740+0000][1.433s][info][gc,heap     ] GC(1) Tenured: 999K(35520K)->2193K(35520K)
+java-graphql-1  | [2026-11-24T13:03:53.740+0000][1.433s][info][gc,metaspace] GC(1) Metaspace: 3256K(3456K)->3256K(3456K) NonClass: 2911K(3008K)->2911K(3008K) Class: 344K(448K)->344K(448K)
+java-graphql-1  | [2026-11-24T13:03:53.740+0000][1.433s][info][gc          ] GC(1) Pause Young (Allocation Failure) 16M->2M(50M) 4.614ms
+java-graphql-1  | [2026-11-24T13:03:53.740+0000][1.433s][info][gc,cpu      ] GC(1) User=0.00s Sys=0.00s Real=0.00s
+java-graphql-1  | [2026-11-24T13:03:54.213+0000][1.907s][info][gc,start    ] GC(2) Pause Young (Allocation Failure)
+java-graphql-1  | [2026-11-24T13:03:54.217+0000][1.911s][info][gc,heap     ] GC(2) DefNew: 15051K(16000K)->1224K(16000K) Eden: 14272K(14272K)->0K(14272K) From: 779K(1728K)->1224K(1728K)
+java-graphql-1  | [2026-11-24T13:03:54.217+0000][1.911s][info][gc,heap     ] GC(2) Tenured: 2193K(35520K)->2193K(35520K)
+java-graphql-1  | [2026-11-24T13:03:54.217+0000][1.911s][info][gc,metaspace] GC(2) Metaspace: 5301K(5632K)->5301K(5632K) NonClass: 4678K(4864K)->4678K(4864K) Class: 623K(768K)->623K(768K)
+java-graphql-1  | [2026-11-24T13:03:54.217+0000][1.911s][info][gc          ] GC(2) Pause Young (Allocation Failure) 16M->3M(50M) 4.165ms
+java-graphql-1  | [2026-11-24T13:03:54.217+0000][1.911s][info][gc,cpu      ] GC(2) User=0.01s Sys=0.00s Real=0.00s
+java-graphql-1  | [2026-11-24T13:03:54.818+0000][2.512s][info][gc,start    ] GC(3) Pause Young (Allocation Failure)
+java-graphql-1  | [2026-11-24T13:03:54.823+0000][2.517s][info][gc,heap     ] GC(3) DefNew: 15496K(16000K)->1354K(16000K) Eden: 14272K(14272K)->0K(14272K) From: 1224K(1728K)->1354K(1728K)
+java-graphql-1  | [2026-11-24T13:03:54.823+0000][2.517s][info][gc,heap     ] GC(3) Tenured: 2193K(35520K)->2917K(35520K)
+java-graphql-1  | [2026-11-24T13:03:54.823+0000][2.517s][info][gc,metaspace] GC(3) Metaspace: 7861K(8192K)->7861K(8192K) NonClass: 6885K(7104K)->6885K(7104K) Class: 975K(1088K)->975K(1088K)
+java-graphql-1  | [2026-11-24T13:03:54.823+0000][2.517s][info][gc          ] GC(3) Pause Young (Allocation Failure) 17M->4M(50M) 5.046ms
+java-graphql-1  | [2026-11-24T13:03:54.823+0000][2.517s][info][gc,cpu      ] GC(3) User=0.00s Sys=0.01s Real=0.01s
+java-graphql-1  | [2026-11-24T13:03:55.415+0000][3.108s][info][gc,start    ] GC(4) Pause Young (Allocation Failure)
+java-graphql-1  | [2026-11-24T13:03:55.421+0000][3.114s][info][gc,heap     ] GC(4) DefNew: 15626K(16000K)->733K(16000K) Eden: 14272K(14272K)->0K(14272K) From: 1354K(1728K)->733K(1728K)
+java-graphql-1  | [2026-11-24T13:03:55.421+0000][3.114s][info][gc,heap     ] GC(4) Tenured: 2917K(35520K)->4208K(35520K)
+java-graphql-1  | [2026-11-24T13:03:55.421+0000][3.114s][info][gc,metaspace] GC(4) Metaspace: 10261K(10624K)->10261K(10624K) NonClass: 8910K(9088K)->8910K(9088K) Class: 1351K(1536K)->1351K(1536K)
+java-graphql-1  | [2026-11-24T13:03:55.421+0000][3.114s][info][gc          ] GC(4) Pause Young (Allocation Failure) 18M->4M(50M) 6.101ms
+java-graphql-1  | [2026-11-24T13:03:55.421+0000][3.114s][info][gc,cpu      ] GC(4) User=0.01s Sys=0.00s Real=0.01s
+java-graphql-1  | 2026-11-24T13:03:55.526Z  INFO 1 --- [music-service] [           main] musicservice.MusicApplication            : Starting MusicApplication v1.0.0 using Java 21.0.9 with PID 1 (/opt/music/service.jar started by ? in /opt/music)
+java-graphql-1  | 2026-11-24T13:03:55.530Z  INFO 1 --- [music-service] [           main] musicservice.MusicApplication            : The following 1 profile is active: "graphql"
+java-graphql-1  | [2026-11-24T13:03:55.921+0000][3.614s][info][gc,start    ] GC(5) Pause Young (Allocation Failure)
+java-graphql-1  | [2026-11-24T13:03:55.927+0000][3.620s][info][gc,heap     ] GC(5) DefNew: 15005K(16000K)->1228K(16000K) Eden: 14272K(14272K)->0K(14272K) From: 733K(1728K)->1228K(1728K)
+java-graphql-1  | [2026-11-24T13:03:55.927+0000][3.621s][info][gc,heap     ] GC(5) Tenured: 4208K(35520K)->4208K(35520K)
+java-graphql-1  | [2026-11-24T13:03:55.927+0000][3.621s][info][gc,metaspace] GC(5) Metaspace: 12071K(12416K)->12071K(12416K) NonClass: 10461K(10688K)->10461K(10688K) Class: 1610K(1728K)->1610K(1728K)
+java-graphql-1  | [2026-11-24T13:03:55.927+0000][3.621s][info][gc          ] GC(5) Pause Young (Allocation Failure) 18M->5M(50M) 6.386ms
+java-graphql-1  | [2026-11-24T13:03:55.927+0000][3.621s][info][gc,cpu      ] GC(5) User=0.00s Sys=0.00s Real=0.00s
+java-graphql-1  | [2026-11-24T13:03:56.442+0000][4.136s][info][gc,start    ] GC(6) Pause Young (Allocation Failure)
+java-graphql-1  | [2026-11-24T13:03:56.450+0000][4.144s][info][gc,heap     ] GC(6) DefNew: 15500K(16000K)->1359K(16000K) Eden: 14272K(14272K)->0K(14272K) From: 1228K(1728K)->1359K(1728K)
+java-graphql-1  | [2026-11-24T13:03:56.450+0000][4.144s][info][gc,heap     ] GC(6) Tenured: 4208K(35520K)->4879K(35520K)
+java-graphql-1  | [2026-11-24T13:03:56.450+0000][4.144s][info][gc,metaspace] GC(6) Metaspace: 13245K(13632K)->13245K(13632K) NonClass: 11524K(11776K)->11524K(11776K) Class: 1720K(1856K)->1720K(1856K)
+java-graphql-1  | [2026-11-24T13:03:56.450+0000][4.144s][info][gc          ] GC(6) Pause Young (Allocation Failure) 19M->6M(50M) 7.965ms
+java-graphql-1  | [2026-11-24T13:03:56.450+0000][4.144s][info][gc,cpu      ] GC(6) User=0.01s Sys=0.00s Real=0.00s
+java-graphql-1  | [2026-11-24T13:03:56.953+0000][4.647s][info][gc,start    ] GC(7) Pause Young (Allocation Failure)
+java-graphql-1  | [2026-11-24T13:03:57.015+0000][4.708s][info][gc,heap     ] GC(7) DefNew: 15631K(16000K)->1655K(16000K) Eden: 14272K(14272K)->0K(14272K) From: 1359K(1728K)->1655K(1728K)
+java-graphql-1  | [2026-11-24T13:03:57.015+0000][4.708s][info][gc,heap     ] GC(7) Tenured: 4879K(35520K)->5395K(35520K)
+java-graphql-1  | [2026-11-24T13:03:57.015+0000][4.708s][info][gc,metaspace] GC(7) Metaspace: 14311K(14656K)->14311K(14656K) NonClass: 12479K(12672K)->12479K(12672K) Class: 1832K(1984K)->1832K(1984K)
+java-graphql-1  | [2026-11-24T13:03:57.015+0000][4.709s][info][gc          ] GC(7) Pause Young (Allocation Failure) 20M->6M(50M) 61.871ms
+java-graphql-1  | [2026-11-24T13:03:57.015+0000][4.709s][info][gc,cpu      ] GC(7) User=0.01s Sys=0.00s Real=0.06s
+java-graphql-1  | [2026-11-24T13:03:57.647+0000][5.340s][info][gc,start    ] GC(8) Pause Young (Allocation Failure)
+java-graphql-1  | [2026-11-24T13:03:57.655+0000][5.348s][info][gc,heap     ] GC(8) DefNew: 15927K(16000K)->1419K(16000K) Eden: 14272K(14272K)->0K(14272K) From: 1655K(1728K)->1419K(1728K)
+java-graphql-1  | [2026-11-24T13:03:57.655+0000][5.348s][info][gc,heap     ] GC(8) Tenured: 5395K(35520K)->6201K(35520K)
+java-graphql-1  | [2026-11-24T13:03:57.655+0000][5.348s][info][gc,metaspace] GC(8) Metaspace: 15284K(15744K)->15284K(15744K) NonClass: 13337K(13568K)->13337K(13568K) Class: 1946K(2176K)->1946K(2176K)
+java-graphql-1  | [2026-11-24T13:03:57.655+0000][5.348s][info][gc          ] GC(8) Pause Young (Allocation Failure) 20M->7M(50M) 8.326ms
+java-graphql-1  | [2026-11-24T13:03:57.710+0000][5.404s][info][gc,cpu      ] GC(8) User=0.02s Sys=0.00s Real=0.01s
+java-graphql-1  | [2026-11-24T13:03:58.522+0000][6.215s][info][gc,start    ] GC(9) Pause Young (Allocation Failure)
+java-graphql-1  | [2026-11-24T13:03:58.532+0000][6.226s][info][gc,heap     ] GC(9) DefNew: 15691K(16000K)->793K(16000K) Eden: 14272K(14272K)->0K(14272K) From: 1419K(1728K)->793K(1728K)
+java-graphql-1  | [2026-11-24T13:03:58.532+0000][6.226s][info][gc,heap     ] GC(9) Tenured: 6201K(35520K)->7577K(35520K)
+java-graphql-1  | [2026-11-24T13:03:58.532+0000][6.226s][info][gc,metaspace] GC(9) Metaspace: 17012K(17472K)->17012K(17472K) NonClass: 14855K(15104K)->14855K(15104K) Class: 2156K(2368K)->2156K(2368K)
+java-graphql-1  | [2026-11-24T13:03:58.532+0000][6.226s][info][gc          ] GC(9) Pause Young (Allocation Failure) 21M->8M(50M) 10.660ms
+java-graphql-1  | [2026-11-24T13:03:58.532+0000][6.226s][info][gc,cpu      ] GC(9) User=0.02s Sys=0.01s Real=0.01s
+java-graphql-1  | [2026-11-24T13:03:59.129+0000][6.823s][info][gc,start    ] GC(10) Pause Young (Allocation Failure)
+java-graphql-1  | [2026-11-24T13:03:59.136+0000][6.830s][info][gc,heap     ] GC(10) DefNew: 15065K(16000K)->1504K(16000K) Eden: 14272K(14272K)->0K(14272K) From: 793K(1728K)->1504K(1728K)
+java-graphql-1  | [2026-11-24T13:03:59.136+0000][6.830s][info][gc,heap     ] GC(10) Tenured: 7577K(35520K)->7577K(35520K)
+java-graphql-1  | [2026-11-24T13:03:59.136+0000][6.830s][info][gc,metaspace] GC(10) Metaspace: 18420K(18880K)->18420K(18880K) NonClass: 16037K(16320K)->16037K(16320K) Class: 2382K(2560K)->2382K(2560K)
+java-graphql-1  | [2026-11-24T13:03:59.136+0000][6.830s][info][gc          ] GC(10) Pause Young (Allocation Failure) 22M->8M(50M) 7.464ms
+java-graphql-1  | [2026-11-24T13:03:59.136+0000][6.830s][info][gc,cpu      ] GC(10) User=0.01s Sys=0.00s Real=0.01s
+java-graphql-1  | [2026-11-24T13:03:59.521+0000][7.214s][info][gc,start    ] GC(11) Pause Young (Allocation Failure)
+java-graphql-1  | [2026-11-24T13:03:59.532+0000][7.226s][info][gc,heap     ] GC(11) DefNew: 15776K(16000K)->1243K(16000K) Eden: 14272K(14272K)->0K(14272K) From: 1504K(1728K)->1243K(1728K)
+java-graphql-1  | [2026-11-24T13:03:59.532+0000][7.226s][info][gc,heap     ] GC(11) Tenured: 7577K(35520K)->8257K(35520K)
+java-graphql-1  | [2026-11-24T13:03:59.532+0000][7.226s][info][gc,metaspace] GC(11) Metaspace: 20111K(20608K)->20111K(20608K) NonClass: 17440K(17728K)->17440K(17728K) Class: 2671K(2880K)->2671K(2880K)
+java-graphql-1  | [2026-11-24T13:03:59.532+0000][7.226s][info][gc          ] GC(11) Pause Young (Allocation Failure) 22M->9M(50M) 11.493ms
+java-graphql-1  | [2026-11-24T13:03:59.532+0000][7.226s][info][gc,cpu      ] GC(11) User=0.01s Sys=0.00s Real=0.00s
+java-graphql-1  | [2026-11-24T13:03:59.941+0000][7.635s][info][gc,start    ] GC(12) Pause Full (Metadata GC Threshold)
+java-graphql-1  | [2026-11-24T13:03:59.941+0000][7.635s][info][gc,phases,start] GC(12) Phase 1: Mark live objects
+java-graphql-1  | [2026-11-24T13:04:00.035+0000][7.729s][info][gc,phases      ] GC(12) Phase 1: Mark live objects 94.018ms
+java-graphql-1  | [2026-11-24T13:04:00.036+0000][7.729s][info][gc,phases,start] GC(12) Phase 2: Compute new object addresses
+java-graphql-1  | [2026-11-24T13:04:00.043+0000][7.737s][info][gc,phases      ] GC(12) Phase 2: Compute new object addresses 7.579ms
+java-graphql-1  | [2026-11-24T13:04:00.043+0000][7.737s][info][gc,phases,start] GC(12) Phase 3: Adjust pointers
+java-graphql-1  | [2026-11-24T13:04:00.058+0000][7.751s][info][gc,phases      ] GC(12) Phase 3: Adjust pointers 14.248ms
+java-graphql-1  | [2026-11-24T13:04:00.058+0000][7.751s][info][gc,phases,start] GC(12) Phase 4: Move objects
+java-graphql-1  | [2026-11-24T13:04:00.060+0000][7.754s][info][gc,phases      ] GC(12) Phase 4: Move objects 2.349ms
+java-graphql-1  | [2026-11-24T13:04:00.061+0000][7.754s][info][gc,heap        ] GC(12) DefNew: 8675K(16000K)->0K(16064K) Eden: 7432K(14272K)->0K(14336K) From: 1243K(1728K)->0K(1728K)
+java-graphql-1  | [2026-11-24T13:04:00.061+0000][7.754s][info][gc,heap        ] GC(12) Tenured: 8257K(35520K)->10232K(35520K)
+java-graphql-1  | [2026-11-24T13:04:00.061+0000][7.754s][info][gc,metaspace   ] GC(12) Metaspace: 21056K(21504K)->21056K(21504K) NonClass: 18204K(18432K)->18204K(18432K) Class: 2851K(3072K)->2851K(3072K)
+java-graphql-1  | [2026-11-24T13:04:00.061+0000][7.754s][info][gc             ] GC(12) Pause Full (Metadata GC Threshold) 16M->9M(50M) 119.237ms
+java-graphql-1  | [2026-11-24T13:04:00.061+0000][7.754s][info][gc,cpu         ] GC(12) User=0.10s Sys=0.00s Real=0.12s
+java-graphql-1  | 2026-11-24T13:04:00.359Z  INFO 1 --- [music-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8102 (http)
+java-graphql-1  | 2026-11-24T13:04:00.435Z  INFO 1 --- [music-service] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+java-graphql-1  | 2026-11-24T13:04:00.436Z  INFO 1 --- [music-service] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.55]
+java-graphql-1  | [2026-11-24T13:04:00.733+0000][8.427s][info][gc,start       ] GC(13) Pause Young (Allocation Failure)
+java-graphql-1  | [2026-11-24T13:04:00.738+0000][8.432s][info][gc,heap        ] GC(13) DefNew: 14336K(16064K)->1728K(16064K) Eden: 14336K(14336K)->0K(14336K) From: 0K(1728K)->1728K(1728K)
+java-graphql-1  | [2026-11-24T13:04:00.738+0000][8.432s][info][gc,heap        ] GC(13) Tenured: 10232K(35520K)->10856K(35520K)
+java-graphql-1  | [2026-11-24T13:04:00.738+0000][8.432s][info][gc,metaspace   ] GC(13) Metaspace: 23819K(24256K)->23819K(24256K) NonClass: 20671K(20928K)->20671K(20928K) Class: 3147K(3328K)->3147K(3328K)
+java-graphql-1  | [2026-11-24T13:04:00.738+0000][8.432s][info][gc             ] GC(13) Pause Young (Allocation Failure) 23M->12M(50M) 5.304ms
+java-graphql-1  | [2026-11-24T13:04:00.739+0000][8.432s][info][gc,cpu         ] GC(13) User=0.00s Sys=0.00s Real=0.00s
+java-graphql-1  | 2026-11-24T13:04:00.810Z  INFO 1 --- [music-service] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+java-graphql-1  | 2026-11-24T13:04:00.813Z  INFO 1 --- [music-service] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 5167 ms
+java-graphql-1  | [2026-11-24T13:04:01.035+0000][8.729s][info][gc,start       ] GC(14) Pause Young (Allocation Failure)
+java-graphql-1  | [2026-11-24T13:04:01.040+0000][8.734s][info][gc,heap        ] GC(14) DefNew: 16064K(16064K)->418K(16064K) Eden: 14336K(14336K)->0K(14336K) From: 1728K(1728K)->418K(1728K)
+java-graphql-1  | [2026-11-24T13:04:01.040+0000][8.734s][info][gc,heap        ] GC(14) Tenured: 10856K(35520K)->12513K(35520K)
+java-graphql-1  | [2026-11-24T13:04:01.040+0000][8.734s][info][gc,metaspace   ] GC(14) Metaspace: 26799K(27264K)->26799K(27264K) NonClass: 23329K(23552K)->23329K(23552K) Class: 3470K(3712K)->3470K(3712K)
+java-graphql-1  | [2026-11-24T13:04:01.040+0000][8.734s][info][gc             ] GC(14) Pause Young (Allocation Failure) 26M->12M(50M) 5.546ms
+java-graphql-1  | [2026-11-24T13:04:01.041+0000][8.734s][info][gc,cpu         ] GC(14) User=0.02s Sys=0.00s Real=0.01s
+java-graphql-1  | [2026-11-24T13:04:01.440+0000][9.134s][info][gc,start       ] GC(15) Pause Young (Allocation Failure)
+java-graphql-1  | [2026-11-24T13:04:01.445+0000][9.138s][info][gc,heap        ] GC(15) DefNew: 14754K(16064K)->1027K(16064K) Eden: 14336K(14336K)->0K(14336K) From: 418K(1728K)->1027K(1728K)
+java-graphql-1  | [2026-11-24T13:04:01.445+0000][9.138s][info][gc,heap        ] GC(15) Tenured: 12513K(35520K)->12513K(35520K)
+java-graphql-1  | [2026-11-24T13:04:01.445+0000][9.138s][info][gc,metaspace   ] GC(15) Metaspace: 28771K(29312K)->28771K(29312K) NonClass: 24996K(25280K)->24996K(25280K) Class: 3774K(4032K)->3774K(4032K)
+java-graphql-1  | [2026-11-24T13:04:01.445+0000][9.138s][info][gc             ] GC(15) Pause Young (Allocation Failure) 26M->13M(50M) 4.493ms
+java-graphql-1  | [2026-11-24T13:04:01.445+0000][9.138s][info][gc,cpu         ] GC(15) User=0.00s Sys=0.00s Real=0.00s
+java-graphql-1  | [2026-11-24T13:04:01.749+0000][9.445s][info][gc,start       ] GC(16) Pause Young (Allocation Failure)
+java-graphql-1  | [2026-11-24T13:04:01.753+0000][9.449s][info][gc,heap        ] GC(16) DefNew: 15363K(16064K)->1185K(16064K) Eden: 14336K(14336K)->0K(14336K) From: 1027K(1728K)->1185K(1728K)
+java-graphql-1  | [2026-11-24T13:04:01.753+0000][9.449s][info][gc,heap        ] GC(16) Tenured: 12513K(35520K)->12869K(35520K)
+java-graphql-1  | [2026-11-24T13:04:01.753+0000][9.449s][info][gc,metaspace   ] GC(16) Metaspace: 30096K(30656K)->30096K(30656K) NonClass: 26164K(26496K)->26164K(26496K) Class: 3931K(4160K)->3931K(4160K)
+java-graphql-1  | [2026-11-24T13:04:01.753+0000][9.449s][info][gc             ] GC(16) Pause Young (Allocation Failure) 27M->13M(50M) 3.858ms
+java-graphql-1  | [2026-11-24T13:04:01.807+0000][9.503s][info][gc,cpu         ] GC(16) User=0.01s Sys=0.00s Real=0.01s
+java-graphql-1  | [2026-11-24T13:04:01.935+0000][9.630s][info][gc,start       ] GC(17) Pause Young (Allocation Failure)
+java-graphql-1  | [2026-11-24T13:04:01.939+0000][9.635s][info][gc,heap        ] GC(17) DefNew: 15521K(16064K)->855K(16064K) Eden: 14336K(14336K)->0K(14336K) From: 1185K(1728K)->855K(1728K)
+java-graphql-1  | [2026-11-24T13:04:01.939+0000][9.635s][info][gc,heap        ] GC(17) Tenured: 12869K(35520K)->13503K(35520K)
+java-graphql-1  | [2026-11-24T13:04:01.939+0000][9.635s][info][gc,metaspace   ] GC(17) Metaspace: 30767K(31232K)->30767K(31232K) NonClass: 26682K(26944K)->26682K(26944K) Class: 4084K(4288K)->4084K(4288K)
+java-graphql-1  | [2026-11-24T13:04:01.939+0000][9.635s][info][gc             ] GC(17) Pause Young (Allocation Failure) 27M->14M(50M) 4.333ms
+java-graphql-1  | [2026-11-24T13:04:01.939+0000][9.635s][info][gc,cpu         ] GC(17) User=0.00s Sys=0.00s Real=0.01s
+java-graphql-1  | [2026-11-24T13:04:02.137+0000][9.833s][info][gc,start       ] GC(18) Pause Young (Allocation Failure)
+java-graphql-1  | [2026-11-24T13:04:02.141+0000][9.837s][info][gc,heap        ] GC(18) DefNew: 15191K(16064K)->1174K(16064K) Eden: 14336K(14336K)->0K(14336K) From: 855K(1728K)->1174K(1728K)
+java-graphql-1  | [2026-11-24T13:04:02.141+0000][9.837s][info][gc,heap        ] GC(18) Tenured: 13503K(35520K)->13503K(35520K)
+java-graphql-1  | [2026-11-24T13:04:02.141+0000][9.837s][info][gc,metaspace   ] GC(18) Metaspace: 31708K(32256K)->31708K(32256K) NonClass: 27481K(27776K)->27481K(27776K) Class: 4226K(4480K)->4226K(4480K)
+java-graphql-1  | [2026-11-24T13:04:02.142+0000][9.837s][info][gc             ] GC(18) Pause Young (Allocation Failure) 28M->14M(50M) 4.211ms
+java-graphql-1  | [2026-11-24T13:04:02.142+0000][9.837s][info][gc,cpu         ] GC(18) User=0.01s Sys=0.00s Real=0.01s
+java-graphql-1  | [2026-11-24T13:04:02.508+0000][10.204s][info][gc,start       ] GC(19) Pause Young (Allocation Failure)
+java-graphql-1  | [2026-11-24T13:04:02.513+0000][10.209s][info][gc,heap        ] GC(19) DefNew: 15510K(16064K)->997K(16064K) Eden: 14336K(14336K)->0K(14336K) From: 1174K(1728K)->997K(1728K)
+java-graphql-1  | [2026-11-24T13:04:02.513+0000][10.209s][info][gc,heap        ] GC(19) Tenured: 13503K(35520K)->14033K(35520K)
+java-graphql-1  | [2026-11-24T13:04:02.513+0000][10.209s][info][gc,metaspace   ] GC(19) Metaspace: 32942K(33536K)->32942K(33536K) NonClass: 28550K(28864K)->28550K(28864K) Class: 4391K(4672K)->4391K(4672K)
+java-graphql-1  | [2026-11-24T13:04:02.513+0000][10.209s][info][gc             ] GC(19) Pause Young (Allocation Failure) 28M->14M(50M) 5.592ms
+java-graphql-1  | [2026-11-24T13:04:02.513+0000][10.209s][info][gc,cpu         ] GC(19) User=0.01s Sys=0.00s Real=0.01s
+java-graphql-1  | [2026-11-24T13:04:03.023+0000][10.719s][info][gc,start       ] GC(20) Pause Young (Allocation Failure)
+java-graphql-1  | [2026-11-24T13:04:03.029+0000][10.725s][info][gc,heap        ] GC(20) DefNew: 15333K(16064K)->1727K(16064K) Eden: 14336K(14336K)->0K(14336K) From: 997K(1728K)->1727K(1728K)
+java-graphql-1  | [2026-11-24T13:04:03.029+0000][10.725s][info][gc,heap        ] GC(20) Tenured: 14033K(35520K)->14600K(35520K)
+java-graphql-1  | [2026-11-24T13:04:03.029+0000][10.725s][info][gc,metaspace   ] GC(20) Metaspace: 34238K(34752K)->34238K(34752K) NonClass: 29672K(29952K)->29672K(29952K) Class: 4565K(4800K)->4565K(4800K)
+java-graphql-1  | [2026-11-24T13:04:03.029+0000][10.725s][info][gc             ] GC(20) Pause Young (Allocation Failure) 28M->15M(50M) 5.777ms
+java-graphql-1  | [2026-11-24T13:04:03.029+0000][10.725s][info][gc,cpu         ] GC(20) User=0.01s Sys=0.00s Real=0.00s
+java-graphql-1  | [2026-11-24T13:04:03.330+0000][11.025s][info][gc,start       ] GC(21) Pause Full (Metadata GC Threshold)
+java-graphql-1  | [2026-11-24T13:04:03.330+0000][11.025s][info][gc,phases,start] GC(21) Phase 1: Mark live objects
+java-graphql-1  | [2026-11-24T13:04:03.359+0000][11.055s][info][gc,phases      ] GC(21) Phase 1: Mark live objects 29.033ms
+java-graphql-1  | [2026-11-24T13:04:03.359+0000][11.055s][info][gc,phases,start] GC(21) Phase 2: Compute new object addresses
+java-graphql-1  | [2026-11-24T13:04:03.369+0000][11.065s][info][gc,phases      ] GC(21) Phase 2: Compute new object addresses 9.909ms
+java-graphql-1  | [2026-11-24T13:04:03.369+0000][11.065s][info][gc,phases,start] GC(21) Phase 3: Adjust pointers
+java-graphql-1  | [2026-11-24T13:04:03.409+0000][11.105s][info][gc,phases      ] GC(21) Phase 3: Adjust pointers 40.713ms
+java-graphql-1  | [2026-11-24T13:04:03.410+0000][11.105s][info][gc,phases,start] GC(21) Phase 4: Move objects
+java-graphql-1  | [2026-11-24T13:04:03.412+0000][11.108s][info][gc,phases      ] GC(21) Phase 4: Move objects 2.862ms
+java-graphql-1  | [2026-11-24T13:04:03.413+0000][11.109s][info][gc,heap        ] GC(21) DefNew: 12876K(16064K)->0K(16064K) Eden: 11148K(14336K)->0K(14336K) From: 1727K(1728K)->0K(1728K)
+java-graphql-1  | [2026-11-24T13:04:03.413+0000][11.109s][info][gc,heap        ] GC(21) Tenured: 14600K(35520K)->16793K(35520K)
+java-graphql-1  | [2026-11-24T13:04:03.413+0000][11.109s][info][gc,metaspace   ] GC(21) Metaspace: 35267K(35840K)->35267K(35840K) NonClass: 30566K(30912K)->30566K(30912K) Class: 4701K(4928K)->4701K(4928K)
+java-graphql-1  | [2026-11-24T13:04:03.413+0000][11.109s][info][gc             ] GC(21) Pause Full (Metadata GC Threshold) 26M->16M(50M) 83.632ms
+java-graphql-1  | [2026-11-24T13:04:03.413+0000][11.109s][info][gc,cpu         ] GC(21) User=0.06s Sys=0.00s Real=0.09s
+java-graphql-1  | 2026-11-24T13:04:03.645Z  INFO 1 --- [music-service] [           main] efaultSchemaResourceGraphQlSourceBuilder : Loaded 1 resource(s) in the GraphQL schema.
+java-graphql-1  | [2026-11-24T13:04:03.662+0000][11.358s][info][gc,start       ] GC(22) Pause Young (Allocation Failure)
+java-graphql-1  | [2026-11-24T13:04:03.665+0000][11.361s][info][gc,heap        ] GC(22) DefNew: 14336K(16064K)->453K(16064K) Eden: 14336K(14336K)->0K(14336K) From: 0K(1728K)->453K(1728K)
+java-graphql-1  | [2026-11-24T13:04:03.665+0000][11.361s][info][gc,heap        ] GC(22) Tenured: 16793K(35520K)->16793K(35520K)
+java-graphql-1  | [2026-11-24T13:04:03.665+0000][11.361s][info][gc,metaspace   ] GC(22) Metaspace: 36804K(37376K)->36804K(37376K) NonClass: 31859K(32192K)->31859K(32192K) Class: 4945K(5184K)->4945K(5184K)
+java-graphql-1  | [2026-11-24T13:04:03.665+0000][11.361s][info][gc             ] GC(22) Pause Young (Allocation Failure) 30M->16M(50M) 3.066ms
+java-graphql-1  | [2026-11-24T13:04:03.708+0000][11.403s][info][gc,cpu         ] GC(22) User=0.00s Sys=0.00s Real=0.00s
+java-graphql-1  | [2026-11-24T13:04:04.052+0000][11.748s][info][gc,start       ] GC(23) Pause Young (Allocation Failure)
+java-graphql-1  | [2026-11-24T13:04:04.056+0000][11.752s][info][gc,heap        ] GC(23) DefNew: 14789K(16064K)->887K(16064K) Eden: 14336K(14336K)->0K(14336K) From: 453K(1728K)->887K(1728K)
+java-graphql-1  | [2026-11-24T13:04:04.056+0000][11.752s][info][gc,heap        ] GC(23) Tenured: 16793K(35520K)->16793K(35520K)
+java-graphql-1  | [2026-11-24T13:04:04.056+0000][11.752s][info][gc,metaspace   ] GC(23) Metaspace: 38680K(39232K)->38680K(39232K) NonClass: 33432K(33728K)->33432K(33728K) Class: 5248K(5504K)->5248K(5504K)
+java-graphql-1  | [2026-11-24T13:04:04.056+0000][11.752s][info][gc             ] GC(23) Pause Young (Allocation Failure) 30M->17M(50M) 3.402ms
+java-graphql-1  | [2026-11-24T13:04:04.056+0000][11.752s][info][gc,cpu         ] GC(23) User=0.00s Sys=0.00s Real=0.00s
+java-graphql-1  | 2026-11-24T13:04:04.219Z  INFO 1 --- [music-service] [           main] o.s.b.a.g.GraphQlAutoConfiguration       : GraphQL schema inspection:
+java-graphql-1  | 	Unmapped fields: {}
+java-graphql-1  | 	Unmapped registrations: {}
+java-graphql-1  | 	Unmapped arguments: {}
+java-graphql-1  | 	Skipped types: [Usuario, Usuario, Musica, Musica, Playlist, Playlist, Playlist, Musica, Playlist, Usuario, Usuario, Musica, Musica, Playlist, Playlist]
+java-graphql-1  | 2026-11-24T13:04:04.340Z  INFO 1 --- [music-service] [           main] s.b.a.g.s.GraphQlWebMvcAutoConfiguration : GraphQL endpoint HTTP POST /graphql
+java-graphql-1  | [2026-11-24T13:04:04.542+0000][12.238s][info][gc,start       ] GC(24) Pause Young (Allocation Failure)
+java-graphql-1  | [2026-11-24T13:04:04.547+0000][12.242s][info][gc,heap        ] GC(24) DefNew: 15223K(16064K)->907K(16064K) Eden: 14336K(14336K)->0K(14336K) From: 887K(1728K)->907K(1728K)
+java-graphql-1  | [2026-11-24T13:04:04.547+0000][12.242s][info][gc,heap        ] GC(24) Tenured: 16793K(35520K)->17222K(35520K)
+java-graphql-1  | [2026-11-24T13:04:04.547+0000][12.242s][info][gc,metaspace   ] GC(24) Metaspace: 40100K(40704K)->40100K(40704K) NonClass: 34659K(35008K)->34659K(35008K) Class: 5440K(5696K)->5440K(5696K)
+java-graphql-1  | [2026-11-24T13:04:04.547+0000][12.242s][info][gc             ] GC(24) Pause Young (Allocation Failure) 31M->17M(50M) 4.626ms
+java-graphql-1  | [2026-11-24T13:04:04.547+0000][12.242s][info][gc,cpu         ] GC(24) User=0.01s Sys=0.00s Real=0.00s
+java-graphql-1  | [2026-11-24T13:04:05.028+0000][12.724s][info][gc,start       ] GC(25) Pause Young (Allocation Failure)
+java-graphql-1  | [2026-11-24T13:04:05.035+0000][12.731s][info][gc,heap        ] GC(25) DefNew: 15243K(16064K)->1215K(16064K) Eden: 14336K(14336K)->0K(14336K) From: 907K(1728K)->1215K(1728K)
+java-graphql-1  | [2026-11-24T13:04:05.035+0000][12.731s][info][gc,heap        ] GC(25) Tenured: 17222K(35520K)->17642K(35520K)
+java-graphql-1  | [2026-11-24T13:04:05.035+0000][12.731s][info][gc,metaspace   ] GC(25) Metaspace: 41184K(41792K)->41184K(41792K) NonClass: 35571K(35904K)->35571K(35904K) Class: 5613K(5888K)->5613K(5888K)
+java-graphql-1  | [2026-11-24T13:04:05.035+0000][12.731s][info][gc             ] GC(25) Pause Young (Allocation Failure) 31M->18M(50M) 6.593ms
+java-graphql-1  | [2026-11-24T13:04:05.035+0000][12.731s][info][gc,cpu         ] GC(25) User=0.02s Sys=0.00s Real=0.01s
+java-graphql-1  | 2026-11-24T13:04:05.129Z  INFO 1 --- [music-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8102 (http) with context path '/'
+java-graphql-1  | 2026-11-24T13:04:05.145Z  INFO 1 --- [music-service] [           main] musicservice.MusicApplication            : Started MusicApplication in 11.108 seconds (process running for 12.841)
+java-graphql-1  | 2026-11-24T13:04:05.531Z  INFO 1 --- [music-service] [nio-8102-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+java-graphql-1  | 2026-11-24T13:04:05.532Z  INFO 1 --- [music-service] [nio-8102-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+java-graphql-1  | 2026-11-24T13:04:05.533Z  INFO 1 --- [music-service] [nio-8102-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+java-graphql-1  | 2026-11-24T13:04:05.633Z  INFO 1 --- [music-service] [nio-8102-exec-1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+java-graphql-1  | [2026-11-24T13:04:05.717+0000][13.412s][info][gc,start       ] GC(26) Pause Young (Allocation Failure)
+java-graphql-1  | [2026-11-24T13:04:05.724+0000][13.420s][info][gc,heap        ] GC(26) DefNew: 15551K(16064K)->1481K(16064K) Eden: 14335K(14336K)->0K(14336K) From: 1215K(1728K)->1481K(1728K)
+java-graphql-1  | [2026-11-24T13:04:05.724+0000][13.420s][info][gc,heap        ] GC(26) Tenured: 17642K(35520K)->18095K(35520K)
+java-graphql-1  | [2026-11-24T13:04:05.724+0000][13.420s][info][gc,metaspace   ] GC(26) Metaspace: 43901K(44608K)->43901K(44608K) NonClass: 37944K(38336K)->37944K(38336K) Class: 5956K(6272K)->5956K(6272K)
+java-graphql-1  | [2026-11-24T13:04:05.724+0000][13.420s][info][gc             ] GC(26) Pause Young (Allocation Failure) 32M->19M(50M) 7.196ms
+java-graphql-1  | [2026-11-24T13:04:05.724+0000][13.420s][info][gc,cpu         ] GC(26) User=0.00s Sys=0.00s Real=0.01s
+java-graphql-1  | 2026-11-24T13:04:06.117Z  INFO 1 --- [music-service] [nio-8102-exec-1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+java-graphql-1  | [2026-11-24T13:04:06.223+0000][13.919s][info][gc,start       ] GC(27) Pause Young (Allocation Failure)
+java-graphql-1  | [2026-11-24T13:04:06.229+0000][13.925s][info][gc,heap        ] GC(27) DefNew: 15817K(16064K)->1260K(16064K) Eden: 14336K(14336K)->0K(14336K) From: 1481K(1728K)->1260K(1728K)
+java-graphql-1  | [2026-11-24T13:04:06.229+0000][13.925s][info][gc,heap        ] GC(27) Tenured: 18095K(35520K)->18769K(35520K)
+java-graphql-1  | [2026-11-24T13:04:06.229+0000][13.925s][info][gc,metaspace   ] GC(27) Metaspace: 46156K(46848K)->46156K(46848K) NonClass: 39930K(40320K)->39930K(40320K) Class: 6225K(6528K)->6225K(6528K)
+java-graphql-1  | [2026-11-24T13:04:06.229+0000][13.925s][info][gc             ] GC(27) Pause Young (Allocation Failure) 33M->19M(50M) 6.021ms
+java-graphql-1  | [2026-11-24T13:04:06.229+0000][13.925s][info][gc,cpu         ] GC(27) User=0.01s Sys=0.00s Real=0.00s
+java-graphql-1  | [2026-11-24T13:04:08.747+0000][16.443s][info][gc,start       ] GC(28) Pause Young (Allocation Failure)
+java-graphql-1  | [2026-11-24T13:04:08.753+0000][16.449s][info][gc,heap        ] GC(28) DefNew: 15596K(16064K)->951K(16064K) Eden: 14336K(14336K)->0K(14336K) From: 1260K(1728K)->951K(1728K)
+java-graphql-1  | [2026-11-24T13:04:08.753+0000][16.449s][info][gc,heap        ] GC(28) Tenured: 18769K(35520K)->19519K(35520K)
+java-graphql-1  | [2026-11-24T13:04:08.753+0000][16.449s][info][gc,metaspace   ] GC(28) Metaspace: 48281K(48896K)->48281K(48896K) NonClass: 41763K(42112K)->41763K(42112K) Class: 6518K(6784K)->6518K(6784K)
+java-graphql-1  | [2026-11-24T13:04:08.753+0000][16.449s][info][gc             ] GC(28) Pause Young (Allocation Failure) 33M->19M(50M) 6.240ms
+java-graphql-1  | [2026-11-24T13:04:08.753+0000][16.449s][info][gc,cpu         ] GC(28) User=0.01s Sys=0.01s Real=0.01s
+java-graphql-1  | [2026-11-24T13:04:09.912+0000][17.607s][info][gc,start       ] GC(29) Pause Young (Allocation Failure)
+java-graphql-1  | [2026-11-24T13:04:09.919+0000][17.615s][info][gc,heap        ] GC(29) DefNew: 15287K(16064K)->899K(16064K) Eden: 14336K(14336K)->0K(14336K) From: 951K(1728K)->899K(1728K)
+java-graphql-1  | [2026-11-24T13:04:09.919+0000][17.615s][info][gc,heap        ] GC(29) Tenured: 19519K(35520K)->19981K(35520K)
+java-graphql-1  | [2026-11-24T13:04:09.919+0000][17.615s][info][gc,metaspace   ] GC(29) Metaspace: 49917K(50560K)->49917K(50560K) NonClass: 43228K(43584K)->43228K(43584K) Class: 6689K(6976K)->6689K(6976K)
+java-graphql-1  | [2026-11-24T13:04:09.919+0000][17.615s][info][gc             ] GC(29) Pause Young (Allocation Failure) 33M->20M(50M) 7.867ms
+java-graphql-1  | [2026-11-24T13:04:09.919+0000][17.615s][info][gc,cpu         ] GC(29) User=0.01s Sys=0.00s Real=0.01s
+java-graphql-1  | [2026-11-24T13:04:11.317+0000][19.013s][info][gc,start       ] GC(30) Pause Young (Allocation Failure)
+java-graphql-1  | [2026-11-24T13:04:11.320+0000][19.016s][info][gc,heap        ] GC(30) DefNew: 15235K(16064K)->704K(16064K) Eden: 14336K(14336K)->0K(14336K) From: 899K(1728K)->704K(1728K)
+java-graphql-1  | [2026-11-24T13:04:11.320+0000][19.016s][info][gc,heap        ] GC(30) Tenured: 19981K(35520K)->20421K(35520K)
+java-graphql-1  | [2026-11-24T13:04:11.320+0000][19.016s][info][gc,metaspace   ] GC(30) Metaspace: 50521K(51200K)->50521K(51200K) NonClass: 43826K(44224K)->43826K(44224K) Class: 6695K(6976K)->6695K(6976K)
+java-graphql-1  | [2026-11-24T13:04:11.320+0000][19.016s][info][gc             ] GC(30) Pause Young (Allocation Failure) 34M->20M(50M) 3.415ms
+java-graphql-1  | [2026-11-24T13:04:11.320+0000][19.016s][info][gc,cpu         ] GC(30) User=0.00s Sys=0.00s Real=0.01s
+java-graphql-1  | [2026-11-24T13:04:12.298+0000][19.994s][info][gc,start       ] GC(31) Pause Young (Allocation Failure)
+java-graphql-1  | [2026-11-24T13:04:12.302+0000][19.998s][info][gc,heap        ] GC(31) DefNew: 15040K(16064K)->940K(16064K) Eden: 14336K(14336K)->0K(14336K) From: 704K(1728K)->940K(1728K)
+java-graphql-1  | [2026-11-24T13:04:12.302+0000][19.998s][info][gc,heap        ] GC(31) Tenured: 20421K(35520K)->20421K(35520K)
+java-graphql-1  | [2026-11-24T13:04:12.302+0000][19.998s][info][gc,metaspace   ] GC(31) Metaspace: 50768K(51392K)->50768K(51392K) NonClass: 44073K(44416K)->44073K(44416K) Class: 6695K(6976K)->6695K(6976K)
+java-graphql-1  | [2026-11-24T13:04:12.302+0000][19.998s][info][gc             ] GC(31) Pause Young (Allocation Failure) 34M->20M(50M) 4.023ms
+java-graphql-1  | [2026-11-24T13:04:12.302+0000][19.998s][info][gc,cpu         ] GC(31) User=0.00s Sys=0.00s Real=0.00s
+java-graphql-1  | [2026-11-24T13:04:13.127+0000][20.823s][info][gc,start       ] GC(32) Pause Young (Allocation Failure)
+java-graphql-1  | [2026-11-24T13:04:13.131+0000][20.827s][info][gc,heap        ] GC(32) DefNew: 15276K(16064K)->459K(16064K) Eden: 14336K(14336K)->0K(14336K) From: 940K(1728K)->459K(1728K)
+java-graphql-1  | [2026-11-24T13:04:13.131+0000][20.827s][info][gc,heap        ] GC(32) Tenured: 20421K(35520K)->20809K(35520K)
+java-graphql-1  | [2026-11-24T13:04:13.131+0000][20.827s][info][gc,metaspace   ] GC(32) Metaspace: 51015K(51648K)->51015K(51648K) NonClass: 44318K(44672K)->44318K(44672K) Class: 6697K(6976K)->6697K(6976K)
+java-graphql-1  | [2026-11-24T13:04:13.131+0000][20.827s][info][gc             ] GC(32) Pause Young (Allocation Failure) 34M->20M(50M) 4.014ms
+java-graphql-1  | [2026-11-24T13:04:13.131+0000][20.827s][info][gc,cpu         ] GC(32) User=0.01s Sys=0.00s Real=0.01s
+java-graphql-1  | [2026-11-24T13:04:13.913+0000][21.609s][info][gc,start       ] GC(33) Pause Young (Allocation Failure)
+java-graphql-1  | [2026-11-24T13:04:13.915+0000][21.611s][info][gc,heap        ] GC(33) DefNew: 14795K(16064K)->470K(16064K) Eden: 14336K(14336K)->0K(14336K) From: 459K(1728K)->470K(1728K)
+java-graphql-1  | [2026-11-24T13:04:13.915+0000][21.611s][info][gc,heap        ] GC(33) Tenured: 20809K(35520K)->20809K(35520K)
+java-graphql-1  | [2026-11-24T13:04:13.915+0000][21.611s][info][gc,metaspace   ] GC(33) Metaspace: 51270K(51904K)->51270K(51904K) NonClass: 44572K(44928K)->44572K(44928K) Class: 6697K(6976K)->6697K(6976K)
+java-graphql-1  | [2026-11-24T13:04:13.915+0000][21.611s][info][gc             ] GC(33) Pause Young (Allocation Failure) 34M->20M(50M) 2.494ms
+java-graphql-1  | [2026-11-24T13:04:13.916+0000][21.611s][info][gc,cpu         ] GC(33) User=0.00s Sys=0.00s Real=0.00s
+java-graphql-1  | [2026-11-24T13:04:14.784+0000][22.480s][info][gc,start       ] GC(34) Pause Young (Allocation Failure)
+java-graphql-1  | [2026-11-24T13:04:14.788+0000][22.484s][info][gc,heap        ] GC(34) DefNew: 14806K(16064K)->690K(16064K) Eden: 14336K(14336K)->0K(14336K) From: 470K(1728K)->690K(1728K)
+java-graphql-1  | [2026-11-24T13:04:14.788+0000][22.484s][info][gc,heap        ] GC(34) Tenured: 20809K(35520K)->20809K(35520K)
+java-graphql-1  | [2026-11-24T13:04:14.788+0000][22.484s][info][gc,metaspace   ] GC(34) Metaspace: 51592K(52224K)->51592K(52224K) NonClass: 44894K(45248K)->44894K(45248K) Class: 6697K(6976K)->6697K(6976K)
+java-graphql-1  | [2026-11-24T13:04:14.788+0000][22.484s][info][gc             ] GC(34) Pause Young (Allocation Failure) 34M->20M(50M) 4.152ms
+java-graphql-1  | [2026-11-24T13:04:14.788+0000][22.484s][info][gc,cpu         ] GC(34) User=0.00s Sys=0.00s Real=0.00s
+java-graphql-1  | [2026-11-24T13:04:15.586+0000][23.282s][info][gc,start       ] GC(35) Pause Young (Allocation Failure)
+java-graphql-1  | [2026-11-24T13:04:15.589+0000][23.285s][info][gc,heap        ] GC(35) DefNew: 15026K(16064K)->678K(16064K) Eden: 14336K(14336K)->0K(14336K) From: 690K(1728K)->678K(1728K)
+java-graphql-1  | [2026-11-24T13:04:15.589+0000][23.285s][info][gc,heap        ] GC(35) Tenured: 20809K(35520K)->20809K(35520K)
+java-graphql-1  | [2026-11-24T13:04:15.589+0000][23.285s][info][gc,metaspace   ] GC(35) Metaspace: 51659K(52288K)->51659K(52288K) NonClass: 44961K(45312K)->44961K(45312K) Class: 6697K(6976K)->6697K(6976K)
+java-graphql-1  | [2026-11-24T13:04:15.589+0000][23.285s][info][gc             ] GC(35) Pause Young (Allocation Failure) 34M->20M(50M) 2.984ms
+java-graphql-1  | [2026-11-24T13:04:15.589+0000][23.285s][info][gc,cpu         ] GC(35) User=0.00s Sys=0.00s Real=0.00s
+java-graphql-1  | [2026-11-24T13:04:16.491+0000][24.187s][info][gc,start       ] GC(36) Pause Young (Allocation Failure)
+java-graphql-1  | [2026-11-24T13:04:16.494+0000][24.190s][info][gc,heap        ] GC(36) DefNew: 15014K(16064K)->687K(16064K) Eden: 14336K(14336K)->0K(14336K) From: 678K(1728K)->687K(1728K)
+java-graphql-1  | [2026-11-24T13:04:16.494+0000][24.190s][info][gc,heap        ] GC(36) Tenured: 20809K(35520K)->20809K(35520K)
+java-graphql-1  | [2026-11-24T13:04:16.494+0000][24.190s][info][gc,metaspace   ] GC(36) Metaspace: 51925K(52608K)->51925K(52608K) NonClass: 45227K(45632K)->45227K(45632K) Class: 6698K(6976K)->6698K(6976K)
+java-graphql-1  | [2026-11-24T13:04:16.494+0000][24.190s][info][gc             ] GC(36) Pause Young (Allocation Failure) 34M->20M(50M) 3.337ms
+java-graphql-1  | [2026-11-24T13:04:16.494+0000][24.190s][info][gc,cpu         ] GC(36) User=0.01s Sys=0.00s Real=0.00s
+java-graphql-1  | [2026-11-24T13:04:17.242+0000][24.938s][info][gc,start       ] GC(37) Pause Young (Allocation Failure)
+java-graphql-1  | [2026-11-24T13:04:17.245+0000][24.941s][info][gc,heap        ] GC(37) DefNew: 15023K(16064K)->690K(16064K) Eden: 14336K(14336K)->0K(14336K) From: 687K(1728K)->690K(1728K)
+java-graphql-1  | [2026-11-24T13:04:17.245+0000][24.941s][info][gc,heap        ] GC(37) Tenured: 20809K(35520K)->20809K(35520K)
+java-graphql-1  | [2026-11-24T13:04:17.245+0000][24.941s][info][gc,metaspace   ] GC(37) Metaspace: 51985K(52672K)->51985K(52672K) NonClass: 45287K(45696K)->45287K(45696K) Class: 6698K(6976K)->6698K(6976K)
+java-graphql-1  | [2026-11-24T13:04:17.245+0000][24.941s][info][gc             ] GC(37) Pause Young (Allocation Failure) 34M->20M(50M) 3.215ms
+java-graphql-1  | [2026-11-24T13:04:17.245+0000][24.941s][info][gc,cpu         ] GC(37) User=0.00s Sys=0.00s Real=0.00s
+java-graphql-1  | [2026-11-24T13:04:18.064+0000][25.760s][info][gc,start       ] GC(38) Pause Young (Allocation Failure)
+java-graphql-1  | [2026-11-24T13:04:18.068+0000][25.764s][info][gc,heap        ] GC(38) DefNew: 15026K(16064K)->736K(16064K) Eden: 14336K(14336K)->0K(14336K) From: 690K(1728K)->736K(1728K)
+java-graphql-1  | [2026-11-24T13:04:18.068+0000][25.764s][info][gc,heap        ] GC(38) Tenured: 20809K(35520K)->20809K(35520K)
+java-graphql-1  | [2026-11-24T13:04:18.068+0000][25.764s][info][gc,metaspace   ] GC(38) Metaspace: 52895K(53504K)->52895K(53504K) NonClass: 46196K(46528K)->46196K(46528K) Class: 6698K(6976K)->6698K(6976K)
+java-graphql-1  | [2026-11-24T13:04:18.068+0000][25.764s][info][gc             ] GC(38) Pause Young (Allocation Failure) 34M->21M(50M) 4.081ms
+java-graphql-1  | [2026-11-24T13:04:18.068+0000][25.764s][info][gc,cpu         ] GC(38) User=0.00s Sys=0.00s Real=0.00s
+java-graphql-1  | [2026-11-24T13:04:18.826+0000][26.522s][info][gc,start       ] GC(39) Pause Young (Allocation Failure)
+java-graphql-1  | [2026-11-24T13:04:18.830+0000][26.526s][info][gc,heap        ] GC(39) DefNew: 15072K(16064K)->772K(16064K) Eden: 14336K(14336K)->0K(14336K) From: 736K(1728K)->772K(1728K)
+java-graphql-1  | [2026-11-24T13:04:18.830+0000][26.526s][info][gc,heap        ] GC(39) Tenured: 20809K(35520K)->20809K(35520K)
+java-graphql-1  | [2026-11-24T13:04:18.830+0000][26.526s][info][gc,metaspace   ] GC(39) Metaspace: 52933K(53568K)->52933K(53568K) NonClass: 46235K(46592K)->46235K(46592K) Class: 6698K(6976K)->6698K(6976K)
+java-graphql-1  | [2026-11-24T13:04:18.830+0000][26.526s][info][gc             ] GC(39) Pause Young (Allocation Failure) 35M->21M(50M) 3.589ms
+java-graphql-1  | [2026-11-24T13:04:18.830+0000][26.526s][info][gc,cpu         ] GC(39) User=0.00s Sys=0.00s Real=0.01s
+java-graphql-1  | [2026-11-24T13:04:19.637+0000][27.333s][info][gc,start       ] GC(40) Pause Young (Allocation Failure)
+java-graphql-1  | [2026-11-24T13:04:19.641+0000][27.336s][info][gc,heap        ] GC(40) DefNew: 15108K(16064K)->709K(16064K) Eden: 14336K(14336K)->0K(14336K) From: 772K(1728K)->709K(1728K)
+java-graphql-1  | [2026-11-24T13:04:19.641+0000][27.336s][info][gc,heap        ] GC(40) Tenured: 20809K(35520K)->20809K(35520K)
+java-graphql-1  | [2026-11-24T13:04:19.641+0000][27.336s][info][gc,metaspace   ] GC(40) Metaspace: 53055K(53696K)->53055K(53696K) NonClass: 46357K(46720K)->46357K(46720K) Class: 6698K(6976K)->6698K(6976K)
+java-graphql-1  | [2026-11-24T13:04:19.641+0000][27.336s][info][gc             ] GC(40) Pause Young (Allocation Failure) 35M->21M(50M) 3.729ms
+java-graphql-1  | [2026-11-24T13:04:19.641+0000][27.336s][info][gc,cpu         ] GC(40) User=0.01s Sys=0.00s Real=0.01s
+java-graphql-1  | [2026-11-24T13:04:20.377+0000][28.073s][info][gc,start       ] GC(41) Pause Young (Allocation Failure)
+java-graphql-1  | [2026-11-24T13:04:20.381+0000][28.077s][info][gc,heap        ] GC(41) DefNew: 15045K(16064K)->709K(16064K) Eden: 14336K(14336K)->0K(14336K) From: 709K(1728K)->709K(1728K)
+java-graphql-1  | [2026-11-24T13:04:20.381+0000][28.077s][info][gc,heap        ] GC(41) Tenured: 20809K(35520K)->20809K(35520K)
+java-graphql-1  | [2026-11-24T13:04:20.381+0000][28.077s][info][gc,metaspace   ] GC(41) Metaspace: 53069K(53696K)->53069K(53696K) NonClass: 46370K(46720K)->46370K(46720K) Class: 6698K(6976K)->6698K(6976K)
+java-graphql-1  | [2026-11-24T13:04:20.381+0000][28.077s][info][gc             ] GC(41) Pause Young (Allocation Failure) 35M->21M(50M) 4.256ms
+java-graphql-1  | [2026-11-24T13:04:20.381+0000][28.077s][info][gc,cpu         ] GC(41) User=0.00s Sys=0.00s Real=0.01s
+java-graphql-1  | [2026-11-24T13:04:21.155+0000][28.851s][info][gc,start       ] GC(42) Pause Young (Allocation Failure)
+java-graphql-1  | [2026-11-24T13:04:21.159+0000][28.854s][info][gc,heap        ] GC(42) DefNew: 15045K(16064K)->762K(16064K) Eden: 14336K(14336K)->0K(14336K) From: 709K(1728K)->762K(1728K)
+java-graphql-1  | [2026-11-24T13:04:21.159+0000][28.854s][info][gc,heap        ] GC(42) Tenured: 20809K(35520K)->20809K(35520K)
+java-graphql-1  | [2026-11-24T13:04:21.159+0000][28.854s][info][gc,metaspace   ] GC(42) Metaspace: 53125K(53824K)->53125K(53824K) NonClass: 46426K(46848K)->46426K(46848K) Class: 6698K(6976K)->6698K(6976K)
+java-graphql-1  | [2026-11-24T13:04:21.159+0000][28.854s][info][gc             ] GC(42) Pause Young (Allocation Failure) 35M->21M(50M) 3.815ms
+java-graphql-1  | [2026-11-24T13:04:21.159+0000][28.854s][info][gc,cpu         ] GC(42) User=0.01s Sys=0.00s Real=0.01s
+java-graphql-1  | [2026-11-24T13:04:21.963+0000][29.659s][info][gc,start       ] GC(43) Pause Young (Allocation Failure)
+java-graphql-1  | [2026-11-24T13:04:21.968+0000][29.664s][info][gc,heap        ] GC(43) DefNew: 15098K(16064K)->711K(16064K) Eden: 14336K(14336K)->0K(14336K) From: 762K(1728K)->711K(1728K)
+java-graphql-1  | [2026-11-24T13:04:21.969+0000][29.664s][info][gc,heap        ] GC(43) Tenured: 20809K(35520K)->20809K(35520K)
+java-graphql-1  | [2026-11-24T13:04:21.969+0000][29.664s][info][gc,metaspace   ] GC(43) Metaspace: 53127K(53824K)->53127K(53824K) NonClass: 46428K(46848K)->46428K(46848K) Class: 6698K(6976K)->6698K(6976K)
+java-graphql-1  | [2026-11-24T13:04:21.969+0000][29.664s][info][gc             ] GC(43) Pause Young (Allocation Failure) 35M->21M(50M) 5.243ms
+java-graphql-1  | [2026-11-24T13:04:21.969+0000][29.665s][info][gc,cpu         ] GC(43) User=0.01s Sys=0.00s Real=0.00s
+java-graphql-1  | [2026-11-24T13:04:22.736+0000][30.432s][info][gc,start       ] GC(44) Pause Young (Allocation Failure)
+java-graphql-1  | [2026-11-24T13:04:22.740+0000][30.435s][info][gc,heap        ] GC(44) DefNew: 15047K(16064K)->714K(16064K) Eden: 14336K(14336K)->0K(14336K) From: 711K(1728K)->714K(1728K)
+java-graphql-1  | [2026-11-24T13:04:22.740+0000][30.435s][info][gc,heap        ] GC(44) Tenured: 20809K(35520K)->20809K(35520K)
+java-graphql-1  | [2026-11-24T13:04:22.740+0000][30.435s][info][gc,metaspace   ] GC(44) Metaspace: 53135K(53824K)->53135K(53824K) NonClass: 46435K(46848K)->46435K(46848K) Class: 6699K(6976K)->6699K(6976K)
+java-graphql-1  | [2026-11-24T13:04:22.740+0000][30.435s][info][gc             ] GC(44) Pause Young (Allocation Failure) 35M->21M(50M) 3.535ms
+java-graphql-1  | [2026-11-24T13:04:22.740+0000][30.436s][info][gc,cpu         ] GC(44) User=0.00s Sys=0.00s Real=0.01s
+java-graphql-1  | [2026-11-24T13:04:23.518+0000][31.214s][info][gc,start       ] GC(45) Pause Young (Allocation Failure)
+java-graphql-1  | [2026-11-24T13:04:23.521+0000][31.217s][info][gc,heap        ] GC(45) DefNew: 15050K(16064K)->521K(16064K) Eden: 14336K(14336K)->0K(14336K) From: 714K(1728K)->521K(1728K)
+java-graphql-1  | [2026-11-24T13:04:23.521+0000][31.217s][info][gc,heap        ] GC(45) Tenured: 20809K(35520K)->21003K(35520K)
+java-graphql-1  | [2026-11-24T13:04:23.521+0000][31.217s][info][gc,metaspace   ] GC(45) Metaspace: 53135K(53824K)->53135K(53824K) NonClass: 46435K(46848K)->46435K(46848K) Class: 6699K(6976K)->6699K(6976K)
+java-graphql-1  | [2026-11-24T13:04:23.521+0000][31.217s][info][gc             ] GC(45) Pause Young (Allocation Failure) 35M->21M(50M) 3.285ms
+java-graphql-1  | [2026-11-24T13:04:23.521+0000][31.217s][info][gc,cpu         ] GC(45) User=0.01s Sys=0.00s Real=0.00s
+java-graphql-1  | [2026-11-24T13:04:24.280+0000][31.976s][info][gc,start       ] GC(46) Pause Young (Allocation Failure)
+java-graphql-1  | [2026-11-24T13:04:24.284+0000][31.980s][info][gc,heap        ] GC(46) DefNew: 14857K(16064K)->379K(16064K) Eden: 14336K(14336K)->0K(14336K) From: 521K(1728K)->379K(1728K)
+java-graphql-1  | [2026-11-24T13:04:24.284+0000][31.980s][info][gc,heap        ] GC(46) Tenured: 21003K(35520K)->21174K(35520K)
+java-graphql-1  | [2026-11-24T13:04:24.284+0000][31.980s][info][gc,metaspace   ] GC(46) Metaspace: 53135K(53824K)->53135K(53824K) NonClass: 46436K(46848K)->46436K(46848K) Class: 6699K(6976K)->6699K(6976K)
+java-graphql-1  | [2026-11-24T13:04:24.284+0000][31.980s][info][gc             ] GC(46) Pause Young (Allocation Failure) 35M->21M(50M) 4.044ms
+java-graphql-1  | [2026-11-24T13:04:24.284+0000][31.980s][info][gc,cpu         ] GC(46) User=0.01s Sys=0.00s Real=0.00s
+java-graphql-1  | [2026-11-24T13:04:25.041+0000][32.737s][info][gc,start       ] GC(47) Pause Young (Allocation Failure)
+java-graphql-1  | [2026-11-24T13:04:25.044+0000][32.740s][info][gc,heap        ] GC(47) DefNew: 14715K(16064K)->423K(16064K) Eden: 14336K(14336K)->0K(14336K) From: 379K(1728K)->423K(1728K)
+java-graphql-1  | [2026-11-24T13:04:25.045+0000][32.740s][info][gc,heap        ] GC(47) Tenured: 21174K(35520K)->21180K(35520K)
+java-graphql-1  | [2026-11-24T13:04:25.045+0000][32.740s][info][gc,metaspace   ] GC(47) Metaspace: 53139K(53824K)->53139K(53824K) NonClass: 46438K(46848K)->46438K(46848K) Class: 6701K(6976K)->6701K(6976K)
+java-graphql-1  | [2026-11-24T13:04:25.045+0000][32.740s][info][gc             ] GC(47) Pause Young (Allocation Failure) 35M->21M(50M) 3.200ms
+java-graphql-1  | [2026-11-24T13:04:25.045+0000][32.740s][info][gc,cpu         ] GC(47) User=0.01s Sys=0.00s Real=0.00s
+java-graphql-1  | [2026-11-24T13:04:25.810+0000][33.506s][info][gc,start       ] GC(48) Pause Young (Allocation Failure)
+java-graphql-1  | [2026-11-24T13:04:25.813+0000][33.509s][info][gc,heap        ] GC(48) DefNew: 14759K(16064K)->384K(16064K) Eden: 14336K(14336K)->0K(14336K) From: 423K(1728K)->384K(1728K)
+java-graphql-1  | [2026-11-24T13:04:25.813+0000][33.509s][info][gc,heap        ] GC(48) Tenured: 21180K(35520K)->21185K(35520K)
+java-graphql-1  | [2026-11-24T13:04:25.813+0000][33.509s][info][gc,metaspace   ] GC(48) Metaspace: 53139K(53824K)->53139K(53824K) NonClass: 46438K(46848K)->46438K(46848K) Class: 6701K(6976K)->6701K(6976K)
+java-graphql-1  | [2026-11-24T13:04:25.813+0000][33.509s][info][gc             ] GC(48) Pause Young (Allocation Failure) 35M->21M(50M) 2.950ms
+java-graphql-1  | [2026-11-24T13:04:25.813+0000][33.509s][info][gc,cpu         ] GC(48) User=0.00s Sys=0.00s Real=0.00s
+java-graphql-1  | [2026-11-24T13:04:26.565+0000][34.261s][info][gc,start       ] GC(49) Pause Young (Allocation Failure)
+java-graphql-1  | [2026-11-24T13:04:26.569+0000][34.265s][info][gc,heap        ] GC(49) DefNew: 14720K(16064K)->248K(16064K) Eden: 14336K(14336K)->0K(14336K) From: 384K(1728K)->248K(1728K)
+java-graphql-1  | [2026-11-24T13:04:26.569+0000][34.265s][info][gc,heap        ] GC(49) Tenured: 21185K(35520K)->21363K(35520K)
+java-graphql-1  | [2026-11-24T13:04:26.569+0000][34.265s][info][gc,metaspace   ] GC(49) Metaspace: 53162K(53824K)->53162K(53824K) NonClass: 46461K(46848K)->46461K(46848K) Class: 6701K(6976K)->6701K(6976K)
+java-graphql-1  | [2026-11-24T13:04:26.569+0000][34.265s][info][gc             ] GC(49) Pause Young (Allocation Failure) 35M->21M(50M) 3.614ms
+java-graphql-1  | [2026-11-24T13:04:26.569+0000][34.265s][info][gc,cpu         ] GC(49) User=0.01s Sys=0.00s Real=0.00s
+java-graphql-1  | [2026-11-24T13:04:27.394+0000][35.090s][info][gc,start       ] GC(50) Pause Young (Allocation Failure)
+java-graphql-1  | [2026-11-24T13:04:27.398+0000][35.094s][info][gc,heap        ] GC(50) DefNew: 14584K(16064K)->147K(16064K) Eden: 14336K(14336K)->0K(14336K) From: 248K(1728K)->147K(1728K)
+java-graphql-1  | [2026-11-24T13:04:27.398+0000][35.094s][info][gc,heap        ] GC(50) Tenured: 21363K(35520K)->21368K(35520K)
+java-graphql-1  | [2026-11-24T13:04:27.398+0000][35.094s][info][gc,metaspace   ] GC(50) Metaspace: 53163K(53824K)->53163K(53824K) NonClass: 46462K(46848K)->46462K(46848K) Class: 6701K(6976K)->6701K(6976K)
+java-graphql-1  | [2026-11-24T13:04:27.398+0000][35.094s][info][gc             ] GC(50) Pause Young (Allocation Failure) 35M->21M(50M) 3.615ms
+java-graphql-1  | [2026-11-24T13:04:27.398+0000][35.094s][info][gc,cpu         ] GC(50) User=0.00s Sys=0.00s Real=0.01s
+java-graphql-1  | [2026-11-24T13:04:28.161+0000][35.857s][info][gc,start       ] GC(51) Pause Young (Allocation Failure)
+java-graphql-1  | [2026-11-24T13:04:28.164+0000][35.860s][info][gc,heap        ] GC(51) DefNew: 14483K(16064K)->179K(16064K) Eden: 14336K(14336K)->0K(14336K) From: 147K(1728K)->179K(1728K)
+java-graphql-1  | [2026-11-24T13:04:28.164+0000][35.860s][info][gc,heap        ] GC(51) Tenured: 21368K(35520K)->21370K(35520K)
+java-graphql-1  | [2026-11-24T13:04:28.164+0000][35.860s][info][gc,metaspace   ] GC(51) Metaspace: 53164K(53824K)->53164K(53824K) NonClass: 46462K(46848K)->46462K(46848K) Class: 6701K(6976K)->6701K(6976K)
+java-graphql-1  | [2026-11-24T13:04:28.164+0000][35.860s][info][gc             ] GC(51) Pause Young (Allocation Failure) 35M->21M(50M) 3.359ms
+java-graphql-1  | [2026-11-24T13:04:28.164+0000][35.860s][info][gc,cpu         ] GC(51) User=0.01s Sys=0.00s Real=0.00s
+java-graphql-1  | [2026-11-24T13:04:28.911+0000][36.607s][info][gc,start       ] GC(52) Pause Young (Allocation Failure)
+java-graphql-1  | [2026-11-24T13:04:28.913+0000][36.609s][info][gc,heap        ] GC(52) DefNew: 14515K(16064K)->215K(16064K) Eden: 14336K(14336K)->0K(14336K) From: 179K(1728K)->215K(1728K)
+java-graphql-1  | [2026-11-24T13:04:28.913+0000][36.609s][info][gc,heap        ] GC(52) Tenured: 21370K(35520K)->21371K(35520K)
+java-graphql-1  | [2026-11-24T13:04:28.913+0000][36.609s][info][gc,metaspace   ] GC(52) Metaspace: 53164K(53824K)->53164K(53824K) NonClass: 46462K(46848K)->46462K(46848K) Class: 6701K(6976K)->6701K(6976K)
+java-graphql-1  | [2026-11-24T13:04:28.913+0000][36.609s][info][gc             ] GC(52) Pause Young (Allocation Failure) 35M->21M(50M) 1.846ms
+java-graphql-1  | [2026-11-24T13:04:28.913+0000][36.609s][info][gc,cpu         ] GC(52) User=0.00s Sys=0.00s Real=0.00s
+java-graphql-1  | [2026-11-24T13:04:29.670+0000][37.366s][info][gc,start       ] GC(53) Pause Young (Allocation Failure)
+java-graphql-1  | [2026-11-24T13:04:29.673+0000][37.369s][info][gc,heap        ] GC(53) DefNew: 14551K(16064K)->221K(16064K) Eden: 14336K(14336K)->0K(14336K) From: 215K(1728K)->221K(1728K)
+java-graphql-1  | [2026-11-24T13:04:29.673+0000][37.369s][info][gc,heap        ] GC(53) Tenured: 21371K(35520K)->21377K(35520K)
+java-graphql-1  | [2026-11-24T13:04:29.673+0000][37.369s][info][gc,metaspace   ] GC(53) Metaspace: 53165K(53824K)->53165K(53824K) NonClass: 46463K(46848K)->46463K(46848K) Class: 6701K(6976K)->6701K(6976K)
+java-graphql-1  | [2026-11-24T13:04:29.673+0000][37.369s][info][gc             ] GC(53) Pause Young (Allocation Failure) 35M->21M(50M) 3.260ms
+java-graphql-1  | [2026-11-24T13:04:29.673+0000][37.369s][info][gc,cpu         ] GC(53) User=0.01s Sys=0.00s Real=0.00s
+java-graphql-1  | [2026-11-24T13:04:30.441+0000][38.137s][info][gc,start       ] GC(54) Pause Young (Allocation Failure)
+java-graphql-1  | [2026-11-24T13:04:30.443+0000][38.139s][info][gc,heap        ] GC(54) DefNew: 14557K(16064K)->253K(16064K) Eden: 14336K(14336K)->0K(14336K) From: 221K(1728K)->253K(1728K)
+java-graphql-1  | [2026-11-24T13:04:30.443+0000][38.139s][info][gc,heap        ] GC(54) Tenured: 21377K(35520K)->21387K(35520K)
+java-graphql-1  | [2026-11-24T13:04:30.443+0000][38.139s][info][gc,metaspace   ] GC(54) Metaspace: 53165K(53824K)->53165K(53824K) NonClass: 46463K(46848K)->46463K(46848K) Class: 6701K(6976K)->6701K(6976K)
+java-graphql-1  | [2026-11-24T13:04:30.443+0000][38.139s][info][gc             ] GC(54) Pause Young (Allocation Failure) 35M->21M(50M) 2.125ms
+java-graphql-1  | [2026-11-24T13:04:30.443+0000][38.139s][info][gc,cpu         ] GC(54) User=0.01s Sys=0.00s Real=0.00s
+java-graphql-1  | [2026-11-24T13:04:31.263+0000][38.959s][info][gc,start       ] GC(55) Pause Young (Allocation Failure)
+java-graphql-1  | [2026-11-24T13:04:31.267+0000][38.963s][info][gc,heap        ] GC(55) DefNew: 14589K(16064K)->139K(16064K) Eden: 14336K(14336K)->0K(14336K) From: 253K(1728K)->139K(1728K)
+java-graphql-1  | [2026-11-24T13:04:31.267+0000][38.963s][info][gc,heap        ] GC(55) Tenured: 21387K(35520K)->21392K(35520K)
+java-graphql-1  | [2026-11-24T13:04:31.267+0000][38.963s][info][gc,metaspace   ] GC(55) Metaspace: 53165K(53824K)->53165K(53824K) NonClass: 46463K(46848K)->46463K(46848K) Class: 6701K(6976K)->6701K(6976K)
+java-graphql-1  | [2026-11-24T13:04:31.268+0000][38.963s][info][gc             ] GC(55) Pause Young (Allocation Failure) 35M->21M(50M) 4.423ms
+java-graphql-1  | [2026-11-24T13:04:31.268+0000][38.963s][info][gc,cpu         ] GC(55) User=0.00s Sys=0.00s Real=0.00s

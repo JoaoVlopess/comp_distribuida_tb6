@@ -1,0 +1,16 @@
+{
+  "id": "python-soap-c3-005-r1",
+  "language": "python",
+  "protocol": "soap",
+  "scenario": "C3",
+  "users": 5,
+  "rep": 1,
+  "spawn_rate": 1,
+  "warmup_s": 15,
+  "duration_s": 8,
+  "wait_s": 0.05,
+  "seed_profile": "principal",
+  "recovery_s": 2,
+  "target": "http://soap:8003/",
+  "implementation_version": "sha256:f36eb08c7634b5a9fa29ebe1e25ca2f04e57a212486ba9754eec50abf70a0adb"
+}

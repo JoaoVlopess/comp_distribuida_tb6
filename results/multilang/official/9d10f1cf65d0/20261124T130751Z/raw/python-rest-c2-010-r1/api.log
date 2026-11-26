@@ -1,0 +1,4 @@
+rest-1  | INFO:     Started server process [1]
+rest-1  | INFO:     Waiting for application startup.
+rest-1  | INFO:     Application startup complete.
+rest-1  | INFO:     Uvicorn running on http://0.0.0.0:8001 (Press CTRL+C to quit)

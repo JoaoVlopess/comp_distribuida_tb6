@@ -1,0 +1,24 @@
+{
+  "planned": 72,
+  "completed": 72,
+  "missing": [],
+  "extra": [],
+  "problems": {},
+  "causes": {
+    "java-soap-c1-100-r1": {
+      "ReadTimeout: HTTPConnectionPool(host='java-soap', port=8103): Read timed out. (read timeout=10)": 400
+    },
+    "python-soap-c1-100-r1": {
+      "ReadTimeout: HTTPConnectionPool(host='soap', port=8003): Read timed out. (read timeout=10)": 415
+    },
+    "python-soap-c2-100-r1": {
+      "ReadTimeout: HTTPConnectionPool(host='soap', port=8003): Read timed out. (read timeout=10)": 6
+    },
+    "python-soap-c3-100-r1": {
+      "ReadTimeout: HTTPConnectionPool(host='soap', port=8003): Read timed out. (read timeout=10)": 6
+    }
+  },
+  "requests": 859387,
+  "failures": 827,
+  "semantic_failures": 0
+}

@@ -1,0 +1,352 @@
+java-rest-1  | Picked up JAVA_TOOL_OPTIONS: -XX:ActiveProcessorCount=1 -XX:InitialRAMPercentage=10 -XX:MaxRAMPercentage=50 -XX:+UseSerialGC -Duser.timezone=UTC -Xlog:gc*:stdout:time,uptime,level,tags
+java-rest-1  | [2026-11-26T05:17:50.375+0000][0.002s][info][gc,init] CardTable entry size: 512
+java-rest-1  | [2026-11-26T05:17:50.375+0000][0.003s][info][gc     ] Using Serial
+java-rest-1  | [2026-11-26T05:17:50.375+0000][0.003s][info][gc,init] Version: 21.0.9+10-LTS (release)
+java-rest-1  | [2026-11-26T05:17:50.375+0000][0.003s][info][gc,init] CPUs: 22 total, 1 available
+java-rest-1  | [2026-11-26T05:17:50.375+0000][0.003s][info][gc,init] Memory: 512M
+java-rest-1  | [2026-11-26T05:17:50.375+0000][0.003s][info][gc,init] Large Page Support: Disabled
+java-rest-1  | [2026-11-26T05:17:50.375+0000][0.003s][info][gc,init] NUMA Support: Disabled
+java-rest-1  | [2026-11-26T05:17:50.375+0000][0.003s][info][gc,init] Compressed Oops: Enabled (32-bit)
+java-rest-1  | [2026-11-26T05:17:50.375+0000][0.003s][info][gc,init] Heap Min Capacity: 8M
+java-rest-1  | [2026-11-26T05:17:50.375+0000][0.003s][info][gc,init] Heap Initial Capacity: 52M
+java-rest-1  | [2026-11-26T05:17:50.375+0000][0.003s][info][gc,init] Heap Max Capacity: 256M
+java-rest-1  | [2026-11-26T05:17:50.375+0000][0.003s][info][gc,init] Pre-touch: Disabled
+java-rest-1  | [2026-11-26T05:17:50.382+0000][0.009s][info][gc,metaspace] CDS archive(s) mapped at: [0x0000713819000000-0x0000713819bb2000-0x0000713819bb2000), size 12263424, SharedBaseAddress: 0x0000713819000000, ArchiveRelocationMode: 1.
+java-rest-1  | [2026-11-26T05:17:50.382+0000][0.009s][info][gc,metaspace] Compressed class space mapped at: 0x000071381a000000-0x000071385a000000, reserved size: 1073741824
+java-rest-1  | [2026-11-26T05:17:50.382+0000][0.009s][info][gc,metaspace] Narrow klass base: 0x0000713819000000, Narrow klass shift: 0, Narrow klass range: 0x100000000
+java-rest-1  | [2026-11-26T05:17:50.700+0000][0.327s][info][gc,start    ] GC(0) Pause Young (Allocation Failure)
+java-rest-1  | [2026-11-26T05:17:50.702+0000][0.330s][info][gc,heap     ] GC(0) DefNew: 14272K(16000K)->1162K(16000K) Eden: 14272K(14272K)->0K(14272K) From: 0K(1728K)->1162K(1728K)
+java-rest-1  | [2026-11-26T05:17:50.702+0000][0.330s][info][gc,heap     ] GC(0) Tenured: 999K(35520K)->999K(35520K)
+java-rest-1  | [2026-11-26T05:17:50.702+0000][0.330s][info][gc,metaspace] GC(0) Metaspace: 1750K(1984K)->1750K(1984K) NonClass: 1562K(1664K)->1562K(1664K) Class: 187K(320K)->187K(320K)
+java-rest-1  | [2026-11-26T05:17:50.702+0000][0.330s][info][gc          ] GC(0) Pause Young (Allocation Failure) 14M->2M(50M) 2.361ms
+java-rest-1  | [2026-11-26T05:17:50.702+0000][0.330s][info][gc,cpu      ] GC(0) User=0.01s Sys=0.00s Real=0.01s
+java-rest-1  | [2026-11-26T05:17:51.074+0000][0.701s][info][gc,start    ] GC(1) Pause Young (Allocation Failure)
+java-rest-1  | [2026-11-26T05:17:51.077+0000][0.704s][info][gc,heap     ] GC(1) DefNew: 15434K(16000K)->804K(16000K) Eden: 14272K(14272K)->0K(14272K) From: 1162K(1728K)->804K(1728K)
+java-rest-1  | [2026-11-26T05:17:51.077+0000][0.704s][info][gc,heap     ] GC(1) Tenured: 999K(35520K)->2147K(35520K)
+java-rest-1  | [2026-11-26T05:17:51.077+0000][0.704s][info][gc,metaspace] GC(1) Metaspace: 3247K(3456K)->3247K(3456K) NonClass: 2904K(3008K)->2904K(3008K) Class: 342K(448K)->342K(448K)
+java-rest-1  | [2026-11-26T05:17:51.077+0000][0.704s][info][gc          ] GC(1) Pause Young (Allocation Failure) 16M->2M(50M) 3.043ms
+java-rest-1  | [2026-11-26T05:17:51.077+0000][0.704s][info][gc,cpu      ] GC(1) User=0.01s Sys=0.00s Real=0.00s
+java-rest-1  | [2026-11-26T05:17:51.372+0000][1.000s][info][gc,start    ] GC(2) Pause Young (Allocation Failure)
+java-rest-1  | [2026-11-26T05:17:51.375+0000][1.003s][info][gc,heap     ] GC(2) DefNew: 15076K(16000K)->1258K(16000K) Eden: 14272K(14272K)->0K(14272K) From: 804K(1728K)->1258K(1728K)
+java-rest-1  | [2026-11-26T05:17:51.375+0000][1.003s][info][gc,heap     ] GC(2) Tenured: 2147K(35520K)->2147K(35520K)
+java-rest-1  | [2026-11-26T05:17:51.375+0000][1.003s][info][gc,metaspace] GC(2) Metaspace: 5275K(5632K)->5275K(5632K) NonClass: 4657K(4864K)->4657K(4864K) Class: 618K(768K)->618K(768K)
+java-rest-1  | [2026-11-26T05:17:51.375+0000][1.003s][info][gc          ] GC(2) Pause Young (Allocation Failure) 16M->3M(50M) 3.178ms
+java-rest-1  | [2026-11-26T05:17:51.375+0000][1.003s][info][gc,cpu      ] GC(2) User=0.01s Sys=0.00s Real=0.00s
+java-rest-1  | [2026-11-26T05:17:51.801+0000][1.429s][info][gc,start    ] GC(3) Pause Young (Allocation Failure)
+java-rest-1  | [2026-11-26T05:17:51.805+0000][1.433s][info][gc,heap     ] GC(3) DefNew: 15530K(16000K)->1342K(16000K) Eden: 14272K(14272K)->0K(14272K) From: 1258K(1728K)->1342K(1728K)
+java-rest-1  | [2026-11-26T05:17:51.805+0000][1.433s][info][gc,heap     ] GC(3) Tenured: 2147K(35520K)->2915K(35520K)
+java-rest-1  | [2026-11-26T05:17:51.805+0000][1.433s][info][gc,metaspace] GC(3) Metaspace: 7801K(8128K)->7801K(8128K) NonClass: 6837K(7040K)->6837K(7040K) Class: 963K(1088K)->963K(1088K)
+java-rest-1  | [2026-11-26T05:17:51.805+0000][1.433s][info][gc          ] GC(3) Pause Young (Allocation Failure) 17M->4M(50M) 3.963ms
+java-rest-1  | [2026-11-26T05:17:51.805+0000][1.433s][info][gc,cpu      ] GC(3) User=0.00s Sys=0.00s Real=0.00s
+java-rest-1  | [2026-11-26T05:17:52.206+0000][1.834s][info][gc,start    ] GC(4) Pause Young (Allocation Failure)
+java-rest-1  | [2026-11-26T05:17:52.210+0000][1.838s][info][gc,heap     ] GC(4) DefNew: 15614K(16000K)->820K(16000K) Eden: 14272K(14272K)->0K(14272K) From: 1342K(1728K)->820K(1728K)
+java-rest-1  | [2026-11-26T05:17:52.210+0000][1.838s][info][gc,heap     ] GC(4) Tenured: 2915K(35520K)->4192K(35520K)
+java-rest-1  | [2026-11-26T05:17:52.210+0000][1.838s][info][gc,metaspace] GC(4) Metaspace: 10217K(10560K)->10217K(10560K) NonClass: 8882K(9088K)->8882K(9088K) Class: 1334K(1472K)->1334K(1472K)
+java-rest-1  | [2026-11-26T05:17:52.210+0000][1.838s][info][gc          ] GC(4) Pause Young (Allocation Failure) 18M->4M(50M) 4.122ms
+java-rest-1  | [2026-11-26T05:17:52.210+0000][1.838s][info][gc,cpu      ] GC(4) User=0.01s Sys=0.00s Real=0.01s
+java-rest-1  | 2026-11-26T05:17:52.294Z  INFO 1 --- [music-service] [           main] musicservice.MusicApplication            : Starting MusicApplication v1.0.0 using Java 21.0.9 with PID 1 (/opt/music/service.jar started by ? in /opt/music)
+java-rest-1  | 2026-11-26T05:17:52.296Z  INFO 1 --- [music-service] [           main] musicservice.MusicApplication            : The following 1 profile is active: "rest"
+java-rest-1  | [2026-11-26T05:17:52.475+0000][2.103s][info][gc,start    ] GC(5) Pause Young (Allocation Failure)
+java-rest-1  | [2026-11-26T05:17:52.478+0000][2.106s][info][gc,heap     ] GC(5) DefNew: 15092K(16000K)->1234K(16000K) Eden: 14272K(14272K)->0K(14272K) From: 820K(1728K)->1234K(1728K)
+java-rest-1  | [2026-11-26T05:17:52.478+0000][2.106s][info][gc,heap     ] GC(5) Tenured: 4192K(35520K)->4192K(35520K)
+java-rest-1  | [2026-11-26T05:17:52.478+0000][2.106s][info][gc,metaspace] GC(5) Metaspace: 12023K(12416K)->12023K(12416K) NonClass: 10432K(10688K)->10432K(10688K) Class: 1590K(1728K)->1590K(1728K)
+java-rest-1  | [2026-11-26T05:17:52.478+0000][2.106s][info][gc          ] GC(5) Pause Young (Allocation Failure) 18M->5M(50M) 3.021ms
+java-rest-1  | [2026-11-26T05:17:52.478+0000][2.106s][info][gc,cpu      ] GC(5) User=0.01s Sys=0.00s Real=0.00s
+java-rest-1  | [2026-11-26T05:17:52.689+0000][2.317s][info][gc,start    ] GC(6) Pause Young (Allocation Failure)
+java-rest-1  | [2026-11-26T05:17:52.692+0000][2.320s][info][gc,heap     ] GC(6) DefNew: 15506K(16000K)->1390K(16000K) Eden: 14272K(14272K)->0K(14272K) From: 1234K(1728K)->1390K(1728K)
+java-rest-1  | [2026-11-26T05:17:52.692+0000][2.320s][info][gc,heap     ] GC(6) Tenured: 4192K(35520K)->4867K(35520K)
+java-rest-1  | [2026-11-26T05:17:52.692+0000][2.320s][info][gc,metaspace] GC(6) Metaspace: 13232K(13568K)->13232K(13568K) NonClass: 11514K(11712K)->11514K(11712K) Class: 1718K(1856K)->1718K(1856K)
+java-rest-1  | [2026-11-26T05:17:52.692+0000][2.320s][info][gc          ] GC(6) Pause Young (Allocation Failure) 19M->6M(50M) 3.342ms
+java-rest-1  | [2026-11-26T05:17:52.692+0000][2.320s][info][gc,cpu      ] GC(6) User=0.00s Sys=0.00s Real=0.00s
+java-rest-1  | [2026-11-26T05:17:52.878+0000][2.505s][info][gc,start    ] GC(7) Pause Young (Allocation Failure)
+java-rest-1  | [2026-11-26T05:17:52.881+0000][2.508s][info][gc,heap     ] GC(7) DefNew: 15662K(16000K)->785K(16000K) Eden: 14272K(14272K)->0K(14272K) From: 1390K(1728K)->785K(1728K)
+java-rest-1  | [2026-11-26T05:17:52.881+0000][2.508s][info][gc,heap     ] GC(7) Tenured: 4867K(35520K)->6222K(35520K)
+java-rest-1  | [2026-11-26T05:17:52.881+0000][2.508s][info][gc,metaspace] GC(7) Metaspace: 14309K(14656K)->14309K(14656K) NonClass: 12478K(12672K)->12478K(12672K) Class: 1831K(1984K)->1831K(1984K)
+java-rest-1  | [2026-11-26T05:17:52.881+0000][2.508s][info][gc          ] GC(7) Pause Young (Allocation Failure) 20M->6M(50M) 3.058ms
+java-rest-1  | [2026-11-26T05:17:52.881+0000][2.508s][info][gc,cpu      ] GC(7) User=0.00s Sys=0.00s Real=0.01s
+java-rest-1  | [2026-11-26T05:17:53.180+0000][2.808s][info][gc,start    ] GC(8) Pause Young (Allocation Failure)
+java-rest-1  | [2026-11-26T05:17:53.183+0000][2.811s][info][gc,heap     ] GC(8) DefNew: 15057K(16000K)->1662K(16000K) Eden: 14272K(14272K)->0K(14272K) From: 785K(1728K)->1662K(1728K)
+java-rest-1  | [2026-11-26T05:17:53.183+0000][2.811s][info][gc,heap     ] GC(8) Tenured: 6222K(35520K)->6222K(35520K)
+java-rest-1  | [2026-11-26T05:17:53.183+0000][2.811s][info][gc,metaspace] GC(8) Metaspace: 15220K(15616K)->15220K(15616K) NonClass: 13284K(13504K)->13284K(13504K) Class: 1935K(2112K)->1935K(2112K)
+java-rest-1  | [2026-11-26T05:17:53.183+0000][2.811s][info][gc          ] GC(8) Pause Young (Allocation Failure) 20M->7M(50M) 3.037ms
+java-rest-1  | [2026-11-26T05:17:53.183+0000][2.811s][info][gc,cpu      ] GC(8) User=0.00s Sys=0.00s Real=0.01s
+java-rest-1  | [2026-11-26T05:17:53.572+0000][3.200s][info][gc,start    ] GC(9) Pause Young (Allocation Failure)
+java-rest-1  | [2026-11-26T05:17:53.576+0000][3.204s][info][gc,heap     ] GC(9) DefNew: 15934K(16000K)->800K(16000K) Eden: 14272K(14272K)->0K(14272K) From: 1662K(1728K)->800K(1728K)
+java-rest-1  | [2026-11-26T05:17:53.576+0000][3.204s][info][gc,heap     ] GC(9) Tenured: 6222K(35520K)->7832K(35520K)
+java-rest-1  | [2026-11-26T05:17:53.576+0000][3.204s][info][gc,metaspace] GC(9) Metaspace: 16885K(17344K)->16885K(17344K) NonClass: 14739K(14976K)->14739K(14976K) Class: 2146K(2368K)->2146K(2368K)
+java-rest-1  | [2026-11-26T05:17:53.576+0000][3.204s][info][gc          ] GC(9) Pause Young (Allocation Failure) 21M->8M(50M) 4.136ms
+java-rest-1  | [2026-11-26T05:17:53.576+0000][3.204s][info][gc,cpu      ] GC(9) User=0.01s Sys=0.00s Real=0.00s
+java-rest-1  | [2026-11-26T05:17:53.876+0000][3.503s][info][gc,start    ] GC(10) Pause Young (Allocation Failure)
+java-rest-1  | [2026-11-26T05:17:53.880+0000][3.507s][info][gc,heap     ] GC(10) DefNew: 15072K(16000K)->1449K(16000K) Eden: 14272K(14272K)->0K(14272K) From: 800K(1728K)->1449K(1728K)
+java-rest-1  | [2026-11-26T05:17:53.880+0000][3.507s][info][gc,heap     ] GC(10) Tenured: 7832K(35520K)->7832K(35520K)
+java-rest-1  | [2026-11-26T05:17:53.880+0000][3.507s][info][gc,metaspace] GC(10) Metaspace: 18257K(18688K)->18257K(18688K) NonClass: 15881K(16128K)->15881K(16128K) Class: 2376K(2560K)->2376K(2560K)
+java-rest-1  | [2026-11-26T05:17:53.880+0000][3.507s][info][gc          ] GC(10) Pause Young (Allocation Failure) 22M->9M(50M) 4.088ms
+java-rest-1  | [2026-11-26T05:17:53.880+0000][3.507s][info][gc,cpu      ] GC(10) User=0.01s Sys=0.00s Real=0.00s
+java-rest-1  | [2026-11-26T05:17:54.016+0000][3.644s][info][gc,start    ] GC(11) Pause Young (Allocation Failure)
+java-rest-1  | [2026-11-26T05:17:54.020+0000][3.648s][info][gc,heap     ] GC(11) DefNew: 15721K(16000K)->1294K(16000K) Eden: 14272K(14272K)->0K(14272K) From: 1449K(1728K)->1294K(1728K)
+java-rest-1  | [2026-11-26T05:17:54.020+0000][3.648s][info][gc,heap     ] GC(11) Tenured: 7832K(35520K)->8512K(35520K)
+java-rest-1  | [2026-11-26T05:17:54.020+0000][3.648s][info][gc,metaspace] GC(11) Metaspace: 19972K(20480K)->19972K(20480K) NonClass: 17315K(17600K)->17315K(17600K) Class: 2657K(2880K)->2657K(2880K)
+java-rest-1  | [2026-11-26T05:17:54.020+0000][3.648s][info][gc          ] GC(11) Pause Young (Allocation Failure) 23M->9M(50M) 4.023ms
+java-rest-1  | [2026-11-26T05:17:54.069+0000][3.697s][info][gc,cpu      ] GC(11) User=0.01s Sys=0.00s Real=0.00s
+java-rest-1  | [2026-11-26T05:17:54.206+0000][3.834s][info][gc,start    ] GC(12) Pause Full (Metadata GC Threshold)
+java-rest-1  | [2026-11-26T05:17:54.206+0000][3.834s][info][gc,phases,start] GC(12) Phase 1: Mark live objects
+java-rest-1  | [2026-11-26T05:17:54.282+0000][3.910s][info][gc,phases      ] GC(12) Phase 1: Mark live objects 75.695ms
+java-rest-1  | [2026-11-26T05:17:54.282+0000][3.910s][info][gc,phases,start] GC(12) Phase 2: Compute new object addresses
+java-rest-1  | [2026-11-26T05:17:54.286+0000][3.913s][info][gc,phases      ] GC(12) Phase 2: Compute new object addresses 3.726ms
+java-rest-1  | [2026-11-26T05:17:54.286+0000][3.913s][info][gc,phases,start] GC(12) Phase 3: Adjust pointers
+java-rest-1  | [2026-11-26T05:17:54.292+0000][3.920s][info][gc,phases      ] GC(12) Phase 3: Adjust pointers 6.592ms
+java-rest-1  | [2026-11-26T05:17:54.292+0000][3.920s][info][gc,phases,start] GC(12) Phase 4: Move objects
+java-rest-1  | [2026-11-26T05:17:54.294+0000][3.922s][info][gc,phases      ] GC(12) Phase 4: Move objects 1.388ms
+java-rest-1  | [2026-11-26T05:17:54.294+0000][3.922s][info][gc,heap        ] GC(12) DefNew: 8763K(16000K)->0K(16064K) Eden: 7468K(14272K)->0K(14336K) From: 1294K(1728K)->0K(1728K)
+java-rest-1  | [2026-11-26T05:17:54.294+0000][3.922s][info][gc,heap        ] GC(12) Tenured: 8512K(35520K)->10504K(35520K)
+java-rest-1  | [2026-11-26T05:17:54.294+0000][3.922s][info][gc,metaspace   ] GC(12) Metaspace: 21127K(21504K)->21127K(21504K) NonClass: 18266K(18496K)->18266K(18496K) Class: 2860K(3008K)->2860K(3008K)
+java-rest-1  | [2026-11-26T05:17:54.294+0000][3.922s][info][gc             ] GC(12) Pause Full (Metadata GC Threshold) 16M->10M(50M) 88.018ms
+java-rest-1  | [2026-11-26T05:17:54.294+0000][3.922s][info][gc,cpu         ] GC(12) User=0.05s Sys=0.00s Real=0.09s
+java-rest-1  | 2026-11-26T05:17:54.404Z  INFO 1 --- [music-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8101 (http)
+java-rest-1  | 2026-11-26T05:17:54.471Z  INFO 1 --- [music-service] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+java-rest-1  | 2026-11-26T05:17:54.472Z  INFO 1 --- [music-service] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.55]
+java-rest-1  | 2026-11-26T05:17:54.602Z  INFO 1 --- [music-service] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+java-rest-1  | 2026-11-26T05:17:54.603Z  INFO 1 --- [music-service] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2218 ms
+java-rest-1  | [2026-11-26T05:17:54.605+0000][4.232s][info][gc,start       ] GC(13) Pause Young (Allocation Failure)
+java-rest-1  | [2026-11-26T05:17:54.609+0000][4.237s][info][gc,heap        ] GC(13) DefNew: 14330K(16064K)->1728K(16064K) Eden: 14330K(14336K)->0K(14336K) From: 0K(1728K)->1728K(1728K)
+java-rest-1  | [2026-11-26T05:17:54.609+0000][4.237s][info][gc,heap        ] GC(13) Tenured: 10504K(35520K)->11034K(35520K)
+java-rest-1  | [2026-11-26T05:17:54.609+0000][4.237s][info][gc,metaspace   ] GC(13) Metaspace: 23808K(24320K)->23808K(24320K) NonClass: 20653K(20928K)->20653K(20928K) Class: 3155K(3392K)->3155K(3392K)
+java-rest-1  | [2026-11-26T05:17:54.609+0000][4.237s][info][gc             ] GC(13) Pause Young (Allocation Failure) 24M->12M(50M) 4.680ms
+java-rest-1  | [2026-11-26T05:17:54.609+0000][4.237s][info][gc,cpu         ] GC(13) User=0.00s Sys=0.00s Real=0.01s
+java-rest-1  | [2026-11-26T05:17:54.802+0000][4.430s][info][gc,start       ] GC(14) Pause Young (Allocation Failure)
+java-rest-1  | [2026-11-26T05:17:54.806+0000][4.434s][info][gc,heap        ] GC(14) DefNew: 16064K(16064K)->366K(16064K) Eden: 14336K(14336K)->0K(14336K) From: 1728K(1728K)->366K(1728K)
+java-rest-1  | [2026-11-26T05:17:54.806+0000][4.434s][info][gc,heap        ] GC(14) Tenured: 11034K(35520K)->12752K(35520K)
+java-rest-1  | [2026-11-26T05:17:54.806+0000][4.434s][info][gc,metaspace   ] GC(14) Metaspace: 26788K(27264K)->26788K(27264K) NonClass: 23317K(23616K)->23317K(23616K) Class: 3470K(3648K)->3470K(3648K)
+java-rest-1  | [2026-11-26T05:17:54.806+0000][4.434s][info][gc             ] GC(14) Pause Young (Allocation Failure) 26M->12M(50M) 4.323ms
+java-rest-1  | [2026-11-26T05:17:54.806+0000][4.434s][info][gc,cpu         ] GC(14) User=0.00s Sys=0.00s Real=0.00s
+java-rest-1  | [2026-11-26T05:17:55.086+0000][4.713s][info][gc,start       ] GC(15) Pause Young (Allocation Failure)
+java-rest-1  | [2026-11-26T05:17:55.089+0000][4.717s][info][gc,heap        ] GC(15) DefNew: 14702K(16064K)->1107K(16064K) Eden: 14336K(14336K)->0K(14336K) From: 366K(1728K)->1107K(1728K)
+java-rest-1  | [2026-11-26T05:17:55.089+0000][4.717s][info][gc,heap        ] GC(15) Tenured: 12752K(35520K)->12752K(35520K)
+java-rest-1  | [2026-11-26T05:17:55.089+0000][4.717s][info][gc,metaspace   ] GC(15) Metaspace: 28776K(29312K)->28776K(29312K) NonClass: 25005K(25344K)->25005K(25344K) Class: 3770K(3968K)->3770K(3968K)
+java-rest-1  | [2026-11-26T05:17:55.089+0000][4.717s][info][gc             ] GC(15) Pause Young (Allocation Failure) 26M->13M(50M) 3.315ms
+java-rest-1  | [2026-11-26T05:17:55.089+0000][4.717s][info][gc,cpu         ] GC(15) User=0.00s Sys=0.00s Real=0.01s
+java-rest-1  | [2026-11-26T05:17:55.282+0000][4.910s][info][gc,start       ] GC(16) Pause Young (Allocation Failure)
+java-rest-1  | [2026-11-26T05:17:55.286+0000][4.913s][info][gc,heap        ] GC(16) DefNew: 15443K(16064K)->1279K(16064K) Eden: 14336K(14336K)->0K(14336K) From: 1107K(1728K)->1279K(1728K)
+java-rest-1  | [2026-11-26T05:17:55.286+0000][4.913s][info][gc,heap        ] GC(16) Tenured: 12752K(35520K)->13061K(35520K)
+java-rest-1  | [2026-11-26T05:17:55.286+0000][4.913s][info][gc,metaspace   ] GC(16) Metaspace: 29958K(30528K)->29958K(30528K) NonClass: 26044K(26368K)->26044K(26368K) Class: 3914K(4160K)->3914K(4160K)
+java-rest-1  | [2026-11-26T05:17:55.286+0000][4.913s][info][gc             ] GC(16) Pause Young (Allocation Failure) 27M->14M(50M) 3.403ms
+java-rest-1  | [2026-11-26T05:17:55.286+0000][4.913s][info][gc,cpu         ] GC(16) User=0.01s Sys=0.00s Real=0.00s
+java-rest-1  | [2026-11-26T05:17:55.399+0000][5.026s][info][gc,start       ] GC(17) Pause Young (Allocation Failure)
+java-rest-1  | [2026-11-26T05:17:55.402+0000][5.030s][info][gc,heap        ] GC(17) DefNew: 15615K(16064K)->758K(16064K) Eden: 14336K(14336K)->0K(14336K) From: 1279K(1728K)->758K(1728K)
+java-rest-1  | [2026-11-26T05:17:55.402+0000][5.030s][info][gc,heap        ] GC(17) Tenured: 13061K(35520K)->13820K(35520K)
+java-rest-1  | [2026-11-26T05:17:55.402+0000][5.030s][info][gc,metaspace   ] GC(17) Metaspace: 31152K(31744K)->31152K(31744K) NonClass: 27087K(27456K)->27087K(27456K) Class: 4064K(4288K)->4064K(4288K)
+java-rest-1  | [2026-11-26T05:17:55.402+0000][5.030s][info][gc             ] GC(17) Pause Young (Allocation Failure) 28M->14M(50M) 3.482ms
+java-rest-1  | [2026-11-26T05:17:55.402+0000][5.030s][info][gc,cpu         ] GC(17) User=0.00s Sys=0.00s Real=0.01s
+java-rest-1  | [2026-11-26T05:17:55.488+0000][5.116s][info][gc,start       ] GC(18) Pause Young (Allocation Failure)
+java-rest-1  | [2026-11-26T05:17:55.491+0000][5.118s][info][gc,heap        ] GC(18) DefNew: 15094K(16064K)->1130K(16064K) Eden: 14336K(14336K)->0K(14336K) From: 758K(1728K)->1130K(1728K)
+java-rest-1  | [2026-11-26T05:17:55.491+0000][5.118s][info][gc,heap        ] GC(18) Tenured: 13820K(35520K)->13820K(35520K)
+java-rest-1  | [2026-11-26T05:17:55.491+0000][5.118s][info][gc,metaspace   ] GC(18) Metaspace: 31803K(32384K)->31803K(32384K) NonClass: 27581K(27904K)->27581K(27904K) Class: 4222K(4480K)->4222K(4480K)
+java-rest-1  | [2026-11-26T05:17:55.491+0000][5.118s][info][gc             ] GC(18) Pause Young (Allocation Failure) 28M->14M(50M) 2.433ms
+java-rest-1  | [2026-11-26T05:17:55.491+0000][5.118s][info][gc,cpu         ] GC(18) User=0.01s Sys=0.00s Real=0.01s
+java-rest-1  | [2026-11-26T05:17:55.605+0000][5.233s][info][gc,start       ] GC(19) Pause Young (Allocation Failure)
+java-rest-1  | [2026-11-26T05:17:55.608+0000][5.236s][info][gc,heap        ] GC(19) DefNew: 15466K(16064K)->968K(16064K) Eden: 14336K(14336K)->0K(14336K) From: 1130K(1728K)->968K(1728K)
+java-rest-1  | [2026-11-26T05:17:55.608+0000][5.236s][info][gc,heap        ] GC(19) Tenured: 13820K(35520K)->14319K(35520K)
+java-rest-1  | [2026-11-26T05:17:55.608+0000][5.236s][info][gc,metaspace   ] GC(19) Metaspace: 32795K(33344K)->32795K(33344K) NonClass: 28419K(28736K)->28419K(28736K) Class: 4375K(4608K)->4375K(4608K)
+java-rest-1  | [2026-11-26T05:17:55.608+0000][5.236s][info][gc             ] GC(19) Pause Young (Allocation Failure) 28M->14M(50M) 3.370ms
+java-rest-1  | [2026-11-26T05:17:55.608+0000][5.236s][info][gc,cpu         ] GC(19) User=0.00s Sys=0.00s Real=0.00s
+java-rest-1  | [2026-11-26T05:17:55.976+0000][5.604s][info][gc,start       ] GC(20) Pause Young (Allocation Failure)
+java-rest-1  | [2026-11-26T05:17:55.981+0000][5.608s][info][gc,heap        ] GC(20) DefNew: 15304K(16064K)->1728K(16064K) Eden: 14336K(14336K)->0K(14336K) From: 968K(1728K)->1728K(1728K)
+java-rest-1  | [2026-11-26T05:17:55.981+0000][5.608s][info][gc,heap        ] GC(20) Tenured: 14319K(35520K)->14846K(35520K)
+java-rest-1  | [2026-11-26T05:17:55.981+0000][5.608s][info][gc,metaspace   ] GC(20) Metaspace: 34162K(34688K)->34162K(34688K) NonClass: 29616K(29952K)->29616K(29952K) Class: 4546K(4736K)->4546K(4736K)
+java-rest-1  | [2026-11-26T05:17:55.981+0000][5.608s][info][gc             ] GC(20) Pause Young (Allocation Failure) 28M->16M(50M) 4.751ms
+java-rest-1  | [2026-11-26T05:17:55.981+0000][5.608s][info][gc,cpu         ] GC(20) User=0.02s Sys=0.00s Real=0.01s
+java-rest-1  | [2026-11-26T05:17:56.115+0000][5.743s][info][gc,start       ] GC(21) Pause Full (Metadata GC Threshold)
+java-rest-1  | [2026-11-26T05:17:56.115+0000][5.743s][info][gc,phases,start] GC(21) Phase 1: Mark live objects
+java-rest-1  | [2026-11-26T05:17:56.188+0000][5.816s][info][gc,phases      ] GC(21) Phase 1: Mark live objects 72.705ms
+java-rest-1  | [2026-11-26T05:17:56.188+0000][5.816s][info][gc,phases,start] GC(21) Phase 2: Compute new object addresses
+java-rest-1  | [2026-11-26T05:17:56.193+0000][5.821s][info][gc,phases      ] GC(21) Phase 2: Compute new object addresses 4.976ms
+java-rest-1  | [2026-11-26T05:17:56.193+0000][5.821s][info][gc,phases,start] GC(21) Phase 3: Adjust pointers
+java-rest-1  | [2026-11-26T05:17:56.201+0000][5.829s][info][gc,phases      ] GC(21) Phase 3: Adjust pointers 8.265ms
+java-rest-1  | [2026-11-26T05:17:56.202+0000][5.829s][info][gc,phases,start] GC(21) Phase 4: Move objects
+java-rest-1  | [2026-11-26T05:17:56.203+0000][5.831s][info][gc,phases      ] GC(21) Phase 4: Move objects 1.460ms
+java-rest-1  | [2026-11-26T05:17:56.203+0000][5.831s][info][gc,heap        ] GC(21) DefNew: 12927K(16064K)->0K(16064K) Eden: 11199K(14336K)->0K(14336K) From: 1728K(1728K)->0K(1728K)
+java-rest-1  | [2026-11-26T05:17:56.203+0000][5.831s][info][gc,heap        ] GC(21) Tenured: 14846K(35520K)->17145K(35520K)
+java-rest-1  | [2026-11-26T05:17:56.203+0000][5.831s][info][gc,metaspace   ] GC(21) Metaspace: 35346K(35840K)->35346K(35840K) NonClass: 30636K(30912K)->30636K(30912K) Class: 4710K(4928K)->4710K(4928K)
+java-rest-1  | [2026-11-26T05:17:56.204+0000][5.831s][info][gc             ] GC(21) Pause Full (Metadata GC Threshold) 27M->16M(50M) 88.110ms
+java-rest-1  | [2026-11-26T05:17:56.204+0000][5.831s][info][gc,cpu         ] GC(21) User=0.03s Sys=0.00s Real=0.09s
+java-rest-1  | 2026-11-26T05:17:56.308Z  INFO 1 --- [music-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8101 (http) with context path '/'
+java-rest-1  | 2026-11-26T05:17:56.380Z  INFO 1 --- [music-service] [           main] musicservice.MusicApplication            : Started MusicApplication in 5.103 seconds (process running for 6.007)
+java-rest-1  | [2026-11-26T05:17:56.962+0000][6.590s][info][gc,start       ] GC(22) Pause Young (Allocation Failure)
+java-rest-1  | [2026-11-26T05:17:56.965+0000][6.593s][info][gc,heap        ] GC(22) DefNew: 14326K(16064K)->722K(16064K) Eden: 14326K(14336K)->0K(14336K) From: 0K(1728K)->722K(1728K)
+java-rest-1  | [2026-11-26T05:17:56.965+0000][6.593s][info][gc,heap        ] GC(22) Tenured: 17145K(35520K)->17145K(35520K)
+java-rest-1  | [2026-11-26T05:17:56.965+0000][6.593s][info][gc,metaspace   ] GC(22) Metaspace: 37009K(37632K)->37009K(37632K) NonClass: 32046K(32384K)->32046K(32384K) Class: 4962K(5248K)->4962K(5248K)
+java-rest-1  | [2026-11-26T05:17:56.965+0000][6.593s][info][gc             ] GC(22) Pause Young (Allocation Failure) 30M->17M(50M) 3.032ms
+java-rest-1  | [2026-11-26T05:17:56.965+0000][6.593s][info][gc,cpu         ] GC(22) User=0.00s Sys=0.00s Real=0.00s
+java-rest-1  | 2026-11-26T05:17:56.994Z  INFO 1 --- [music-service] [nio-8101-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+java-rest-1  | 2026-11-26T05:17:56.994Z  INFO 1 --- [music-service] [nio-8101-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+java-rest-1  | 2026-11-26T05:17:56.995Z  INFO 1 --- [music-service] [nio-8101-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+java-rest-1  | 2026-11-26T05:17:57.016Z  INFO 1 --- [music-service] [nio-8101-exec-1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+java-rest-1  | [2026-11-26T05:17:57.108+0000][6.736s][info][gc,start       ] GC(23) Pause Young (Allocation Failure)
+java-rest-1  | [2026-11-26T05:17:57.112+0000][6.740s][info][gc,heap        ] GC(23) DefNew: 15058K(16064K)->1250K(16064K) Eden: 14336K(14336K)->0K(14336K) From: 722K(1728K)->1250K(1728K)
+java-rest-1  | [2026-11-26T05:17:57.112+0000][6.740s][info][gc,heap        ] GC(23) Tenured: 17145K(35520K)->17145K(35520K)
+java-rest-1  | [2026-11-26T05:17:57.112+0000][6.740s][info][gc,metaspace   ] GC(23) Metaspace: 39386K(40064K)->39386K(40064K) NonClass: 34114K(34496K)->34114K(34496K) Class: 5271K(5568K)->5271K(5568K)
+java-rest-1  | [2026-11-26T05:17:57.112+0000][6.740s][info][gc             ] GC(23) Pause Young (Allocation Failure) 31M->17M(50M) 3.945ms
+java-rest-1  | [2026-11-26T05:17:57.112+0000][6.740s][info][gc,cpu         ] GC(23) User=0.01s Sys=0.00s Real=0.01s
+java-rest-1  | 2026-11-26T05:17:57.305Z  INFO 1 --- [music-service] [nio-8101-exec-1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+java-rest-1  | [2026-11-26T05:17:57.481+0000][7.108s][info][gc,start       ] GC(24) Pause Young (Allocation Failure)
+java-rest-1  | [2026-11-26T05:17:57.485+0000][7.113s][info][gc,heap        ] GC(24) DefNew: 15586K(16064K)->1267K(16064K) Eden: 14336K(14336K)->0K(14336K) From: 1250K(1728K)->1267K(1728K)
+java-rest-1  | [2026-11-26T05:17:57.485+0000][7.113s][info][gc,heap        ] GC(24) Tenured: 17145K(35520K)->17793K(35520K)
+java-rest-1  | [2026-11-26T05:17:57.485+0000][7.113s][info][gc,metaspace   ] GC(24) Metaspace: 41595K(42176K)->41595K(42176K) NonClass: 36077K(36416K)->36077K(36416K) Class: 5518K(5760K)->5518K(5760K)
+java-rest-1  | [2026-11-26T05:17:57.485+0000][7.113s][info][gc             ] GC(24) Pause Young (Allocation Failure) 31M->18M(50M) 4.506ms
+java-rest-1  | [2026-11-26T05:17:57.485+0000][7.113s][info][gc,cpu         ] GC(24) User=0.00s Sys=0.00s Real=0.00s
+java-rest-1  | [2026-11-26T05:17:59.470+0000][9.099s][info][gc,start       ] GC(25) Pause Young (Allocation Failure)
+java-rest-1  | [2026-11-26T05:17:59.475+0000][9.104s][info][gc,heap        ] GC(25) DefNew: 15582K(16064K)->1419K(16064K) Eden: 14314K(14336K)->0K(14336K) From: 1267K(1728K)->1419K(1728K)
+java-rest-1  | [2026-11-26T05:17:59.475+0000][9.104s][info][gc,heap        ] GC(25) Tenured: 17793K(35520K)->18339K(35520K)
+java-rest-1  | [2026-11-26T05:17:59.475+0000][9.104s][info][gc,metaspace   ] GC(25) Metaspace: 43043K(43712K)->43043K(43712K) NonClass: 37312K(37696K)->37312K(37696K) Class: 5731K(6016K)->5731K(6016K)
+java-rest-1  | [2026-11-26T05:17:59.475+0000][9.104s][info][gc             ] GC(25) Pause Young (Allocation Failure) 32M->19M(50M) 4.912ms
+java-rest-1  | [2026-11-26T05:17:59.475+0000][9.104s][info][gc,cpu         ] GC(25) User=0.01s Sys=0.00s Real=0.00s
+java-rest-1  | [2026-11-26T05:18:02.559+0000][12.189s][info][gc,start       ] GC(26) Pause Young (Allocation Failure)
+java-rest-1  | [2026-11-26T05:18:02.564+0000][12.193s][info][gc,heap        ] GC(26) DefNew: 15755K(16064K)->1553K(16064K) Eden: 14336K(14336K)->0K(14336K) From: 1419K(1728K)->1553K(1728K)
+java-rest-1  | [2026-11-26T05:18:02.564+0000][12.193s][info][gc,heap        ] GC(26) Tenured: 18339K(35520K)->19025K(35520K)
+java-rest-1  | [2026-11-26T05:18:02.564+0000][12.193s][info][gc,metaspace   ] GC(26) Metaspace: 44839K(45504K)->44839K(45504K) NonClass: 39050K(39424K)->39050K(39424K) Class: 5789K(6080K)->5789K(6080K)
+java-rest-1  | [2026-11-26T05:18:02.564+0000][12.193s][info][gc             ] GC(26) Pause Young (Allocation Failure) 33M->20M(50M) 4.230ms
+java-rest-1  | [2026-11-26T05:18:02.564+0000][12.193s][info][gc,cpu         ] GC(26) User=0.00s Sys=0.00s Real=0.00s
+java-rest-1  | [2026-11-26T05:18:04.714+0000][14.343s][info][gc,start       ] GC(27) Pause Young (Allocation Failure)
+java-rest-1  | [2026-11-26T05:18:04.718+0000][14.347s][info][gc,heap        ] GC(27) DefNew: 15889K(16064K)->750K(16064K) Eden: 14336K(14336K)->0K(14336K) From: 1553K(1728K)->750K(1728K)
+java-rest-1  | [2026-11-26T05:18:04.718+0000][14.347s][info][gc,heap        ] GC(27) Tenured: 19025K(35520K)->20555K(35520K)
+java-rest-1  | [2026-11-26T05:18:04.718+0000][14.347s][info][gc,metaspace   ] GC(27) Metaspace: 46196K(46848K)->46196K(46848K) NonClass: 40404K(40768K)->40404K(40768K) Class: 5791K(6080K)->5791K(6080K)
+java-rest-1  | [2026-11-26T05:18:04.718+0000][14.347s][info][gc             ] GC(27) Pause Young (Allocation Failure) 34M->20M(50M) 4.150ms
+java-rest-1  | [2026-11-26T05:18:04.718+0000][14.347s][info][gc,cpu         ] GC(27) User=0.01s Sys=0.00s Real=0.00s
+java-rest-1  | [2026-11-26T05:18:06.913+0000][16.542s][info][gc,start       ] GC(28) Pause Young (Allocation Failure)
+java-rest-1  | [2026-11-26T05:18:06.915+0000][16.544s][info][gc,heap        ] GC(28) DefNew: 15086K(16064K)->838K(16064K) Eden: 14336K(14336K)->0K(14336K) From: 750K(1728K)->838K(1728K)
+java-rest-1  | [2026-11-26T05:18:06.915+0000][16.544s][info][gc,heap        ] GC(28) Tenured: 20555K(35520K)->20555K(35520K)
+java-rest-1  | [2026-11-26T05:18:06.915+0000][16.544s][info][gc,metaspace   ] GC(28) Metaspace: 46488K(47104K)->46488K(47104K) NonClass: 40695K(41024K)->40695K(41024K) Class: 5793K(6080K)->5793K(6080K)
+java-rest-1  | [2026-11-26T05:18:06.915+0000][16.544s][info][gc             ] GC(28) Pause Young (Allocation Failure) 34M->20M(50M) 1.912ms
+java-rest-1  | [2026-11-26T05:18:06.915+0000][16.544s][info][gc,cpu         ] GC(28) User=0.00s Sys=0.00s Real=0.00s
+java-rest-1  | [2026-11-26T05:18:09.100+0000][18.729s][info][gc,start       ] GC(29) Pause Young (Allocation Failure)
+java-rest-1  | [2026-11-26T05:18:09.101+0000][18.731s][info][gc,heap        ] GC(29) DefNew: 15174K(16064K)->915K(16064K) Eden: 14336K(14336K)->0K(14336K) From: 838K(1728K)->915K(1728K)
+java-rest-1  | [2026-11-26T05:18:09.101+0000][18.731s][info][gc,heap        ] GC(29) Tenured: 20555K(35520K)->20555K(35520K)
+java-rest-1  | [2026-11-26T05:18:09.101+0000][18.731s][info][gc,metaspace   ] GC(29) Metaspace: 46491K(47104K)->46491K(47104K) NonClass: 40698K(41024K)->40698K(41024K) Class: 5793K(6080K)->5793K(6080K)
+java-rest-1  | [2026-11-26T05:18:09.101+0000][18.731s][info][gc             ] GC(29) Pause Young (Allocation Failure) 34M->20M(50M) 1.578ms
+java-rest-1  | [2026-11-26T05:18:09.101+0000][18.731s][info][gc,cpu         ] GC(29) User=0.00s Sys=0.00s Real=0.00s
+java-rest-1  | [2026-11-26T05:18:11.318+0000][20.948s][info][gc,start       ] GC(30) Pause Young (Allocation Failure)
+java-rest-1  | [2026-11-26T05:18:11.320+0000][20.950s][info][gc,heap        ] GC(30) DefNew: 15251K(16064K)->284K(16064K) Eden: 14336K(14336K)->0K(14336K) From: 915K(1728K)->284K(1728K)
+java-rest-1  | [2026-11-26T05:18:11.320+0000][20.950s][info][gc,heap        ] GC(30) Tenured: 20555K(35520K)->21249K(35520K)
+java-rest-1  | [2026-11-26T05:18:11.320+0000][20.950s][info][gc,metaspace   ] GC(30) Metaspace: 46494K(47104K)->46494K(47104K) NonClass: 40701K(41024K)->40701K(41024K) Class: 5793K(6080K)->5793K(6080K)
+java-rest-1  | [2026-11-26T05:18:11.320+0000][20.950s][info][gc             ] GC(30) Pause Young (Allocation Failure) 34M->21M(50M) 2.140ms
+java-rest-1  | [2026-11-26T05:18:11.320+0000][20.950s][info][gc,cpu         ] GC(30) User=0.00s Sys=0.00s Real=0.01s
+java-rest-1  | [2026-11-26T05:18:13.534+0000][23.163s][info][gc,start       ] GC(31) Pause Young (Allocation Failure)
+java-rest-1  | [2026-11-26T05:18:13.535+0000][23.165s][info][gc,heap        ] GC(31) DefNew: 14620K(16064K)->290K(16064K) Eden: 14336K(14336K)->0K(14336K) From: 284K(1728K)->290K(1728K)
+java-rest-1  | [2026-11-26T05:18:13.535+0000][23.165s][info][gc,heap        ] GC(31) Tenured: 21249K(35520K)->21249K(35520K)
+java-rest-1  | [2026-11-26T05:18:13.535+0000][23.165s][info][gc,metaspace   ] GC(31) Metaspace: 46494K(47104K)->46494K(47104K) NonClass: 40701K(41024K)->40701K(41024K) Class: 5793K(6080K)->5793K(6080K)
+java-rest-1  | [2026-11-26T05:18:13.535+0000][23.165s][info][gc             ] GC(31) Pause Young (Allocation Failure) 35M->21M(50M) 1.446ms
+java-rest-1  | [2026-11-26T05:18:13.535+0000][23.165s][info][gc,cpu         ] GC(31) User=0.00s Sys=0.00s Real=0.00s
+java-rest-1  | [2026-11-26T05:18:15.807+0000][25.436s][info][gc,start       ] GC(32) Pause Young (Allocation Failure)
+java-rest-1  | [2026-11-26T05:18:15.809+0000][25.438s][info][gc,heap        ] GC(32) DefNew: 14626K(16064K)->290K(16064K) Eden: 14336K(14336K)->0K(14336K) From: 290K(1728K)->290K(1728K)
+java-rest-1  | [2026-11-26T05:18:15.809+0000][25.438s][info][gc,heap        ] GC(32) Tenured: 21249K(35520K)->21249K(35520K)
+java-rest-1  | [2026-11-26T05:18:15.809+0000][25.438s][info][gc,metaspace   ] GC(32) Metaspace: 46498K(47104K)->46498K(47104K) NonClass: 40704K(41024K)->40704K(41024K) Class: 5793K(6080K)->5793K(6080K)
+java-rest-1  | [2026-11-26T05:18:15.809+0000][25.438s][info][gc             ] GC(32) Pause Young (Allocation Failure) 35M->21M(50M) 2.106ms
+java-rest-1  | [2026-11-26T05:18:15.809+0000][25.438s][info][gc,cpu         ] GC(32) User=0.00s Sys=0.00s Real=0.01s
+java-rest-1  | [2026-11-26T05:18:18.064+0000][27.694s][info][gc,start       ] GC(33) Pause Young (Allocation Failure)
+java-rest-1  | [2026-11-26T05:18:18.066+0000][27.695s][info][gc,heap        ] GC(33) DefNew: 14626K(16064K)->315K(16064K) Eden: 14336K(14336K)->0K(14336K) From: 290K(1728K)->315K(1728K)
+java-rest-1  | [2026-11-26T05:18:18.066+0000][27.695s][info][gc,heap        ] GC(33) Tenured: 21249K(35520K)->21249K(35520K)
+java-rest-1  | [2026-11-26T05:18:18.066+0000][27.695s][info][gc,metaspace   ] GC(33) Metaspace: 46500K(47104K)->46500K(47104K) NonClass: 40706K(41024K)->40706K(41024K) Class: 5794K(6080K)->5794K(6080K)
+java-rest-1  | [2026-11-26T05:18:18.066+0000][27.696s][info][gc             ] GC(33) Pause Young (Allocation Failure) 35M->21M(50M) 1.593ms
+java-rest-1  | [2026-11-26T05:18:18.066+0000][27.696s][info][gc,cpu         ] GC(33) User=0.00s Sys=0.00s Real=0.00s
+java-rest-1  | [2026-11-26T05:18:20.418+0000][30.048s][info][gc,start       ] GC(34) Pause Young (Allocation Failure)
+java-rest-1  | [2026-11-26T05:18:20.420+0000][30.049s][info][gc,heap        ] GC(34) DefNew: 14651K(16064K)->304K(16064K) Eden: 14336K(14336K)->0K(14336K) From: 315K(1728K)->304K(1728K)
+java-rest-1  | [2026-11-26T05:18:20.420+0000][30.049s][info][gc,heap        ] GC(34) Tenured: 21249K(35520K)->21249K(35520K)
+java-rest-1  | [2026-11-26T05:18:20.420+0000][30.049s][info][gc,metaspace   ] GC(34) Metaspace: 46500K(47104K)->46500K(47104K) NonClass: 40706K(41024K)->40706K(41024K) Class: 5794K(6080K)->5794K(6080K)
+java-rest-1  | [2026-11-26T05:18:20.420+0000][30.049s][info][gc             ] GC(34) Pause Young (Allocation Failure) 35M->21M(50M) 1.544ms
+java-rest-1  | [2026-11-26T05:18:20.420+0000][30.049s][info][gc,cpu         ] GC(34) User=0.00s Sys=0.00s Real=0.01s
+java-rest-1  | [2026-11-26T05:18:22.782+0000][32.412s][info][gc,start       ] GC(35) Pause Young (Allocation Failure)
+java-rest-1  | [2026-11-26T05:18:22.784+0000][32.413s][info][gc,heap        ] GC(35) DefNew: 14640K(16064K)->277K(16064K) Eden: 14336K(14336K)->0K(14336K) From: 304K(1728K)->277K(1728K)
+java-rest-1  | [2026-11-26T05:18:22.784+0000][32.413s][info][gc,heap        ] GC(35) Tenured: 21249K(35520K)->21249K(35520K)
+java-rest-1  | [2026-11-26T05:18:22.784+0000][32.413s][info][gc,metaspace   ] GC(35) Metaspace: 46500K(47104K)->46500K(47104K) NonClass: 40706K(41024K)->40706K(41024K) Class: 5794K(6080K)->5794K(6080K)
+java-rest-1  | [2026-11-26T05:18:22.784+0000][32.413s][info][gc             ] GC(35) Pause Young (Allocation Failure) 35M->21M(50M) 1.516ms
+java-rest-1  | [2026-11-26T05:18:22.784+0000][32.413s][info][gc,cpu         ] GC(35) User=0.00s Sys=0.00s Real=0.00s
+java-rest-1  | [2026-11-26T05:18:25.176+0000][34.806s][info][gc,start       ] GC(36) Pause Young (Allocation Failure)
+java-rest-1  | [2026-11-26T05:18:25.178+0000][34.808s][info][gc,heap        ] GC(36) DefNew: 14613K(16064K)->348K(16064K) Eden: 14336K(14336K)->0K(14336K) From: 277K(1728K)->348K(1728K)
+java-rest-1  | [2026-11-26T05:18:25.178+0000][34.808s][info][gc,heap        ] GC(36) Tenured: 21249K(35520K)->21249K(35520K)
+java-rest-1  | [2026-11-26T05:18:25.178+0000][34.808s][info][gc,metaspace   ] GC(36) Metaspace: 46501K(47104K)->46501K(47104K) NonClass: 40707K(41024K)->40707K(41024K) Class: 5794K(6080K)->5794K(6080K)
+java-rest-1  | [2026-11-26T05:18:25.178+0000][34.808s][info][gc             ] GC(36) Pause Young (Allocation Failure) 35M->21M(50M) 2.087ms
+java-rest-1  | [2026-11-26T05:18:25.178+0000][34.808s][info][gc,cpu         ] GC(36) User=0.01s Sys=0.00s Real=0.00s
+java-rest-1  | [2026-11-26T05:18:27.527+0000][37.156s][info][gc,start       ] GC(37) Pause Young (Allocation Failure)
+java-rest-1  | [2026-11-26T05:18:27.528+0000][37.158s][info][gc,heap        ] GC(37) DefNew: 14684K(16064K)->312K(16064K) Eden: 14336K(14336K)->0K(14336K) From: 348K(1728K)->312K(1728K)
+java-rest-1  | [2026-11-26T05:18:27.528+0000][37.158s][info][gc,heap        ] GC(37) Tenured: 21249K(35520K)->21249K(35520K)
+java-rest-1  | [2026-11-26T05:18:27.528+0000][37.158s][info][gc,metaspace   ] GC(37) Metaspace: 46524K(47168K)->46524K(47168K) NonClass: 40730K(41088K)->40730K(41088K) Class: 5794K(6080K)->5794K(6080K)
+java-rest-1  | [2026-11-26T05:18:27.528+0000][37.158s][info][gc             ] GC(37) Pause Young (Allocation Failure) 35M->21M(50M) 1.527ms
+java-rest-1  | [2026-11-26T05:18:27.528+0000][37.158s][info][gc,cpu         ] GC(37) User=0.00s Sys=0.00s Real=0.01s
+java-rest-1  | [2026-11-26T05:18:29.851+0000][39.482s][info][gc,start       ] GC(38) Pause Young (Allocation Failure)
+java-rest-1  | [2026-11-26T05:18:29.852+0000][39.483s][info][gc,heap        ] GC(38) DefNew: 14648K(16064K)->321K(16064K) Eden: 14336K(14336K)->0K(14336K) From: 312K(1728K)->321K(1728K)
+java-rest-1  | [2026-11-26T05:18:29.852+0000][39.483s][info][gc,heap        ] GC(38) Tenured: 21249K(35520K)->21249K(35520K)
+java-rest-1  | [2026-11-26T05:18:29.852+0000][39.483s][info][gc,metaspace   ] GC(38) Metaspace: 46524K(47168K)->46524K(47168K) NonClass: 40730K(41088K)->40730K(41088K) Class: 5794K(6080K)->5794K(6080K)
+java-rest-1  | [2026-11-26T05:18:29.852+0000][39.483s][info][gc             ] GC(38) Pause Young (Allocation Failure) 35M->21M(50M) 1.465ms
+java-rest-1  | [2026-11-26T05:18:29.852+0000][39.483s][info][gc,cpu         ] GC(38) User=0.00s Sys=0.00s Real=0.00s
+java-rest-1  | [2026-11-26T05:18:32.158+0000][41.789s][info][gc,start       ] GC(39) Pause Young (Allocation Failure)
+java-rest-1  | [2026-11-26T05:18:32.160+0000][41.791s][info][gc,heap        ] GC(39) DefNew: 14657K(16064K)->319K(16064K) Eden: 14336K(14336K)->0K(14336K) From: 321K(1728K)->319K(1728K)
+java-rest-1  | [2026-11-26T05:18:32.160+0000][41.791s][info][gc,heap        ] GC(39) Tenured: 21249K(35520K)->21249K(35520K)
+java-rest-1  | [2026-11-26T05:18:32.160+0000][41.791s][info][gc,metaspace   ] GC(39) Metaspace: 46525K(47168K)->46525K(47168K) NonClass: 40731K(41088K)->40731K(41088K) Class: 5794K(6080K)->5794K(6080K)
+java-rest-1  | [2026-11-26T05:18:32.160+0000][41.791s][info][gc             ] GC(39) Pause Young (Allocation Failure) 35M->21M(50M) 1.470ms
+java-rest-1  | [2026-11-26T05:18:32.160+0000][41.791s][info][gc,cpu         ] GC(39) User=0.01s Sys=0.00s Real=0.00s
+java-rest-1  | [2026-11-26T05:18:34.519+0000][44.150s][info][gc,start       ] GC(40) Pause Young (Allocation Failure)
+java-rest-1  | [2026-11-26T05:18:34.520+0000][44.151s][info][gc,heap        ] GC(40) DefNew: 14655K(16064K)->353K(16064K) Eden: 14336K(14336K)->0K(14336K) From: 319K(1728K)->353K(1728K)
+java-rest-1  | [2026-11-26T05:18:34.520+0000][44.151s][info][gc,heap        ] GC(40) Tenured: 21249K(35520K)->21249K(35520K)
+java-rest-1  | [2026-11-26T05:18:34.520+0000][44.151s][info][gc,metaspace   ] GC(40) Metaspace: 46531K(47232K)->46531K(47232K) NonClass: 40735K(41152K)->40735K(41152K) Class: 5795K(6080K)->5795K(6080K)
+java-rest-1  | [2026-11-26T05:18:34.520+0000][44.151s][info][gc             ] GC(40) Pause Young (Allocation Failure) 35M->21M(50M) 1.613ms
+java-rest-1  | [2026-11-26T05:18:34.520+0000][44.151s][info][gc,cpu         ] GC(40) User=0.00s Sys=0.00s Real=0.00s
+java-rest-1  | [2026-11-26T05:18:36.885+0000][46.516s][info][gc,start       ] GC(41) Pause Young (Allocation Failure)
+java-rest-1  | [2026-11-26T05:18:36.887+0000][46.518s][info][gc,heap        ] GC(41) DefNew: 14689K(16064K)->337K(16064K) Eden: 14336K(14336K)->0K(14336K) From: 353K(1728K)->337K(1728K)
+java-rest-1  | [2026-11-26T05:18:36.887+0000][46.518s][info][gc,heap        ] GC(41) Tenured: 21249K(35520K)->21249K(35520K)
+java-rest-1  | [2026-11-26T05:18:36.887+0000][46.518s][info][gc,metaspace   ] GC(41) Metaspace: 46532K(47232K)->46532K(47232K) NonClass: 40737K(41152K)->40737K(41152K) Class: 5795K(6080K)->5795K(6080K)
+java-rest-1  | [2026-11-26T05:18:36.887+0000][46.518s][info][gc             ] GC(41) Pause Young (Allocation Failure) 35M->21M(50M) 2.040ms
+java-rest-1  | [2026-11-26T05:18:36.887+0000][46.518s][info][gc,cpu         ] GC(41) User=0.00s Sys=0.00s Real=0.00s
+java-rest-1  | [2026-11-26T05:18:39.242+0000][48.873s][info][gc,start       ] GC(42) Pause Young (Allocation Failure)
+java-rest-1  | [2026-11-26T05:18:39.244+0000][48.875s][info][gc,heap        ] GC(42) DefNew: 14673K(16064K)->347K(16064K) Eden: 14336K(14336K)->0K(14336K) From: 337K(1728K)->347K(1728K)
+java-rest-1  | [2026-11-26T05:18:39.244+0000][48.875s][info][gc,heap        ] GC(42) Tenured: 21249K(35520K)->21249K(35520K)
+java-rest-1  | [2026-11-26T05:18:39.244+0000][48.875s][info][gc,metaspace   ] GC(42) Metaspace: 46534K(47232K)->46534K(47232K) NonClass: 40739K(41152K)->40739K(41152K) Class: 5795K(6080K)->5795K(6080K)
+java-rest-1  | [2026-11-26T05:18:39.244+0000][48.875s][info][gc             ] GC(42) Pause Young (Allocation Failure) 35M->21M(50M) 1.706ms
+java-rest-1  | [2026-11-26T05:18:39.244+0000][48.875s][info][gc,cpu         ] GC(42) User=0.00s Sys=0.00s Real=0.00s
+java-rest-1  | [2026-11-26T05:18:41.635+0000][51.266s][info][gc,start       ] GC(43) Pause Young (Allocation Failure)
+java-rest-1  | [2026-11-26T05:18:41.638+0000][51.269s][info][gc,heap        ] GC(43) DefNew: 14683K(16064K)->327K(16064K) Eden: 14336K(14336K)->0K(14336K) From: 347K(1728K)->327K(1728K)
+java-rest-1  | [2026-11-26T05:18:41.638+0000][51.269s][info][gc,heap        ] GC(43) Tenured: 21249K(35520K)->21271K(35520K)
+java-rest-1  | [2026-11-26T05:18:41.638+0000][51.269s][info][gc,metaspace   ] GC(43) Metaspace: 46536K(47232K)->46536K(47232K) NonClass: 40741K(41152K)->40741K(41152K) Class: 5795K(6080K)->5795K(6080K)
+java-rest-1  | [2026-11-26T05:18:41.638+0000][51.269s][info][gc             ] GC(43) Pause Young (Allocation Failure) 35M->21M(50M) 2.981ms
+java-rest-1  | [2026-11-26T05:18:41.638+0000][51.269s][info][gc,cpu         ] GC(43) User=0.01s Sys=0.00s Real=0.01s
+java-rest-1  | [2026-11-26T05:18:44.017+0000][53.648s][info][gc,start       ] GC(44) Pause Young (Allocation Failure)
+java-rest-1  | [2026-11-26T05:18:44.019+0000][53.650s][info][gc,heap        ] GC(44) DefNew: 14663K(16064K)->306K(16064K) Eden: 14335K(14336K)->0K(14336K) From: 327K(1728K)->306K(1728K)
+java-rest-1  | [2026-11-26T05:18:44.019+0000][53.650s][info][gc,heap        ] GC(44) Tenured: 21271K(35520K)->21287K(35520K)
+java-rest-1  | [2026-11-26T05:18:44.019+0000][53.650s][info][gc,metaspace   ] GC(44) Metaspace: 46536K(47232K)->46536K(47232K) NonClass: 40741K(41152K)->40741K(41152K) Class: 5795K(6080K)->5795K(6080K)
+java-rest-1  | [2026-11-26T05:18:44.019+0000][53.650s][info][gc             ] GC(44) Pause Young (Allocation Failure) 35M->21M(50M) 1.247ms
+java-rest-1  | [2026-11-26T05:18:44.019+0000][53.650s][info][gc,cpu         ] GC(44) User=0.00s Sys=0.00s Real=0.00s
+java-rest-1  | [2026-11-26T05:18:46.460+0000][56.091s][info][gc,start       ] GC(45) Pause Young (Allocation Failure)
+java-rest-1  | [2026-11-26T05:18:46.461+0000][56.092s][info][gc,heap        ] GC(45) DefNew: 14642K(16064K)->277K(16064K) Eden: 14336K(14336K)->0K(14336K) From: 306K(1728K)->277K(1728K)
+java-rest-1  | [2026-11-26T05:18:46.461+0000][56.092s][info][gc,heap        ] GC(45) Tenured: 21287K(35520K)->21341K(35520K)
+java-rest-1  | [2026-11-26T05:18:46.461+0000][56.093s][info][gc,metaspace   ] GC(45) Metaspace: 46544K(47232K)->46544K(47232K) NonClass: 40748K(41152K)->40748K(41152K) Class: 5795K(6080K)->5795K(6080K)
+java-rest-1  | [2026-11-26T05:18:46.461+0000][56.093s][info][gc             ] GC(45) Pause Young (Allocation Failure) 35M->21M(50M) 1.339ms
+java-rest-1  | [2026-11-26T05:18:46.462+0000][56.093s][info][gc,cpu         ] GC(45) User=0.00s Sys=0.00s Real=0.00s
+java-rest-1  | [2026-11-26T05:18:48.850+0000][58.481s][info][gc,start       ] GC(46) Pause Young (Allocation Failure)
+java-rest-1  | [2026-11-26T05:18:48.851+0000][58.482s][info][gc,heap        ] GC(46) DefNew: 14613K(16064K)->256K(16064K) Eden: 14336K(14336K)->0K(14336K) From: 277K(1728K)->256K(1728K)
+java-rest-1  | [2026-11-26T05:18:48.851+0000][58.482s][info][gc,heap        ] GC(46) Tenured: 21341K(35520K)->21347K(35520K)
+java-rest-1  | [2026-11-26T05:18:48.851+0000][58.482s][info][gc,metaspace   ] GC(46) Metaspace: 46545K(47232K)->46545K(47232K) NonClass: 40749K(41152K)->40749K(41152K) Class: 5795K(6080K)->5795K(6080K)
+java-rest-1  | [2026-11-26T05:18:48.851+0000][58.482s][info][gc             ] GC(46) Pause Young (Allocation Failure) 35M->21M(50M) 1.423ms
+java-rest-1  | [2026-11-26T05:18:48.851+0000][58.482s][info][gc,cpu         ] GC(46) User=0.00s Sys=0.00s Real=0.00s
+java-rest-1  | [2026-11-26T05:18:51.242+0000][60.873s][info][gc,start       ] GC(47) Pause Young (Allocation Failure)
+java-rest-1  | [2026-11-26T05:18:51.243+0000][60.874s][info][gc,heap        ] GC(47) DefNew: 14592K(16064K)->252K(16064K) Eden: 14336K(14336K)->0K(14336K) From: 256K(1728K)->252K(1728K)
+java-rest-1  | [2026-11-26T05:18:51.243+0000][60.874s][info][gc,heap        ] GC(47) Tenured: 21347K(35520K)->21351K(35520K)
+java-rest-1  | [2026-11-26T05:18:51.243+0000][60.874s][info][gc,metaspace   ] GC(47) Metaspace: 46547K(47232K)->46547K(47232K) NonClass: 40751K(41152K)->40751K(41152K) Class: 5796K(6080K)->5796K(6080K)
+java-rest-1  | [2026-11-26T05:18:51.243+0000][60.874s][info][gc             ] GC(47) Pause Young (Allocation Failure) 35M->21M(50M) 1.270ms
+java-rest-1  | [2026-11-26T05:18:51.243+0000][60.874s][info][gc,cpu         ] GC(47) User=0.00s Sys=0.00s Real=0.00s
+java-rest-1  | [2026-11-26T05:18:53.636+0000][63.267s][info][gc,start       ] GC(48) Pause Young (Allocation Failure)
+java-rest-1  | [2026-11-26T05:18:53.637+0000][63.268s][info][gc,heap        ] GC(48) DefNew: 14588K(16064K)->241K(16064K) Eden: 14336K(14336K)->0K(14336K) From: 252K(1728K)->241K(1728K)
+java-rest-1  | [2026-11-26T05:18:53.637+0000][63.268s][info][gc,heap        ] GC(48) Tenured: 21351K(35520K)->21366K(35520K)
+java-rest-1  | [2026-11-26T05:18:53.637+0000][63.268s][info][gc,metaspace   ] GC(48) Metaspace: 46548K(47232K)->46548K(47232K) NonClass: 40752K(41152K)->40752K(41152K) Class: 5796K(6080K)->5796K(6080K)
+java-rest-1  | [2026-11-26T05:18:53.637+0000][63.268s][info][gc             ] GC(48) Pause Young (Allocation Failure) 35M->21M(50M) 1.103ms
+java-rest-1  | [2026-11-26T05:18:53.637+0000][63.268s][info][gc,cpu         ] GC(48) User=0.00s Sys=0.00s Real=0.00s
+java-rest-1  | [2026-11-26T05:18:56.039+0000][65.670s][info][gc,start       ] GC(49) Pause Young (Allocation Failure)
+java-rest-1  | [2026-11-26T05:18:56.040+0000][65.671s][info][gc,heap        ] GC(49) DefNew: 14577K(16064K)->231K(16064K) Eden: 14336K(14336K)->0K(14336K) From: 241K(1728K)->231K(1728K)
+java-rest-1  | [2026-11-26T05:18:56.040+0000][65.671s][info][gc,heap        ] GC(49) Tenured: 21366K(35520K)->21369K(35520K)
+java-rest-1  | [2026-11-26T05:18:56.040+0000][65.671s][info][gc,metaspace   ] GC(49) Metaspace: 46550K(47232K)->46550K(47232K) NonClass: 40754K(41152K)->40754K(41152K) Class: 5796K(6080K)->5796K(6080K)
+java-rest-1  | [2026-11-26T05:18:56.040+0000][65.671s][info][gc             ] GC(49) Pause Young (Allocation Failure) 35M->21M(50M) 1.120ms
+java-rest-1  | [2026-11-26T05:18:56.040+0000][65.671s][info][gc,cpu         ] GC(49) User=0.00s Sys=0.00s Real=0.00s
+java-rest-1  | [2026-11-26T05:18:58.435+0000][68.067s][info][gc,start       ] GC(50) Pause Young (Allocation Failure)
+java-rest-1  | [2026-11-26T05:18:58.436+0000][68.069s][info][gc,heap        ] GC(50) DefNew: 14567K(16064K)->236K(16064K) Eden: 14336K(14336K)->0K(14336K) From: 231K(1728K)->236K(1728K)
+java-rest-1  | [2026-11-26T05:18:58.436+0000][68.069s][info][gc,heap        ] GC(50) Tenured: 21369K(35520K)->21373K(35520K)
+java-rest-1  | [2026-11-26T05:18:58.436+0000][68.069s][info][gc,metaspace   ] GC(50) Metaspace: 46553K(47232K)->46553K(47232K) NonClass: 40756K(41152K)->40756K(41152K) Class: 5796K(6080K)->5796K(6080K)
+java-rest-1  | [2026-11-26T05:18:58.436+0000][68.069s][info][gc             ] GC(50) Pause Young (Allocation Failure) 35M->21M(50M) 1.230ms
+java-rest-1  | [2026-11-26T05:18:58.436+0000][68.069s][info][gc,cpu         ] GC(50) User=0.00s Sys=0.00s Real=0.01s

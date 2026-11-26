@@ -1,0 +1,16 @@
+{
+  "id": "python-graphql-c1-050-r1",
+  "language": "python",
+  "protocol": "graphql",
+  "scenario": "C1",
+  "users": 50,
+  "rep": 1,
+  "spawn_rate": 10,
+  "warmup_s": 15,
+  "duration_s": 45,
+  "wait_s": 0.05,
+  "seed_profile": "principal",
+  "recovery_s": 2,
+  "target": "http://graphql:8002/graphql",
+  "implementation_version": "sha256:2cf2c7700de535a9274a4f1133aa606542016d94efaa5e371d3881a33a9a6610"
+}

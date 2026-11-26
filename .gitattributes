@@ -1,9 +1,16 @@
 # O código medido usa LF. A evidência usa os bytes registrados nos manifestos.
 *.py text eol=lf
 *.proto text eol=lf
+*.java text eol=lf
+java/pom.xml text eol=lf
+java/src/main/resources/** text eol=lf
+java/mvnw text eol=lf
+java/mvnw.cmd text eol=crlf
+java/.mvn/wrapper/maven-wrapper.properties text eol=lf
 Dockerfile text eol=lf
 compose.yaml text eol=lf
 requirements*.txt text eol=lf
 *.pdf binary
 *.pptx binary
+*.drawio text eol=lf
 results/** -text -whitespace

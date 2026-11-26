@@ -1,0 +1,101 @@
+scalar DateTime
+
+type Query {
+  usuarios: [Usuario!]!
+  usuario(id: ID!): Usuario!
+  musicas: [Musica!]!
+  musica(id: ID!): Musica!
+  playlists: [Playlist!]!
+  playlist(id: ID!): Playlist!
+  playlistsDoUsuario(id: ID!): [Playlist!]!
+  musicasDaPlaylist(id: ID!): [Musica!]!
+  playlistsDaMusica(id: ID!): [Playlist!]!
+}
+
+type Mutation {
+  criarUsuario(input: UsuarioCriar!): Usuario!
+  atualizarUsuario(id: ID!, input: UsuarioAtualizar!): Usuario!
+  removerUsuario(id: ID!): Boolean!
+  criarMusica(input: MusicaCriar!): Musica!
+  atualizarMusica(id: ID!, input: MusicaAtualizar!): Musica!
+  removerMusica(id: ID!): Boolean!
+  criarPlaylist(input: PlaylistCriar!): Playlist!
+  atualizarPlaylist(id: ID!, input: PlaylistAtualizar!): Playlist!
+  removerPlaylist(id: ID!): Boolean!
+}
+
+type Usuario {
+  id: ID!
+  nome: String!
+  idade: Int!
+  email: String!
+  ativo: Boolean!
+  criadoEm: DateTime!
+}
+
+type Musica {
+  id: ID!
+  nome: String!
+  artista: String!
+  album: String
+  genero: String!
+  duracaoSegundos: Int!
+  anoLancamento: Int
+}
+
+type Playlist {
+  id: ID!
+  nome: String!
+  descricao: String
+  publica: Boolean!
+  criadaEm: DateTime!
+  usuarioId: ID!
+  musicaIds: [ID!]!
+}
+
+input UsuarioCriar {
+  nome: String!
+  idade: Int!
+  email: String!
+  ativo: Boolean!
+}
+
+input UsuarioAtualizar {
+  nome: String
+  idade: Int
+  email: String
+  ativo: Boolean
+}
+
+input MusicaCriar {
+  nome: String!
+  artista: String!
+  genero: String!
+  duracaoSegundos: Int!
+  album: String
+  anoLancamento: Int
+}
+
+input MusicaAtualizar {
+  nome: String
+  artista: String
+  genero: String
+  duracaoSegundos: Int
+  album: String
+  anoLancamento: Int
+}
+
+input PlaylistCriar {
+  nome: String!
+  publica: Boolean!
+  usuarioId: ID!
+  musicaIds: [ID!]!
+  descricao: String
+}
+
+input PlaylistAtualizar {
+  nome: String
+  publica: Boolean
+  musicaIds: [ID!]
+  descricao: String
+}

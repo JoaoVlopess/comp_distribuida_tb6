@@ -1,0 +1,3 @@
+2026-11-24 13:08:14,288 INFO Ramping to 100 users at a rate of 20.00 per second
+2026-11-24 13:08:18,297 INFO All users spawned: {"MusicUser": 100} (100 total users)
+{"operation": "listar_usuarios", "wall_start_utc": "2026-11-24T13:08:29.289593+00:00", "wall_end_utc": "2026-11-24T13:09:14.293196+00:00", "duration_s": 45.0, "warmup_s": 15.001430780999726, "drain_s": 4.465021869999873, "scheduler_overrun_s": 0.006896702000631194, "users_at_start": 100, "users_at_end": 100, "users_with_samples": 100, "peak_inflight": 100, "warmup": {"failures": 200}, "warmup_windows": [{"start_s": 0, "successes": 0, "failures": 100, "mean_ms": 10024.293110020055}, {"start_s": 10, "successes": 0, "failures": 100, "mean_ms": 10021.238901109933}]}

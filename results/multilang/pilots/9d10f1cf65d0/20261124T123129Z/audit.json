@@ -1,0 +1,33 @@
+{
+  "planned": 24,
+  "completed": 3,
+  "missing": [
+    "java-soap-c3-005-r1",
+    "java-rest-c3-005-r1",
+    "python-rest-c3-005-r1",
+    "java-grpc-c3-005-r1",
+    "python-grpc-c3-005-r1",
+    "java-rest-c1-005-r1",
+    "python-rest-c1-005-r1",
+    "java-soap-c1-005-r1",
+    "python-soap-c1-005-r1",
+    "java-soap-c2-005-r1",
+    "python-soap-c2-005-r1",
+    "java-grpc-c1-005-r1",
+    "python-grpc-c1-005-r1",
+    "java-graphql-c1-005-r1",
+    "python-graphql-c1-005-r1",
+    "java-graphql-c3-005-r1",
+    "python-graphql-c3-005-r1",
+    "python-graphql-c2-005-r1",
+    "java-graphql-c2-005-r1",
+    "python-grpc-c2-005-r1",
+    "java-grpc-c2-005-r1"
+  ],
+  "extra": [],
+  "problems": {},
+  "causes": {},
+  "requests": 1727,
+  "failures": 0,
+  "semantic_failures": 0
+}

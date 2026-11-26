@@ -1,9 +1,11 @@
 from functools import partial
+import os
 
 import pytest
 from lxml import etree
 
 from benchmark.clients import CLIENTS, PROTOCOLS, RemoteError, call, timestamp
+from benchmark.targets import LANGUAGES, client_environment
 from scripts.seed import FIXED_TIME, reset, synthetic_rows
 
 pytestmark = pytest.mark.network
@@ -21,11 +23,19 @@ NEW_LIST = dict(nome="Viagem", descricao="Seleção", publica=False, usuario_id=
 MISSING = 8_000_000_000
 
 
-@pytest.fixture(scope="module", params=PROTOCOLS)
+TARGETS = ([(language, protocol) for language in LANGUAGES for protocol in PROTOCOLS]
+           if os.getenv("TEST_MULTILANG") == "1" else [("python", protocol) for protocol in PROTOCOLS])
+
+
+@pytest.fixture(scope="module", params=TARGETS, ids=[
+    f"{language}-{protocol}" if os.getenv("TEST_MULTILANG") == "1" else protocol
+    for language, protocol in TARGETS
+])
 def service(request):
     reset("funcional")
-    protocol = request.param
-    client = CLIENTS[protocol]()
+    language, protocol = request.param
+    with client_environment(language, protocol):
+        client = CLIENTS[protocol]()
     try:
         yield partial(call, client, protocol)
     finally:
